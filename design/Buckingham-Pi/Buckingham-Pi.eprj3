@@ -1,0 +1,486 @@
+{
+  "name": "Buckingham-Pi",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-24 14:31:50",
+  "updated_at": "2026-12-24 14:31:50",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "RK3576 SBC",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "e13169fe1ea8b463": {
+        "uuid": "e13169fe1ea8b463",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "0bab2427b739fa31": {
+        "uuid": "0bab2427b739fa31",
+        "name": "Buckingham-Pi",
+        "board": "e13169fe1ea8b463",
+        "source": "",
+        "version": "1798104606317",
+        "updateTime": 1798104606317
+      }
+    },
+    "sheets": {
+      "236913e1a9c0823c": {
+        "uuid": "236913e1a9c0823c",
+        "title": "01 System",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "a9c71276278e44ed": {
+        "uuid": "a9c71276278e44ed",
+        "title": "02 PMIC Control",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "763ef0cf0d4a4779": {
+        "uuid": "763ef0cf0d4a4779",
+        "title": "03 Core Bucks",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "7ca6bb669f4e16f8": {
+        "uuid": "7ca6bb669f4e16f8",
+        "title": "04 Memory and IO Bucks",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "d06a0376842a2a8c": {
+        "uuid": "d06a0376842a2a8c",
+        "title": "05 LDO",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 5,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "395f025b62f611e1": {
+        "uuid": "395f025b62f611e1",
+        "title": "06 Clock Boot Debug",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 6,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "e80504f59f1c6b6b": {
+        "uuid": "e80504f59f1c6b6b",
+        "title": "07 microSD",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 7,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "0f0f43ab6c0b0b3f": {
+        "uuid": "0f0f43ab6c0b0b3f",
+        "title": "08 Pre-regulators",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 8,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "0f616388a61705f3": {
+        "uuid": "0f616388a61705f3",
+        "title": "09 Core Power",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 9,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "e75aeb1a21c0473b": {
+        "uuid": "e75aeb1a21c0473b",
+        "title": "10 Digital Ground",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 10,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "8c0e268d850d6169": {
+        "uuid": "8c0e268d850d6169",
+        "title": "11 Analog Ground",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 11,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "fa53760dd862ba7f": {
+        "uuid": "fa53760dd862ba7f",
+        "title": "12 DC Input",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 12,
+        "source": "",
+        "version": "1798104606317",
+        "updateTime": 1798104606317
+      },
+      "791494f037c519e6": {
+        "uuid": "791494f037c519e6",
+        "title": "13 5V Rails",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 13,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "8284e3f8ee1d7f75": {
+        "uuid": "8284e3f8ee1d7f75",
+        "title": "14 LPDDR4X Channel A",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 14,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "21ccc06064f4e417": {
+        "uuid": "21ccc06064f4e417",
+        "title": "15 LPDDR4X Channel B",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 15,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "a07c8d4710752d11": {
+        "uuid": "a07c8d4710752d11",
+        "title": "16 DDR PHY",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 16,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "3bd2a6d203665ed1": {
+        "uuid": "3bd2a6d203665ed1",
+        "title": "17 DRAM Power",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 17,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "207c4c52efb2a7a3": {
+        "uuid": "207c4c52efb2a7a3",
+        "title": "18 UFS Link",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 18,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "b19610472bd822aa": {
+        "uuid": "b19610472bd822aa",
+        "title": "19 UFS Supplies",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 19,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "6f2a10ce8fc3a5f2": {
+        "uuid": "6f2a10ce8fc3a5f2",
+        "title": "20 UFS Ball Map",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 20,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "53d34a9fa9de873c": {
+        "uuid": "53d34a9fa9de873c",
+        "title": "21 USB PHY",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 21,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "3fdd17754f403b31": {
+        "uuid": "3fdd17754f403b31",
+        "title": "22 Type-C Port",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 22,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "dc87f0cf82987799": {
+        "uuid": "dc87f0cf82987799",
+        "title": "23 Type-C Control",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 23,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "cd70f15f516d2c9d": {
+        "uuid": "cd70f15f516d2c9d",
+        "title": "24 Type-A Ports",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 24,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "31d45bf31762a7db": {
+        "uuid": "31d45bf31762a7db",
+        "title": "25 USB Hub",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 25,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "25f7ce22829d74f0": {
+        "uuid": "25f7ce22829d74f0",
+        "title": "26 USB Power",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 26,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "24bef71556237c71": {
+        "uuid": "24bef71556237c71",
+        "title": "27 PCIe0 NVMe",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 27,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "3d7e393edea97d97": {
+        "uuid": "3d7e393edea97d97",
+        "title": "28 SSD Power",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 28,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "201e4ca06b7020b6": {
+        "uuid": "201e4ca06b7020b6",
+        "title": "29 GMAC0 PHY",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 29,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "17f8491e06bcdda2": {
+        "uuid": "17f8491e06bcdda2",
+        "title": "30 LAN0 RJ45",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 30,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "f0801a63c8b18b6d": {
+        "uuid": "f0801a63c8b18b6d",
+        "title": "31 GMAC1 PHY",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 31,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "2d00142641868089": {
+        "uuid": "2d00142641868089",
+        "title": "32 LAN1 RJ45",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 32,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "e2ad8b8684f88452": {
+        "uuid": "e2ad8b8684f88452",
+        "title": "33 HDMI TX",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 33,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "93a2e41b4777047d": {
+        "uuid": "93a2e41b4777047d",
+        "title": "34 HDMI Control",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 34,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "2811bab531bfaafd": {
+        "uuid": "2811bab531bfaafd",
+        "title": "35 WiFi Bluetooth",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 35,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "b71b3935c075ccf8": {
+        "uuid": "b71b3935c075ccf8",
+        "title": "36 RF and Clock",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 36,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "210ca32d8f051101": {
+        "uuid": "210ca32d8f051101",
+        "title": "37 IO Rails",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 37,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "1f4c0b816828d10d": {
+        "uuid": "1f4c0b816828d10d",
+        "title": "38 Expansion 1V8",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 38,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "775d9fc6333735fa": {
+        "uuid": "775d9fc6333735fa",
+        "title": "39 Expansion 3V3",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 39,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "77963c545daeac1e": {
+        "uuid": "77963c545daeac1e",
+        "title": "40 Status and NC",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 40,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "c1915940030045cd": {
+        "uuid": "c1915940030045cd",
+        "title": "41 MIPI NC",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 41,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "5bac5727d928c716": {
+        "uuid": "5bac5727d928c716",
+        "title": "42 Analog Rails",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 42,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "33ca1d815c96e084": {
+        "uuid": "33ca1d815c96e084",
+        "title": "43 DC Aux",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 43,
+        "source": ""
+      },
+      "8582884f1aa8f2bf": {
+        "uuid": "8582884f1aa8f2bf",
+        "title": "44 System Protection",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 44,
+        "source": ""
+      },
+      "b66ea0b948452182": {
+        "uuid": "b66ea0b948452182",
+        "title": "45 USB Safeguards",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 45,
+        "source": ""
+      }
+    },
+    "pcbs": {
+      "10f1de74fe3c538a": {
+        "uuid": "10f1de74fe3c538a",
+        "title": "PCB1",
+        "board": "e13169fe1ea8b463",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798093921447",
+        "updateTime": 1798093921447
+      }
+    },
+    "panels": {
+      "ee32d2a7ab01a140": {
+        "uuid": "ee32d2a7ab01a140",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,180 @@
+﻿A0 核对状态,位号,数量,图纸标称,厂商,候选型号,立创编号,项目候选封装,立创商城商品页,备注
+暂停选料,U4,1,UFS 2.1  •  NS,Micron,MTFC32GASAONS-IT / MTFC64GASAONS-IT,,BP_A0_UFS_NS_153_11.5x13_P0.50,,核对两档供应和启动。C5128485 是 256 GB，不能代填
+已填入图,C1201 C1202 C1301 C1302 C1308 C1309 C2801 C2802 C3701 C3702 C4301 C4302,12,10u / 50V,SAMSUNG(三星),CL31A106KBHNNNE,C13585,C1206,https://www.lcsc.com/product-detail/C13585.html,
+已填入图,C1305 C1306 C1312 C1313 C2806 C2807 C2809 C2810 C3705 C3706 C4201 C4203 C4204 C4206,14,22u / 25V,SAMSUNG(三星),CL21A226MAQNNNE,C45783,C0805,https://www.lcsc.com/product-detail/C45783.html,
+已填入图,C2201,1,4.7u / 35V,HRE(芯声),CGA0805X5R475K350MT,C53282225,C0805,https://www.lcsc.com/product-detail/C53282225.html,
+已填入图,C2602 C2605 C2608,3,220u / 16V,KNSCHA(科尼盛),01EC1801,C2833300,CAP-TH_BD6.3-P2.50-D0.5-FD,https://www.lcsc.com/product-detail/C2833300.html,
+已填入图,C2701 C2702 C2704,3,100n / 10V,SAMSUNG(三星),CL03A104KP3NNNC,C49062,C0201,https://www.lcsc.com/product-detail/C49062.html,
+已填入图,C2703,1,1u / 6.3V,muRata(村田),GRM033R60J105MEA2D,C76930,C0201,https://www.lcsc.com/product-detail/C76930.html,
+已填入图,C3001 C3201,2,10n 50V,SAMSUNG(三星),CL05B103KB5NNNC,C15195,C0402,https://www.lcsc.com/product-detail/C15195.html,
+已填入图,C3002 C3202,2,1n Y2,IHHEC(禾伸堂),SCC1808X102K502T,C393742,C1808,https://www.lcsc.com/product-detail/C393742.html,
+已填入图,C3719 C3723 C3725,3,1u,muRata(村田),GRM033R60J105MEA2D,C76930,C0201,https://www.lcsc.com/product-detail/C76930.html,
+已填入图,C3720 C3721 C3724 C3726,4,100n,SAMSUNG(三星),CL03A104KP3NNNC,C49062,C0201,https://www.lcsc.com/product-detail/C49062.html,
+已填入图,C4403 C4404,2,470u / 10V,Gyunrui,R6RL010471C077MH0XX,C53237865,BP_A0_RL_6P3x7P7,https://www.lcsc.com/product-detail/C53237865.html,10 V 470 µF 固态，ESR 和有效容量须按温度、寿命核对，检查顶端与邻件净空
+已填入图,D201,1,1N5819WS,HKT(合科泰),1N5819WS,C191023,SOD-323_L1.8-W1.3-LS2.5-RD,https://www.lcsc.com/product-detail/C191023.html,
+已填入图,D202,1,ESDA7P120,ST(意法半导体),ESDA7P120-1U1M,C2969802,SGP1610N2_L1.6-W1.0-P1.1-RD,https://www.lcsc.com/product-detail/C2969802.html,近端必装。单管不保证钳位小于 6.5 V，须验证第 44 页整套保护
+已填入图,D203 D204 D601 D602 D603,5,ESD,Nexperia(安世),PESD5V5C1BLYL,C18212174,DFN1006-2L-BI,https://www.lcsc.com/product-detail/C18212174.html,
+已填入图,D701 D702 D703 D704 D705 D706 D707,7,0.3p max,Nexperia(安世),PESD5V5C1BLYL,C18212174,DFN1006-2L-BI,https://www.lcsc.com/product-detail/C18212174.html,
+已填入图,D1201,1,SMAJ13CA,Littelfuse(美国力特),SMAJ13CA,C223983,SMA_L4.4-W2.6-LS5.0-BI,https://www.lcsc.com/product-detail/C223983.html,
+已填入图,D1202 D2208 D4301 D4401,4,SS34,MDD(辰达半导体),SS34,C8678,SMA_L4.3-W2.6-LS5.2-RD,https://www.lcsc.com/product-detail/C8678.html,
+已填入图,D2201 D2202 D3301 D3302,4,ESD73034D-ES,ElecSuper(静芯),ESD73034D-ES,C19725108,DFN2510-10_L2.5-W1.0-P0.50-BL,https://www.lcsc.com/product-detail/C19725108.html,
+已填入图,D2203 D2204 D2205 D2206 D2401 D2402 D2403 D2404 D2405 D2406 D2407 D2408 D2409 D2410 D2411 D2412 D2413 D3403 D3404 D3405 D3406 D3407,22,0.3p,Nexperia(安世),PESD5V5C1BLYL,C18212174,DFN1006-2L-BI,https://www.lcsc.com/product-detail/C18212174.html,
+已填入图,D2207,1,SMAJ20A,Littelfuse(美国力特),SMAJ20A,C148209,SMA_L4.3-W2.6-LS5.2-RD,https://www.lcsc.com/product-detail/C148209.html,
+已填入图,D3001 D3002 D3003 D3004 D3005 D3006 D3007 D3008 D3201 D3202 D3203 D3204 D3205 D3206 D3207 D3208,16,PESD5V5,Nexperia(安世),PESD5V5C1BLYL,C18212174,DFN1006-2L-BI,https://www.lcsc.com/product-detail/C18212174.html,
+已填入图,D3402,1,B5819W,晶导微电子,B5819W,C2685454,SOD-123_L2.7-W1.7-LS3.8-RD,https://www.lcsc.com/product-detail/C2685454.html,
+已填入图,D4001,1,POWER,KENTO,KT-0603R,C2286,LED-SMD_L1.6-W0.8-R-RD,https://www.lcsc.com/product-detail/C2286.html,
+已填入图,D4002,1,RUN,KENTO,KT-0805G,C2297,LED0805-R-RD,https://www.lcsc.com/product-detail/C2297.html,
+已填入图,F1201,1,10A / 125V,Littelfuse(美国力特),0451010.MRL,C44479,FUSE-SMD_L6.1-W2.7,https://www.lcsc.com/product-detail/C44479.html,
+已填入图,J601,1,1x3  2.54 mm,BOOMELE(博穆精密),2.54-1*3P针,C49257,HDR-TH_3P-P2.54-V-M-1,https://www.lcsc.com/product-detail/C49257.html,
+已填入图,J701,1,TF-01A,韩国韩荣,TF-01A,C91145,TF-SMD_TF-01A,https://www.lcsc.com/product-detail/C91145.html,复核卡检测、外壳脚及机械净距
+已填入图,J1201,1,DC-S019A-D025-10A,G-Switch(品赞),DC-S019A-D025-10A,C20611872,DC-IN-TH_DC-S019A-D025-10A,https://www.lcsc.com/product-detail/C20611872.html,
+已填入图,J2201,1,GT-USB-7092A,G-Switch(品赞),GT-USB-7092A,C3019719,TYPE-C-SMD_GT-USB-7092A,https://www.lcsc.com/product-detail/C3019719.html,
+已填入图,J2401,1,UEA1913-40063-4F,FOXCONN(富士康),UEA1913-40063-4F,C2836421,USB-3.0-TH_UEA1913-40063-4F,https://www.lcsc.com/product-detail/C2836421.html,商城查询时未见库存，需复核供货
+已填入图,J2402,1,USB-A-D-S-B-TH,SAMTEC,USB-A-D-S-B-TH,C3197924,USB-A-TH_USB-A-D-S-B-TH,https://www.lcsc.com/product-detail/C3197924.html,
+已填入图,J2701,1,1-2199230-5  /  M-Key,TE Connectivity(泰科电子),1-2199230-5,C590854,PCIE-SMD_75P-P0.50_1-2199230-5,https://www.lcsc.com/product-detail/C590854.html,
+已填入图,J3001 J3201,2,HR911130C,HANRUN(汉仁),HR911130C,C50933,RJ45-TH_HR911130C,https://www.lcsc.com/product-detail/C50933.html,
+已填入图,J3301,1,HDMI-001C,XUNPU(讯普),HDMI-001C,C2836126,HDMI-SMD_HDMI-001C,https://www.lcsc.com/product-detail/C2836126.html,
+已填入图,J3601 J3602,2,20449-001E,I-PEX(第一精工),20449-001E,C23956435,CONN-SMD_20449-001E,https://www.lcsc.com/product-detail/C23956435.html,商城查询时未见库存，需复核供货
+已填入图,J3801,1,X2530WV-2x20-PTSN,XKB Connection(中国星坤),X2530WV-2x20-PTSN,C2882657,CONN-TH_40P-P2.54_XKB-CONNECTIVITY_X2530WV-2X20-PTSN,https://www.lcsc.com/product-detail/C2882657.html,商城查询时未见库存，需复核供货
+已填入图,J3901,1,X2530WV-2x18-PTSN,XKB,X2530WV-2x18-PTSN,C2882655,BP_A0_X2530WV_2X18,https://www.lcsc.com/product-detail/C2882655.html,商城查询时未见库存，需复核供货
+已填入图,L301 L302 L303 L401,4,240nH,cjiang(长江微电),FTC252012SR24MBCD,C53285296,IND-SMD_L2.5-W2.0_FTC252012S,https://www.lcsc.com/product-detail/C53285296.html,
+已填入图,L304 L305 L402 L403 L404 L405,6,470nH,cjiang(长江微电),FTC252012SR47MBCA,C5832368,IND-SMD_L2.5-W2.0,https://www.lcsc.com/product-detail/C5832368.html,
+已填入图,L801 L802,2,1uH,cjiang(长江微电),FTC252012S1R0MBCA,C5832370,IND-SMD_L2.5-W2.0-VLS252012CX-150M,https://www.lcsc.com/product-detail/C5832370.html,
+已填入图,L1301 L1302,2,4.7uH,EATON(伊顿),HCM0703-4R7-R,C427309,IND-SMD_L7.1-W6.6,https://www.lcsc.com/product-detail/C427309.html,
+已填入图,L2801 L3701,2,3.3uH,Abracon,AMDLA7030Q-3R3MT,C1880498,BP_A0_NV_AMDLA7030Q,https://www.lcsc.com/product-detail/C1880498.html,
+已填入图,L3001 L3201 L3601 L3602,4,2.2uH,cjiang(长江微电),FTC252012S2R2MBCA,C5832372,IND-SMD_L2.5-W2.0_MHCHL2520,https://www.lcsc.com/product-detail/C5832372.html,
+已填入图,Q3301,1,WNM6002-3,WILLSEMI(韦尔),WNM6002-3/TR,C501342,SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BR,https://www.lcsc.com/product-detail/C501342.html,
+已填入图,Q3401 Q3402 Q3403 Q3404 Q3405,5,2SK3018,Slkor(萨科微),2SK3018,C2681369,SOT-23-3_L2.9-W1.3-P0.95-LS2.4-BR,https://www.lcsc.com/product-detail/C2681369.html,
+已填入图,R2604,1,3k 1%,UNI-ROYAL(厚声),0402WGF3001TCE,C25784,R0402,https://www.lcsc.com/product-detail/C25784.html,
+已填入图,R2606,1,34.8k 0.1%,YAGEO(国巨),RT0402BRD0734K8L,C852732,R0402,https://www.lcsc.com/product-detail/C852732.html,
+已填入图,R2805,1,0.01R 1%,VISHAY(威世),WSL2512R0100FEA,C844901,R2512,https://www.lcsc.com/product-detail/C844901.html,
+已填入图,R2921 R3121,2,1.8k,UNI-ROYAL(厚声),0402WGF1801TCE,C25871,R0402,https://www.lcsc.com/product-detail/C25871.html,
+已填入图,R3009 R3010 R3209 R3210,4,510R,UNI-ROYAL(厚声),0402WGF5100TCE,C25123,R0402,https://www.lcsc.com/product-detail/C25123.html,
+已填入图,R3011 R3211,2,1M 5%,UNI-ROYAL(厚声),HV1007J0105T4E,C2779367,R2010,https://www.lcsc.com/product-detail/C2779367.html,
+已填入图,R3015 R3215,2,2.49k 1%,UNI-ROYAL(厚声),0402WGF2491TCE,C25884,R0402,https://www.lcsc.com/product-detail/C25884.html,
+已填入图,SW201,1,RESET,XUNPU(讯普),TS-1088R-02026,C455280,SW-SMD_L3.9-W3.0-P4.45,https://www.lcsc.com/product-detail/C455280.html,
+已填入图,SW202,1,POWER,XUNPU(讯普),TS-1088R-02026,C455280,SW-SMD_L3.9-W3.0-P4.45,https://www.lcsc.com/product-detail/C455280.html,
+已填入图,SW601,1,MASK,XUNPU(讯普),TS-1088R-02026,C455280,SW-SMD_L3.9-W3.0-P4.45,https://www.lcsc.com/product-detail/C455280.html,
+已填入图,U1,1,RK3576,Rockchip(瑞芯微),RK3576,C42388007,FCCSP-698_L17.2-W16.1-TL_RK3576,https://www.lcsc.com/product-detail/C42388007.html,
+已填入图,U2,1,RK806S-5,Rockchip(瑞芯微),RK806S-5,C49174044,QFN-68_L7.0-W7.0-P0.35-TL-EP5.5,https://www.lcsc.com/product-detail/C49174044.html,
+已填入图,U3,1,LPDDR4X  x32,SAMSUNG(三星半导体),K4UCE3Q4AB-MGCL,C29073172,FBGA-200_L15.0-W10.0-BL_RS512M32LO4D1BDS-53BT,https://www.lcsc.com/product-detail/C29073172.html,8 GB 建图候选。2 GB 尚有五处 NC 待核
+已填入图,U701,1,SGM2590D,SGMICRO(圣邦微),SGM2590DXN5G/TR,C20616667,SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL,https://www.lcsc.com/product-detail/C20616667.html,商城查询时未见库存，需复核供货
+已填入图,U801 U802,2,TMI3112H,TMI(拓尔微),TMI3112H,C2985060,SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR,https://www.lcsc.com/product-detail/C2985060.html,
+已填入图,U1201 U4301 U4401,3,TPS259474A,TI(德州仪器),TPS259474ARPWR,C3662807,VQFN-10_L2.0-W2.0-P0.45-TL,https://www.lcsc.com/product-detail/C3662807.html,商城查询时库存少，需复核供货
+已填入图,U1301 U1302 U2801 U3701,4,TMI3255S,TMI(拓尔微),TMI3255S,C2985065,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL,https://www.lcsc.com/product-detail/C2985065.html,
+已填入图,U1901 U1902 U3601 U3703,4,TPS22918,TI(德州仪器),TPS22918DBVR,C131941,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR,https://www.lcsc.com/product-detail/C131941.html,
+已填入图,U2301,1,HUSB311BLA,Hynetek(慧能泰),HUSB311BLA,C7471922,QFN-14_L2.5-W2.5-P0.50-TL-EP1.4,https://www.lcsc.com/product-detail/C7471922.html,
+已填入图,U2302,1,SN74LVC1G07,TI(德州仪器),SN74LVC1G07DBVR,C7829,SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR,https://www.lcsc.com/product-detail/C7829.html,
+已填入图,U2501,1,CH334H,WCH(沁恒),CH334H,C3034270,QFN-28_L5.0-W5.0-P0.50-BL-EP,https://www.lcsc.com/product-detail/C3034270.html,
+已填入图,U2601 U2602 U2603 U3401,4,TPS2553-Q1,TI(德州仪器),TPS2553QDBVRQ1,C130055,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL,https://www.lcsc.com/product-detail/C130055.html,
+已填入图,U2604,1,TPS259470A,TI(德州仪器),TPS259470ARPWR,C3662799,VQFN-10_L2.0-W2.0-P0.45-TL,https://www.lcsc.com/product-detail/C3662799.html,
+已填入图,U2701 U2702,2,SN74LVC1T45,TI(德州仪器),SN74LVC1T45DBVR,C7843,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR,https://www.lcsc.com/product-detail/C7843.html,
+已填入图,U2901 U3101,2,RTL8211F-CG,REALTEK(瑞昱),RTL8211F-CG,C187932,WQFN-40_L5.0-W5.0-P0.4-BL-EP,https://www.lcsc.com/product-detail/C187932.html,
+已填入图,U2902 U3102,2,SN74LVC1G07DBVR,TI(德州仪器),SN74LVC1G07DBVR,C7829,SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR,https://www.lcsc.com/product-detail/C7829.html,
+已填入图,U3501,1,AP6275S,AMPAK(正基科技),AP6275S,C2918717,WIRELM-SMD_AP6275S,https://www.lcsc.com/product-detail/C2918717.html,
+已填入图,U3702,1,TPS22975,TI(德州仪器),TPS22975DSGR,C524777,WSON-8_L2.0-W2.0-P0.50-TL-EP,https://www.lcsc.com/product-detail/C524777.html,
+已填入图,U4201 U4202,2,TPS7A9101,TI(德州仪器),TPS7A9101DSKR,C2878140,SON-10_L2.5-W2.5-P0.50-TL-EP,https://www.lcsc.com/product-detail/C2878140.html,
+已填入图,U4501,1,TLV9021,TI(德州仪器),TLV9021DBVR,C32712901,SOT-23-5_L3.0-W1.5-P0.95-LS2.8-BL,https://www.lcsc.com/product-detail/C32712901.html,
+已填入图,U4502,1,SN74LVC2G17,TI(德州仪器),SN74LVC2G17DBVR,C10429,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL,https://www.lcsc.com/product-detail/C10429.html,
+已填入图,U4503,1,SN74LVC3G17,TI(德州仪器),SN74LVC3G17DCUR,C68245,VSSOP-8_L2.1-W2.4-P0.50-LS3.2-BR,https://www.lcsc.com/product-detail/C68245.html,
+已填入图,U4504,1,74LVC1G11,Nexperia(安世),"74LVC1G11GW,125",C282348,SC-88-6_L2.0-W1.3-P0.65-LS2.1-BL,https://www.lcsc.com/product-detail/C282348.html,
+已填入图,U4505,1,SN74LVC1G74,TI(德州仪器),SN74LVC1G74DCUR,C70285,SSOP-8_L2.0-W2.3-P0.50-LS3.1-BR,https://www.lcsc.com/product-detail/C70285.html,
+已填入图,Y601,1,24 MHz,YXC(扬兴晶振),X252024MOB4SI,C371129,CRYSTAL-SMD_4P-L2.5-W2.0-BL,https://www.lcsc.com/product-detail/C371129.html,
+已填入图,Y1801,1,26 MHz,NDK,NX2520SA-26MHZ-STD-CSX-1,C485368,CRYSTAL-SMD_4P-L2.5-W2.0-BL,https://www.lcsc.com/product-detail/C485368.html,查询时未见库存。备选 C426969 的 ESR、温度和焊盘待核
+已填入图,Y2501,1,12 MHz,YXC(扬兴晶振),X322512MSB4SI,C9002,CRYSTAL-SMD_4P-L3.2-W2.5-BL,https://www.lcsc.com/product-detail/C9002.html,
+已填入图,Y2901 Y3101,2,25 MHz,LIMING(利明),3225-25-12-10-10/4B,C7424734,CRYSTAL-SMD_4P-L3.2-W2.5-BL,https://www.lcsc.com/product-detail/C7424734.html,25 MHz，核对温稳、老化、驱动功率、杂散电容及实测频差
+已填入图,Y3601,1,37.4 MHz,QST,QT252S-37.400MEEJ-T,C5714913,BP_A0_QT252S,https://www.lcsc.com/product-detail/C5714913.html,本次未见库存。E 后缀温稳范围窄于模块要求，另核 ETJ 等器件及负载
+清单初选,C201 C202 C207 C704 C804 C808 C1809 C1810 C1902 C1903 C1908 C1909 C2107 C2305 C2310 C2505 C2506 C2507 C2601 C2603 C2604 C2606 C2607 C2609 C2610 C2705 C2706 C2707 C2708 C2804 C2811 C2812 C2901 C2902 C3004 C3005 C3006 C3007 C3008 C3010 C3011 C3013 C3016 C3101 C3102 C3204 C3205 C3206 C3207 C3208 C3210 C3211 C3213 C3216 C3406 C3609 C3615 C3617 C3711 C3714 C3717 C4501 C4502 C4503 C4504 C4505 C4506,67,100n,Samsung Electro-Mechanics,CL05B104KB54PNC,C307331,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C307331.html,核对直流偏压下的有效容量
+清单初选,C203,1,4.7u / 10V,Samsung Electro-Mechanics,CL10A475KO8NNNC,C19666,BP_A0_CHIP_0603,https://www.lcsc.com/product-detail/C19666.html,核对直流偏压下的有效容量
+清单初选,C204 C3611,2,1n,FH,0402B102K500NT,C1523,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C1523.html,核对直流偏压下的有效容量
+清单初选,C205 C501 C502 C508 C509 C3709 C4401 C4402,8,1u / 10V,Samsung Electro-Mechanics,CL10A105KB8NNNC,C15849,BP_A0_CHIP_0603,https://www.lcsc.com/product-detail/C15849.html,核对直流偏压下的有效容量
+清单初选,C206 C1905 C1911 C1913 C3003 C3009 C3012 C3014 C3203 C3209 C3212 C3214 C3612 C3613,14,4.7u,Samsung Electro-Mechanics,CL10A475KO8NNNC,C19666,BP_A0_CHIP_0603,https://www.lcsc.com/product-detail/C19666.html,核对直流偏压下的有效容量
+清单初选,C301 C305 C309 C401 C402 C403 C404,7,22u / 10V,Samsung Electro-Mechanics,CL21A226MAQNNNE,C45783,BP_A0_CHIP_0805,https://www.lcsc.com/product-detail/C45783.html,核对直流偏压下的有效容量
+清单初选,C302 C303 C304 C310 C311 C312 C317 C318 C406 C407 C409 C410 C413 C414 C417 C418 C803 C807,18,22u / 6V3,Samsung Electro-Mechanics,CL21A226MAQNNNE,C45783,BP_A0_CHIP_0805,https://www.lcsc.com/product-detail/C45783.html,核对直流偏压下的有效容量
+清单初选,C313 C316 C405 C408 C412 C416 C801 C805,8,10u / 10V,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,BP_A0_CHIP_0805,https://www.lcsc.com/product-detail/C15850.html,核对直流偏压下的有效容量
+清单初选,C411 C415 C806,3,100p C0G,FH,0402CG101J500NT,C1546,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C1546.html,复核额定值、精度与工作条件
+清单初选,C503 C504 C505 C506 C507 C510 C511 C512 C513 C514,10,4.7u / 6V3,Samsung Electro-Mechanics,CL10A475KO8NNNC,C19666,BP_A0_CHIP_0603,https://www.lcsc.com/product-detail/C19666.html,核对直流偏压下的有效容量
+清单初选,C601 C602 C2903 C2904 C3103 C3104,6,18p C0G,FH,0402CG180J500NT,C1549,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C1549.html,复核额定值、精度与工作条件
+清单初选,C603 C604 C706,3,1n,FH,0201B102K500NT,C66942,BP_A0_CHIP_0201,https://www.lcsc.com/product-detail/C66942.html,核对直流偏压下的有效容量
+清单初选,C605 C606 C607 C608 C609 C610 C611 C612 C613 C705 C901 C902 C911 C917 C918 C919 C927 C935 C936 C1604 C1610 C1703 C1704 C1705 C1706 C1707 C1708 C1709 C1710 C1716 C1717 C1718 C1719 C1720 C1721 C1722 C1723 C1724 C1725 C1731 C1732 C1733 C1734 C1735 C1736 C1737 C1738 C1739 C1740 C1741 C1742 C1743 C1744 C2101 C2102 C2103 C2104 C2105 C2106 C2307 C2308 C2309,62,100n,muRata,GRM033R61A104KE15D,C76934,BP_A0_CHIP_0201,https://www.lcsc.com/product-detail/C76934.html,核对直流偏压下的有效容量
+清单初选,C701 C702 C703 C1701 C1702 C1712 C1713 C1727 C1728 C1901 C1907 C2304 C2504 C3710 C3713 C3716,16,10u,muRata,GRM188R61A106KE69D,C77044,BP_A0_CHIP_0603,https://www.lcsc.com/product-detail/C77044.html,核对直流偏压下的有效容量
+清单初选,C802,1,620p C0G,FH,0603CG621J500NT,C47345166,BP_A0_CHIP_0603,https://www.lcsc.com/product-detail/C47345166.html,复核额定值、精度与工作条件
+清单初选,C903 C904 C905 C906 C912 C913 C920 C921 C922 C928 C929 C937 C938 C1601 C1602 C1605 C1606 C1611 C1612 C1616 C1805 C1807 C2108 C2109 C2112 C3401 C3402,27,1u,muRata,GRM033R61A105ME44D,C76935,BP_A0_CHIP_0201,https://www.lcsc.com/product-detail/C76935.html,核对直流偏压下的有效容量
+清单初选,C907 C914 C923 C930 C939 C1607 C1613,7,10u,Samsung Electro-Mechanics,CL05A106MQ5NUNC,C15525,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C15525.html,核对直流偏压下的有效容量
+清单初选,C908 C909 C910 C915 C916 C924 C925 C926 C931 C932 C933 C934 C940 C941 C942 C1608 C1609 C1614 C1615 C1711 C1726,21,22u,Samsung Electro-Mechanics,CL10A226MQ8NRNC,C59461,BP_A0_CHIP_0603,https://www.lcsc.com/product-detail/C59461.html,核对直流偏压下的有效容量
+清单初选,C943 C944,2,47u,Samsung Electro-Mechanics,CL21A476MQYNNNE,C16780,BP_A0_CHIP_0805,https://www.lcsc.com/product-detail/C16780.html,核对直流偏压下的有效容量
+清单初选,C1203 C4303,2,3.3n / 50V,FH,0402B332K500NT,C1536,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C1536.html,核对直流偏压下的有效容量
+清单初选,C1204 C4304,2,2.2n / 16V,FH,0402B222K500NT,C1531,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C1531.html,核对直流偏压下的有效容量
+清单初选,C1303 C1304 C1310 C1311 C2803 C2805 C3703 C3704,8,100n / 25V,Samsung Electro-Mechanics,CL05B104KB54PNC,C307331,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C307331.html,核对直流偏压下的有效容量
+清单初选,C1307 C1314 C2808 C3707,4,20p C0G,FH,0402CG200J500NT,C1554,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C1554.html,复核额定值、精度与工作条件
+清单初选,C1714 C1715 C1729 C1730 C1806 C1808 C2306 C2311 C2503 C3015 C3215 C3403 C3610 C3616 C3708,15,1u,Samsung Electro-Mechanics,CL05A105KA5NQNC,C52923,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C52923.html,核对直流偏压下的有效容量
+清单初选,C1803 C1804 C3604 C3607,4,10p C0G,FH,0402CG100J500NT,C1545,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C1545.html,复核额定值、精度与工作条件
+清单初选,C1904 C1910 C3718,3,220p / 25V,FH,0402CG221J500NT,C39122,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C39122.html,核对直流偏压下的有效容量
+清单初选,C1906 C1912,2,470n,Samsung Electro-Mechanics,CL05A474KO5NNNC,C480644,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C480644.html,核对直流偏压下的有效容量
+清单初选,C2110 C2111 C3404 C3405,4,4.7u,YAGEO,CC0402MRX5R6BB475,C469468,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C469468.html,核对直流偏压下的有效容量
+清单初选,C2202 C2303,2,100n / 50V,Samsung Electro-Mechanics,CL05B104KB54PNC,C307331,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C307331.html,核对直流偏压下的有效容量
+清单初选,C2301 C2302,2,220p,FH,0402CG221J500NT,C39122,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C39122.html,核对直流偏压下的有效容量
+清单初选,C2501 C2502,2,20p,FH,0402CG200J500NT,C1554,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C1554.html,核对直流偏压下的有效容量
+清单初选,C2611 C3712 C4406,3,1n / 50V,FH,0402B102K500NT,C1523,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C1523.html,核对直流偏压下的有效容量
+清单初选,C3301 C3302 C3303 C3304 C3305 C3306 C3307 C3308,8,220n,Samsung Electro-Mechanics,CL03A224KP3NNNC,C307386,BP_A0_CHIP_0201,https://www.lcsc.com/product-detail/C307386.html,核对直流偏压下的有效容量
+清单初选,C3601 C3602,2,18p,FH,0402CG180J500NT,C1549,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C1549.html,核对直流偏压下的有效容量
+清单初选,C3614,1,22u,Samsung Electro-Mechanics,CL21A226MAQNNNE,C45783,BP_A0_CHIP_0805,https://www.lcsc.com/product-detail/C45783.html,核对直流偏压下的有效容量
+清单初选,C3715 C4202 C4205,3,10n,Samsung Electro-Mechanics,CL05B103KB5NNNC,C15195,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C15195.html,核对直流偏压下的有效容量
+清单初选,C4207,1,22n,YAGEO,CC0402KRX7R7BB223,C107017,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C107017.html,核对直流偏压下的有效容量
+清单初选,C4405,1,4.7n / 50V,YAGEO,CC0402JRX7R9BB472,C281757,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C281757.html,核对直流偏压下的有效容量
+清单初选,R201 R202 R603 R1601 R1801 R2115 R2116 R2117 R2701 R2702 R2710 R2901 R2902 R2903 R2904 R2905 R2906 R2913 R2914 R3001 R3002 R3003 R3004 R3005 R3006 R3007 R3008 R3101 R3102 R3103 R3104 R3105 R3106 R3113 R3114 R3201 R3202 R3203 R3204 R3205 R3206 R3207 R3208,43,0R,UNI-ROYAL,0402WGF0000TCE,C17168,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C17168.html,复核额定值、精度与工作条件
+清单初选,R203 R204 R3413,3,200k,UNI-ROYAL,0402WGF2003TCE,C25764,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25764.html,复核额定值、精度与工作条件
+清单初选,R205 R206 R1901 R2301 R2302 R2303 R4001 R4206 R4504,9,2.2k,UNI-ROYAL,0402WGF2201TCE,C25879,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25879.html,复核额定值、精度与工作条件
+清单初选,R207 R708 R801 R804 R1305 R1903 R2201 R2306 R2507 R2509 R2510 R2511 R2512 R2605 R2705 R2708 R2709 R2801 R2922 R3122 R3310 R3414 R3504 R3506 R3508 R3510 R3512 R3513 R3701 R3705 R3707 R4505 R4506,33,10k,UNI-ROYAL,0402WGF1002TCE,C25744,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25744.html,复核额定值、精度与工作条件
+清单初选,R208 R209 R604 R608 R609 R707 R3401 R3404 R3407 R4210,10,100R,UNI-ROYAL,0402WGF1000TCE,C25076,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25076.html,复核额定值、精度与工作条件
+清单初选,R301,1,49.9k 1%,UNI-ROYAL,0402WGF4992TCE,C25897,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25897.html,复核额定值、精度与工作条件
+清单初选,R302 R402 R404 R1301 R4501,5,100k 1%,UNI-ROYAL,0402WGF1003TCE,C25741,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25741.html,复核额定值、精度与工作条件
+清单初选,R401,1,120k 1%,UNI-ROYAL,0402WGF1203TCE,C25750,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25750.html,复核额定值、精度与工作条件
+清单初选,R403 R1302 R1309 R4407 R4408,5,22k 1%,UNI-ROYAL,0402WGF2202TCE,C25768,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25768.html,复核额定值、精度与工作条件
+清单初选,R601 R701 R702 R703 R704 R705 R706 R1802 R2907 R2908 R2909 R2910 R2911 R2912 R3107 R3108 R3109 R3110 R3111 R3112 R3501 R3502 R3503 R3505 R3507 R3509 R3511,27,22R,UNI-ROYAL,0402WGF220JTCE,C25092,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25092.html,复核额定值、精度与工作条件
+清单初选,R602 R1803 R4508,3,510k,UNI-ROYAL,0402WGF5103TCE,C11616,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C11616.html,复核额定值、精度与工作条件
+清单初选,R605 R607 R1205 R4305 R4406 R4502,6,10k 1%,UNI-ROYAL,0402WGF1002TCE,C25744,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25744.html,复核额定值、精度与工作条件
+清单初选,R606,1,23.2k 1%,UNI-ROYAL,0402WGF2322TCE,C25873,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25873.html,复核额定值、精度与工作条件
+清单初选,R709 R711 R807 R1306 R1902 R1904 R2802 R3702 R3706 R3708 R4201 R4207,12,100k,UNI-ROYAL,0402WGF1003TCE,C25741,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25741.html,复核额定值、精度与工作条件
+清单初选,R710,1,4.7k*,UNI-ROYAL,0402WGF4701TCE,C25900,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25900.html,复核额定值、精度与工作条件
+清单初选,R802 R3703,2,39.2k 0.1%,YAGEO,RT0402BRD0739K2L,C723512,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C723512.html,复核额定值、精度与工作条件
+清单初选,R803 R4208,2,15k 0.1%,YAGEO,RP0402BRB0715KL,C53463140,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C53463140.html,复核额定值、精度与工作条件
+清单初选,R805,1,100k 0.1%,YAGEO,RT0402BRD07100KL,C852472,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C852472.html,复核额定值、精度与工作条件
+清单初选,R806,1,110k 0.1%,YAGEO,RT0402BRE07110KL,C852986,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C852986.html,复核额定值、精度与工作条件
+清单初选,R1201 R4301,2,1.5M 1%,UNI-ROYAL,0402WGF1504TCE,C22276,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C22276.html,复核额定值、精度与工作条件
+清单初选,R1202 R4302,2,56k 1%,UNI-ROYAL,0402WGF5602TCE,C25796,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25796.html,复核额定值、精度与工作条件
+清单初选,R1203 R4303,2,140k 1%,UNI-ROYAL,0402WGF1403TCE,C270645,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C270645.html,复核额定值、精度与工作条件
+清单初选,R1204 R4304 R4503,3,75k 1%,UNI-ROYAL,0402WGF7502TCE,C25798,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25798.html,复核额定值、精度与工作条件
+清单初选,R1206 R4306,2,750R 1%,UNI-ROYAL,0402WGF7500TCE,C25132,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25132.html,复核额定值、精度与工作条件
+清单初选,R1303 R1307,2,75k 0.1%,YAGEO,RT0402BRD0775KL,C728563,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C728563.html,复核额定值、精度与工作条件
+清单初选,R1304 R1308 R2607 R4404,4,10k 0.1%,YAGEO,RT0402BRD0710KL,C190095,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C190095.html,复核额定值、精度与工作条件
+清单初选,R1603 R1604 R1605 R1606,4,240R 1%,YAGEO,RC0201FR-07240RL,C155745,BP_A0_CHIP_0201,https://www.lcsc.com/product-detail/C155745.html,复核额定值、精度与工作条件
+清单初选,R1607 R1701,2,0R,UNI-ROYAL,0603WAF0000T5E,C21189,BP_A0_CHIP_0603,https://www.lcsc.com/product-detail/C21189.html,复核跳线额定电流、压降及上电时序
+清单初选,R1702 R3017 R3217,3,0R,UNI-ROYAL,0805W8F0000T5E,C17477,BP_A0_CHIP_0805,https://www.lcsc.com/product-detail/C17477.html,复核跳线峰值电流与压降
+清单初选,R1804 R2111 R3301,3,8.2k 1%,UNI-ROYAL,0402WGF8201TCE,C25924,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25924.html,复核额定值、精度与工作条件
+清单初选,R1805 R1806 R1807 R1808 R2703 R2704 R3709 R3710 R3711 R3712 R3713 R3714,12,0.1R 1%,UNI-ROYAL,0603WAF100LT5E,C111027,BP_A0_CHIP_0603,https://www.lcsc.com/product-detail/C111027.html,复核额定值、精度与工作条件
+清单初选,R2101 R2102 R2103 R2104 R2107 R2108,6,0R,UNI-ROYAL,0201WMF0000TEE,C473473,BP_A0_CHIP_0201,https://www.lcsc.com/product-detail/C473473.html,复核额定值、精度与工作条件
+清单初选,R2105 R2106 R2109 R2110 R2501 R2502 R2503 R2504 R2505 R2506,10,2.2R,UNI-ROYAL,0402WGF220KTCE,C25101,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25101.html,复核额定值、精度与工作条件
+清单初选,R2112 R2508 R2706 R2915 R2916 R2917 R2918 R2919 R2920 R2923 R3012 R3013 R3014 R3016 R3115 R3116 R3117 R3118 R3119 R3120 R3123 R3212 R3213 R3214 R3216 R3801 R3802 R3803 R3804 R3901 R3902 R3903 R3904 R3905 R3906 R3907 R3908,37,4.7k,UNI-ROYAL,0402WGF4701TCE,C25900,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25900.html,复核额定值、精度与工作条件
+清单初选,R2113 R2114,2,200R 1%,SEI(Stackpole Electronics Inc.),RMCF0402FT200R,C237791,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C237791.html,复核额定值、精度与工作条件
+清单初选,R2304 R2305 R2608 R2707 R3410 R3411 R3412 R3601,8,47k,UNI-ROYAL,0402WGF4702TCE,C25792,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25792.html,复核额定值、精度与工作条件
+清单初选,R2601,1,24.9k,UNI-ROYAL,0402WGF2492TCE,C25874,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25874.html,复核额定值、精度与工作条件
+清单初选,R2602 R2603,2,40.2k,UNI-ROYAL,0402WGF4022TCE,C25893,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25893.html,复核额定值、精度与工作条件
+清单初选,R2803,1,39k 0.1%,SEI(Stackpole Electronics Inc.),RNCF0402BTE39K0,C2491807,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C2491807.html,复核额定值、精度与工作条件
+清单初选,R2804 R3704,2,8.66k 0.1%,YAGEO,RT0402BRD078K66L,C852945,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C852945.html,复核额定值、精度与工作条件
+清单初选,R3302 R3303 R3304 R3305 R3306 R3307 R3308 R3309,8,590R 1%,UNI-ROYAL,0201WMF5900TEE,C474302,BP_A0_CHIP_0201,https://www.lcsc.com/product-detail/C474302.html,复核额定值、精度与工作条件
+清单初选,R3402 R3405,2,20k,UNI-ROYAL,0402WGF2002TCE,C25765,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25765.html,复核额定值、精度与工作条件
+清单初选,R3403 R3406,2,1.8k,UNI-ROYAL,0402WGF1801TCE,C25871,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25871.html,复核额定值、精度与工作条件
+清单初选,R3408,1,27k,UNI-ROYAL,0402WGF2702TCE,C25771,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25771.html,复核额定值、精度与工作条件
+清单初选,R3409,1,1.2k,UNI-ROYAL,0402WGF1201TCE,C25862,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25862.html,复核额定值、精度与工作条件
+清单初选,R4002,1,750R,UNI-ROYAL,0402WGF7500TCE,C25132,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25132.html,复核额定值、精度与工作条件
+清单初选,R4202,1,1k 0.1%,YAGEO,RT0402BRD071KL,C852624,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C852624.html,复核额定值、精度与工作条件
+清单初选,R4203,1,16k 0.1%,YAGEO,RT0402BRD0716KL,C513647,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C513647.html,复核额定值、精度与工作条件
+清单初选,R4204,1,150R,RESI,AECR0402F150RK9,C328302,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C328302.html,复核额定值、精度与工作条件
+清单初选,R4205 R4211 R4507,3,22k,UNI-ROYAL,0402WGF2202TCE,C25768,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25768.html,复核额定值、精度与工作条件
+清单初选,R4209,1,12k 0.1%,PANASONIC,ERA2AEB123X,C215763,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C215763.html,复核额定值、精度与工作条件
+清单初选,R4401,1,510k 1%,UNI-ROYAL,0402WGF5103TCE,C11616,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C11616.html,复核额定值、精度与工作条件
+清单初选,R4402,1,200k 1%,UNI-ROYAL,0402WGF2003TCE,C25764,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25764.html,复核额定值、精度与工作条件
+清单初选,R4403,1,34.8k 0.1%,YAGEO,RT0402BRD0734K8L,C852732,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C852732.html,复核额定值、精度与工作条件
+清单初选,R4405,1,27k 1%,UNI-ROYAL,0402WGF2702TCE,C25771,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25771.html,复核额定值、精度与工作条件
+清单初选,R4409,1,680R 1%,UNI-ROYAL,0402WGF6800TCE,C25130,BP_A0_CHIP_0402,https://www.lcsc.com/product-detail/C25130.html,复核额定值、精度与工作条件
