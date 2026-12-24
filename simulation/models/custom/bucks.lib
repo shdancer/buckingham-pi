@@ -1,0 +1,32 @@
+* Averaged source. OUT after inductor, FB must have external voltage divider.
+* No PWM, output filter inductor, loop dynamics, fault state or reverse path.
+.subckt BP_BUCK vin en fb out g params: uvup=2.4 uvdn=2 ovp=5.85
++ eup=1.15 edn=1 tdelay=0 tss=1m vref=0.6 gmout=500 icap=2
++ eta=0.88 iq=40u isd=0.1u ifb=0
+Xuv vin g uv BP_HYST up={uvup} dn={uvdn}
+Xen en g onctl BP_HYST up={eup} dn={edn}
+Bready ready g v=(v(vin,g)<ovp ? v(uv,g)*v(onctl,g) : 0)
+Xtime ready g age BP_AGE span={(tdelay+tss)*1000+1}
+Bref ref g v=vref*min(1,max(0,(v(age,g)*1m-tdelay)/tss))
+Breg g sense i=(v(ready,g)>0.5 ?
++ min(icap,min(max(0,v(vin,g)-v(out,g))/0.01,max(0,gmout*(v(ref,g)-v(fb,g))))) : 0)
+Vsense sense out 0
+Bin vin g i=(v(ready,g)>0.5 ? iq : isd*min(1,max(0,v(vin,g))))
++ +i(Vsense)*max(0,v(out,g))/(eta*max(0.1,v(vin,g)))
+Bfb fb g i=ifb*v(ready,g)
+Rfb fb g 1e12
+Rout out g 1e10
+.ends BP_BUCK
+
+.subckt BP_TMI3112H vin en fb out g params: vref=0.6 tss=1m eta=0.88
++ gmout=500 icap=2 eup=1.15 edn=1
+Xb vin en fb out g BP_BUCK vref={vref} tss={tss} eta={eta}
++ gmout={gmout} icap={icap} eup={eup} edn={edn}
+.ends BP_TMI3112H
+
+.subckt BP_TMI3255S vin en fb out g params: vref=0.6 tr1090=600u eta=0.88
++ gmout=500 icap=5 eup=1.05 edn=0.93 ifb=0 tdelay=300u
+Xb vin en fb out g BP_BUCK uvup=4.2 uvdn=3.6 ovp=19
++ eup={eup} edn={edn} vref={vref} tdelay={tdelay} tss={tr1090/0.8}
++ gmout={gmout} icap={icap} eta={eta} iq=340u isd=5u ifb={ifb}
+.ends BP_TMI3255S

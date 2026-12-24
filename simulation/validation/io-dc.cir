@@ -1,0 +1,30 @@
+Independent low-speed switches, LEDs and contact paths. Artificial stimuli.
+.include models/buckingham.lib
+Vctrl drive 0 0
+V33 rail 0 3.3
+V5 input5 0 5.1
+Rred rail red 2.2k
+Rgreen rail green 750
+Xred red 0 BP_KT0603R
+Xgreen green 0 BP_KT0805G
+Xdiode input5 anode BP_B5819W_JD
+Xhdmi anode pin18 BP_HDR rc=30m
+Bload pin18 0 i=0.01*v(drive)
+Rterm rail term 73.75
+Xmatch term drive 0 BP_WNM6002_3
+Rddc input5 high 4.7k
+Rlow rail low 4.7k
+Xddc high rail low BP_2SK3018_SLK
+Sdrive low 0 drive 0 test
+.model test sw(ron=5 roff=1e10 vt=1.5 vh=0.01)
+Xesd red green low term 0 BP_ESD73034D_ES
+* Separate, already-triggered branch. Use only 1..6 A.
+Bpulse 0 clamped i=1+v(drive)
+Xclamp clamped 0 BP_ESD73034_POST
+Xssd rail ssd BP_AMDLA7030Q_3R3MT
+Xphy rail phy BP_FTC252012S2R2MBCA
+Issd ssd 0 1
+Iphy phy 0 1
+.dc Vctrl 0 5 0.01
+.print dc v(pin18) v(red) v(green) v(term) v(high) v(low) v(clamped) v(ssd) v(phy)
+.end

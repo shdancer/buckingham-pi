@@ -1,0 +1,55 @@
+A0 page 42 - common U801 supply and PG-controlled second enable
+.include models/buckingham.lib
+Vsys sys 0 5
+Vext ext 0 PWL(0 0 0.1m 3.3 23m 3.3 23.1m 0)
+R801 ext ena 10k
+XU801 sys ena fp pre 0 BP_TMI3112H
+R802 pre fp 39.2k
+C802 pre fp 620p
+R803 fp 0 15k
+C803 pre 0 22u
+C804 pre 0 100n
+C501 pre 0 1u
+* Combined PLDO1-3 test load, change ihigh to 1.1 for stress case.
+Vcmd cmd 0 PWL(0 0 2m 0 3m 1 20m 1 21m 0)
+Xpldo pre cmd 0 BP_LOAD ihigh=0.4
+XU4201 pre en85 out85 fb85 pg85 nr85 0 BP_TPS7A91
+XU4202 pre en18 out18 fb18 pg18 nr18 0 BP_TPS7A91
+* Synthetic PLDO1 and PLDO4, 2 ms apart. Pullup rail removed first.
+Vp1 en85 0 PWL(0 0 3m 0 3.1m 1.8 20m 1.8 20.1m 0)
+Vp4 pull 0 PWL(0 0 5m 0 5.1m 3 18m 3 18.1m 0)
+C4201 pre 0 22u
+R4201 en85 0 100k
+C4202 nr85 0 10n
+R4202 out85 fb85 1k
+R4203 fb85 0 16k
+C4203 out85 0 22u
+R4204 out85 0 150
+R4205 pull pg85 22k
+C4204 pre 0 22u
+R4206 pg85 en18 2.2k
+R4207 en18 0 100k
+C4207 en18 0 22n
+C4205 nr18 0 10n
+R4208 out18 fb18 15k
+R4209 fb18 0 12k
+C4206 out18 0 22u
+R4210 out18 0 100
+R4211 pull pg18 22k
+C2110 out85 0 4.7u
+C2111 out18 0 4.7u
+C2112 out18 0 1u
+C3402 out18 0 1u
+C3405 out18 0 4.7u
+R2703 nv85 out85 0.1
+R2704 nv18 out18 0.1
+C2703 nv85 0 1u
+C2704 nv18 0 100n
+* Stress loads only after startup, off before shutdown.
+I85 out85 0 pulse(0 100m 12m 100u 100u 4m 40m)
+I18 out18 0 pulse(0 420m 12m 100u 100u 4m 40m)
+Inv85 nv85 0 pulse(0 100m 12m 100u 100u 4m 40m)
+Inv18 nv18 0 pulse(0 100m 12m 100u 100u 4m 40m)
+.tran 2u 27m
+.print tran v(pre) v(out85) v(pg85) v(en18) v(out18) v(pg18) v(nv85) v(nv18)
+.end

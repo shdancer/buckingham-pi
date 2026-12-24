@@ -1,0 +1,26 @@
+* Reverse step after U2604 already on. Illustrative conductive interval only.
+* Time zero is a settled 5.10 V board. Peer switches to 5.25V in 10 ns.
+* Branch timing imposed, no claim for comparator latency or peak rating.
+.subckt reverse mon params: latency=1u cable=0.2
+Vboard vin 0 5.1
+Vpeer pc 0 PWL(0 5.1 1u 5.1 1.01u 5.25)
+Rwire pc bus {cable}
+Cbus bus 0 4.9u
+Vctl on 0 pulse(1 0 {1u+latency} 1n 1n 50u 100u)
+Sbfet bus vin on 0 block
+.model block sw(ron=0.0282 roff=1e12 vt=0.5 vh=0.01)
+Bimon mon 0 v=i(Vboard)
+.ends reverse
+Xmid mid reverse
+Xshort fast reverse latency=0.25u
+Xlong slow reverse latency=3u
+Xwire shortwire reverse cable=0.05
+* Same board, completely unpowered, external VBUS held by peer.
+* Measure only the known resistor loads. No route to the dead 5V rail in ideal off state.
+Vexternal ext 0 PWL(0 5 4u 5 5u 12 9u 12 10u 20)
+Rbleed ext 0 10k
+Rtop ext sense 100k
+Rbottom sense 0 10k
+.save v(mid) v(fast) v(slow) v(shortwire) v(ext) v(sense) i(Vexternal)
+.tran 2n 14u 0 2n
+.end

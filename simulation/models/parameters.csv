@@ -1,0 +1,64 @@
+子电路,参数与单位,来源与定位,取值性质与限制
+BP_R,rval 见 coverage.csv 单位 Ω，delta 为相对偏差,docs/parts-a0.csv 与对应页 Value,按标称，0 Ω 跳线暂用 1 mΩ 数值占位。delta=0 未含容差和温漂
+BP_MLCC,cnom 见 coverage.csv 单位 F，factor=1，delta=0，esr=1 µΩ，esl=1 fH,docs/parts-a0.csv 与对应页 Value,容量为图纸值。寄生为近理想数值占位，factor 和 delta 分别用于偏压降额及容差，不用于高频结论
+BP_COIL,绕组串联 DCR，跨接 Cp=1/((2π×SRF)²×Lnom),集中参数等效关系,delta 只改 L。自谐振点估算，未拟合 Q 和交流损耗
+BP_FTC252012SR24MBCD,L=240 nH，DCR 典型/最大 6.5/8.5 mΩ，SRF 108 MHz，Isat 典型 10 A,IO-A0/cjiang_FTC Rev.10 p22,零偏置 1 MHz。默认典型 DCR，接近饱和不适用
+BP_FTC252012SR47MBCA,L=470 nH，DCR 典型/最大 13/19 mΩ，SRF 64 MHz，Isat 典型 7.5 A,IO-A0/cjiang_FTC Rev.10 p22,零偏置 1 MHz。缺少 L(I) 曲线，未加入虚构拐点
+BP_FTC252012S1R0MBCA,L=1 µH，DCR 典型/最大 35/42 mΩ，SRF 45 MHz，Isat 典型 5.6 A,IO-A0/cjiang_FTC Rev.10 p22,零偏置 1 MHz。仅小信号或远离饱和
+BP_HCM0703_4R7,4.7 µH，37 mΩ，8691.03 Ω，8.24 pF,Eaton HCM0703 Spice 2018-04 表1与图1，DC-A0/Eaton_HCM0703 TD4085 p2,采用简化线性网络。DCR 上限 40 mΩ，未复刻原厂 LTspice 开关网络
+BP_BVD,给定负载频率 fnom，用 Lm=(1+Cm/(C0+CL))/((2πfnom)²Cm),BVD 无损近似，串联 Rm Lm Cm 与 C0 并联,负载在外接，Cm=5 fF 为灵敏度假设。仅研究负载牵引
+BP_X252024MOB4SI,24 MHz，Rm=100 Ω，C0=3 pF，CL=12 pF,IO-A0/YXC_YSX221SL p1 及 docs/schematic-a0.md 第06页记录,前两项寄生取系列上限，12 pF 是项目选型条件。Cm 未知，不能据此判断起振
+BP_NX2520SA_26,26 MHz，Rm=60 Ω，CL=8 pF，C0=2 pF,IO-A0/NDK_NX2520SA 12A_0906 p1 及 docs/ufs-a0.md,20–30 MHz 档 ESR 上限。C0 和 Cm 均为试探值
+BP_TS1088,闭合 100 mΩ，开路 100 MΩ,IO-A0/XUNPU_TS-1088R-02026 A p1,按接触及绝缘边界近似。常开，抖动由外部激励提供
+BP_HDR,单触点默认 20 mΩ，各连接器 rc 见 coverage.csv,IO-A0/BOOMELE_1x3 p1 §1-2 及 interfaces.md 逐料号触点表,单个配对点串阻。新接口各用自己的 rc，未计线缆
+BP_TF01A,单触点 50 mΩ，开路 10 GΩ,IO-A0/HRO_TF-01A 2014-09-29 p1 及原理图07页,仅使用插卡闭合关系。两阻值均为假设，图纸的 1 A 额定不构成接触电阻数据
+BP_DC005,每触点初始 50 mΩ，可改 80 mΩ，绝缘 100 MΩ,DC-A0/XKB_DC-005-5A-2.5 A1 p1 §1-2/3 与触点图,初始及 5000 次后上限。按每个电流路径独立取上限作保守场景。触点3为常闭，实板未接
+BP_SCHOTTKY,正向 I=0/0.1/1/3 A 分段直线，反向按 40 V 最大漏电作割线,项目折线近似,0.2 V 起点是假设。只考察 0.1–3 A 正向和反向静态敏感性，不适合微安正向及反向恢复
+BP_1N5819WS,v01/v1/v3=0.30/0.43/0.66 V，irev=0.5 mA，cj=85 pF,IO-A0/Hottech_1N5819WS pp1–2 版次待核,25 °C 正向曲线目读，C 取约 4 V 反偏。另扫 1/3 A 压降上限 0.60/0.90 V。反漏为上限
+BP_SS34_MDD,v01/v1/v3=0.34/0.43/0.55 V，irev=0.5 mA，cj=250 pF,DC-A0/MDD_SS34 2024A5 p1 表与 p2 图3,低电流点目读，3 A 取最大压降，漏电取 25 °C 上限。C 取 4 V 反偏 1 MHz 典型，不用 Vishay 参数
+BP_SMAJ13CA,13 V/1 µA，15.9 V/1 mA，21.5 V/18.6 A,DC-A0/Littelfuse_SMAJ13CA 2015-11-20 p2 13CA 行,双向对称，Vbr 可扫 14.4–15.9 V，10/1000 µs 端点拼接，不代表真实脉冲能量及动态特性
+BP_PESD5V5C1BL,0.245 pF 典型/0.3 pF 最大，5.5 V 下 1 nA 典型/50 nA 最大,IO-A0/Nexperia_PESD5V5C1BL 2023-04-06 p4,25 °C，0 V 1 MHz 电容，未触发区 |V|≤5.5 V，漏电割线
+BP_PESD_TLP_POST,8 A 下 5.4 V，10 A 附近 0.35 Ω,IO-A0/Nexperia_PESD5V5C1BL 2023-04-06 p4,TLP 已触发支路局部近似，仅单独用于 8–10 A。没有自动触发和保持，不可跨接工作信号
+BP_HYST,阈值取上下门限中点，回差取半差,电压控制开关等效,逻辑 0/1 V，1 Ω 与 1 TΩ 和 1 MΩ 下拉仅用于内部数值隔离
+BP_AGE,1 nF 和 1 µA 得 1 V/ms，复位等效 100 Ω,内部归一化计时器,数值构造。须从关闭状态启动，不能在 DC 初始点推断启动延迟
+BP_RAIL,rout 和 trise 由主模型传入，电流上限取额定输出,项目一阶近似,单向供电，LDO 按电流回算，Buck 按功率回算。额定钳位仅限制适用域，不代表芯片过流点
+BP_BUCK,gmout=500 S，压差斜率 100 S，eta=0.88，限幅取标称负载,docs/dc-a0.md 并发预算及项目假设,效率和跨导只为灵敏度参数。开关节点和外置电感合并到输出端，FB 在外部分压
+BP_TMI3112H,输入 2.7–5.5 V，UVLO 2.4/2.0 V，OVP 5.85 V，EN 1.15/1.0 V，Vfb 0.588/0.600/0.612 V，tss 0.7/1/1.3 ms，IQ/ISD 40/0.1 µA,IO-A0/TMI_TMI3112H V1.1 pp1/4/10,2 A 额定作限幅，tss 暂按全斜坡。EN 上升可扫 0.9–1.4 V。非 PWM 波形模型
+BP_TMI3255S,输入 4.5–18 V，UVLO 4.2/3.6 V，OVP 19 V，EN 1.05/0.93 V，Vfb 0.591/0.600/0.609 V，IQ/ISD 340/5 µA,DC-A0/TMI_TMI3255S V0.1 pp1/4–5,5 A 额定作限幅，EN 延迟 300 µs，10–90% 0.4/0.6/0.9 ms，ifb 默认零可扫 ±0.5 µA。未建 COT 控制律
+BP_SGM2590D,2.5–6 V，UVLO 2.23/2.13 V，Ron 65 mΩ，Rdis 47 Ω，EN 下拉 1.2 MΩ，IQ/ISD 27/0.28 µA,SGM2590_SGM2590D Rev.A.4 pp3–4/8–9,EN 阈值 0.8 V 是 0.4–1.2 V 未定义区中点。Ron 可改 98/125 mΩ 作 +85/+125 °C 边界
+BP_SGM2590D,ILIM=6.612/(Rk^0.982) A，A0 4.7 kΩ，td10=1.1 ms，tr1090=1.3 ms,同手册 p9 式1 与 p4 时序表及 p8,100 Ω 和 0.1 µF 典型条件，fold=1 强制 60% 短路场景。反向理想截止，忽略关断传播和温保
+BP_TPS259474A,Ron 28.2/45 mΩ，UV/OV/PGTH 上升 1.20 下降 1.09 V，ILM 750 Ω 对应 3.960/4.452/4.840 A,DC-A0/TI_TPS25947_SLVSFC9C pp9–12 §7.3,12 V 应用。三组门限共用可扫值，上升 1.183–1.223 V，下降 1.076–1.116 V。反灌理想截止
+BP_TPS259474A,3.3 nF 下 td10=2.35 ms、0.61 V/ms，Ctimer 2.2 nF×1.51 V/1.8 µA，恢复 15 kΩ，重试 110 ms，PG 12 µs,同手册 pp10–12 §7.3.5.1 和 docs/dc-a0.md 第12页,斜率随电容反比近似。PG 开漏低态 10 Ω 为假设，仅延迟置高。普通过流消隐后断开，重试从跳闸起算，未建冷却、快速短路和器件应力
+BP_RK806S5,时槽 0.96/1/1.04 ms，默认电压及额定电流见 rk806s.lib 每路实例，RESETB 槽12,soc/RK806S_Datasheet_V1.5 pp19–24/31 表4-3，硬件指南 V1.1 pp51/70,主片，槽1为运行许可。vbok 2.8 V，PLDO4 默认 3.0 V，项目另查 3.3 V。不模拟 OTP、I²C 和真实故障状态
+BP_RK806S5,外反馈基准 0.495/0.5/0.505 V，FB5/6/9 比值 0.499/0.22/1.2,同手册 pp19–21/31–32 及 A0 第03–04页 R301/302、R403/404、R401/402,其余假设为 trise 300 µs、rb/rl 10/50 mΩ、eta 0.88、EXT 高电平随 SYS、RESET 低态 10 Ω
+BP_LOAD,控制 0–1 V，电源低于 100 mV 线性折返,数值正则化,不代表掉电特性。命令边沿由使用者指定
+BP_AMDLA7030Q_3R3MT,3.3 µH ±20% 和 19/22 mΩ 典型/最大，Irms 6 A，Isat 8.5 A,NV-A0/Abracon_AMDLA7030Q 2020-05-01 p1,25 °C 串联 RL，delta 默认 0，未建饱和及自谐振
+BP_FTC252012S2R2MBCA,2.2 µH 和 55/79 mΩ 典型/最大，Irms 3.2 A 典型，Isat 3.8 A 典型,ETH-A0/FTC_Rev1.0 PDF p11 料号行及 p23 曲线,1 MHz 零偏置，delta 默认 0，不推算大电流下电感
+BP_X322512MSB4SI,12 MHz 和 CL 20 pF，C0 ≤3 pF，ESR ≤80 Ω,Interfaces-A0/C9002 p1 YSX321SL 12–15 MHz 表及商城 C9002 料号属性,取两个上限，Cm=5 fF 假设。只作负载牵引
+BP_QT252S_37M4,37.4 MHz 和 CL 18 pF，C0 ≤3 pF，ESR ≤60 Ω,Interfaces-A0/C5714913 Rev.1.08 pp1–2 后缀 J,取两个上限，Cm=5 fF 假设。温区和振荡裕量待核
+BP_ESD73034D_ES,每线对地 0.18/0.20 pF 和 3.3 V 漏电 1/100 nA 典型/最大,IO-A0/ElecSuper_ESD73034D-ES Rev.1.5 pp2–3 表2及表4,0 V 1 MHz 电容和线性漏电近似，未计通道间耦合
+BP_ESD73034_POST,1 A 与 6 A 典型钳位 2.5/5.5 V，最大 4/7 V,IO-A0/ElecSuper_ESD73034D-ES Rev.1.5 p3 表4,仅触发后 8/20 µs 两点割线，反向对称假设。禁止并入常态负载
+BP_B5819W_JD,0.1 A 约 0.50 V，1/3 A 上限 0.60/0.90 V，40 V 漏电上限 1 mA，Cj 典型 110 pF,Interfaces-A0/C2685454 2020.06 pp1–2 图3 的 40 V 曲线,25 °C 混合包络。0.1 A 以下 40 mV 指数尺度为假设。HDMI 低电流必须实测
+BP_KT0603R,1/5/10/20 mA 约 1.86/1.94/2.00/2.08 V，20 mA 规格 1.8–2.4 V,Interfaces-A0/C2286 pp3 和 5 第7节,25 °C 曲线目读。零点 1.75 V 假设，dv 整体平移。限 1–20 mA
+BP_KT0805G,1/5/10/20 mA 约 2.38/2.64/2.85/3.05 V，5 mA 规格 2.6–3.1 V,Interfaces-A0/C2297 pp3 和 5 第7节,25 °C 曲线目读。零点 2.2 V 假设，dv 整体平移。限 1–20 mA
+BP_IO_NMOS,沟道电阻 rbase+alpha/过驱电压，单位 Ω 和 Ω·V，体二极管指数尺度 50 mV,依据如下两行的两个导通点拟合，方法见 interfaces.md,双向小电流开关，二极管仅一个约束点。无恒流区及恢复模型
+BP_WNM6002_3,VT 0.8/1.3/2 V，4.5/10 V 典型 1.7/1.4 Ω，Ciss/Coss/Crss=23.37/7.33/5.2 pF，体二极管 0.9 V@0.3 A,Interfaces-A0/C501342 Rev.1.1 p3,采用典型导通值，寄生电容定于 25 V 1 MHz。不可验证 TMDS
+BP_2SK3018_SLK,VT 0.8–2 V，4.5/10 V 最大 8/7.5 Ω，Ciss/Coss 最大 50/25 pF，体二极管 ≤1.5 V@0.2 A,Interfaces-A0/C2681369 Slkor p2,VT 中点 1.4 V 和 Cgd 5 pF 是假设。按 25 V 1 MHz 电容上限扫描
+BP_HR_PAIR,全绕组开路电感 350 µH，变比 1CT比1CT，kc=0.9999 和每半绕组 rh=0.1 Ω,ETH-A0/HR911130C_RevB p1 原理图及 OCL,100 kHz 100 mV 加 8 mA 偏置下的下限。kc 和 rh 为数值假设
+BP_HR911130C,四组 BP_HR_PAIR，次级各 75 Ω 汇接 1 nF 至 P10,ETH-A0/HR911130C_RevB p1 Schematics,四对低频拓扑。1 TΩ 仅为直流参考。不含共模扼流圈及 LED，不验证隔离
+BP_HUSB311BLA,UVLO 2.70/2.64 V，Rd 5.1 kΩ，Rp 80 µA，工作电流 2 mA，开漏等效 200 Ω,Interfaces-A0/C7471922 Rev.2.6 pp6–7 和 11,源与中断外控。断电 Rd 等同正常值为假设，Rp 余量 0.1 V 假设，未实现 PD
+BP_CH334H,复位上拉约 25 kΩ，XI/XO 各约 16 pF，睡眠 120 µA，单下行高速 42 mA，四个高速 85 mA,Interfaces-A0/C3034270 V2.91 pp11 和 19 和 26,V5 与 VDD33 同接 3.3 V 的场景负载，外部控制，未模拟枚举
+BP_RTL8211F_CG,ALDPS 43.8 mW，1 A 供电压力，1.8 V LDO，复位输入漏电上限 0.5 µA,ETH-A0/RTL8211F_Rev1.4 PDF pp16 和 37 和 59–60 和 63,2.97 V 使能假设，1.5 ms 就绪窗口作线性斜坡假设，0.1 Ω 假设。1 A 非运行实测
+BP_AP6275S,VBAT 3.3 V 峰值 1.2 A，VDDIO 1.68–1.98 V，高电平下限 0.65×VDDIO,Interfaces-A0/AMPAK_AP6275S_Rev2.7 PDF p8 和 p34 §8.1,峰值由外部脉冲触发，空闲和 IO 电流未给默认置零。无射频和协议行为
+BP_TPS22975,3.3 V 输入和 5 V 偏置，CT 1 nF 时 tr1090=1.19 ms，Ron 16 mΩ，Rpd 230 Ω，IQ 37 µA,IO-A0/TI_TPS22975 SLVSDD0B pp4–5 和 7 及 15 表1–2,仅电源稳定后使能，td10=556 µs 是插值，0.8 V 门限和 2.5 V 偏置截止为假设。无热和反灌模型
+BP_LIMING_25M,25 MHz，cload=12 pF，csh=3 pF，rmot=40 Ω，cmot=5 fF,Sequence-review-A0/LIMING_3225-25-12-10-10_4B_Rev1.pdf Rev1 p4,静容和串联电阻取上限。动容假设，动感由 BP_BVD 推算。仅负载牵引，不判起振
+BP_01EC1801,220 µF ±20% / 16 V，delta=0，esr=0.965 Ω，rleak=454545 Ω,Interfaces-A0/C2833300.pdf KNSCHA SHG p2 表1 01EC1801,20 °C 120 Hz 标称容量下按损耗角上限折算。漏电按额定电压 2 min 上限等效。不可预测高频阻抗或反接
+BP_TPS7A91,vref=0.8 V，inr=6.2 µA，rtail=280 kΩ，ven=0.75 V，pgfall=0.889，gmout=500 S，rpass=0.2 Ω，ilim=1.7 A，iq=2.1 mA，ifb=0,Power-review-A0/tps7a91.pdf TI SBVS282A pp4–6、15、17、21–22 及 models/revision42.md,慢启动和 PG 时序近似。门限中点及跨导为假设，压差按上限线性化。无反灌和热模型
+BP_SMAJ20A,正向 VBUS 浪涌击穿起点 24.5 V 可扫至 22.2 V，12.3 A 对应 32.4 V,Littelfuse SMAJ20A 见 docs/port-protection-a0.md 与 C148209,仅反向雪崩折线。忽略漏电和动态，不用于证明保护
+BP_ESDA7P120,1 mA 典型 6.8 V 最小 6.4 V，120 A 端点取 11.5 V,System-protection-A0/C2969802.pdf ST DocID030241 Rev3 表1–2,两段折线作敏感度。混合不同规格点，非实测曲线
+BP_RL470,470 µF ±20% 单颗 ESR 20 mΩ,System-protection-A0/C53237865.pdf 第2页,100 kHz 的 ESR 简化为常数。封装和走线电感另设
+BP_TLV9021,开漏低阻假设 40 Ω 和 10 pF，阈值由外部反馈决定,Port-protection-A0/C32712901.pdf ZHCSLH0F pp3、6、8、22,未含失调和延迟，供电低于 1.5 V 仅作高阻假设
+BP_LVC17,单路上升和下降门限假设 1.05 和 0.55 V,Port-protection-A0/C10429.pdf 和 C68245.pdf 见 docs/port-protection-a0.md,仅按 1.8 V 供电和施密特功能，未拟合实际门限
+BP_LVC11,三输入与，0.9 V 逻辑边界假设,Port-protection-A0/C282348.pdf 功能表,1.8 V 下逻辑近似，未模拟延迟
+BP_LVC74,正沿 D 触发器异步低清零，PRE 高,Port-protection-A0/C70285.pdf SCES794E 功能表,内部 10 pF 和 100 Ω 仅为状态存储，未含亚稳态和上电不确定区
+BP_TPS259470A,2 V/ms，1.111 A，45 mΩ，17 mV 正向偏移,DC-A0/TI_TPS25947_SLVSFC9C.pdf pp7–11、29–35、38,仅正向通路。FLT 另由工况驱动，动态反向单独扫延时，不含折返和热关断

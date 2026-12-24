@@ -1,0 +1,24 @@
+* A0 U4401 raw regulator failure. Trip at injected edge plus response time.
+* Explicit delay sweep, net drive amplitude and source resistance assumptions.
+.subckt path out raw params: rs=0.2 delay=1.2u available=832u
+Rwire raw src {rs}
+Vctl on 0 pulse(1 0 {2u+delay} 1n 1n 100u 200u)
+Sfet src out on 0 pfet
+.model pfet sw(ron=45m roff=1e12 vt=0.5 vh=0.1)
+Rbulk out x 10m
+Cstore x 0 {available}
+Bav out 0 i=120*max(0,(v(out)-6.8)/4.7)
+.ends path
+Vraw raw 0 PWL(0 5.223 2u 5.223 2.05u 12 10u 12 10.05u 5.1)
+R4401 raw uv 510k
+R4402 uv 0 200k
+R4403 raw ov 34.8k
+R4404 ov 0 10k
+Xweak weak raw path rs=0.5
+Xtyp typ raw path
+Xlow low raw path rs=0.05
+Xlong delayed raw path rs=0.05 delay=5u
+Xone single raw path rs=0.05 delay=5u available=376u
+.save v(raw) v(uv) v(ov) v(weak) v(typ) v(low) v(delayed) v(single)
+.tran 5n 15u 0 5n
+.end

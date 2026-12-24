@@ -1,0 +1,34 @@
+Independent power scenarios, synthetic controls, not the board netlist
+.include models/buckingham.lib
+Vpre vin 0 3.3
+Vbias bias 0 5
+Ven en 0 pulse(0 3.3 1m 1u 1u 6m 25m)
+* Reference load for table 1; separate lightly loaded channel for QOD.
+Xin vin bias en out 0 BP_TPS22975
+Cin vin 0 1u
+Cout out 0 100n
+Rload out 0 10
+Xqd vin bias en qout 0 BP_TPS22975
+Cqd qout 0 10u
+* Independent interface loads on a stiff supply.
+Vio vio 0 1.8
+Vaux aux 0 3.3
+Vactive demand 0 pulse(0 1 3m 10u 10u 1m 20m)
+Xphy aux v18 phy_rst demand 0 BP_RTL8211F_CG
+Cpad v18 0 1u
+Rreset aux phy_rst 4.7k
+Creset phy_rst 0 100n
+Xradio aux vio vio 0 demand 0 BP_AP6275S
+Xhub aux hub_rst xi xo demand 0 BP_CH334H
+Chub hub_rst 0 1n
+Rxi xi 0 1g
+Rxo xo 0 1g
+Xcc aux cc1 cc2 alert demand demand 0 BP_HUSB311BLA
+Rcc1 cc1 0 5.1k
+Rcc2 cc2 0 5.1k
+R2303 vio alert 2.2k
+* Worst-case internal pull-down scenario.
+Rpad alert 0 10k
+.tran 1u 16m
+.print tran v(out) v(qout) v(v18) v(phy_rst) v(hub_rst) v(cc1) v(alert) i(Vaux)
+.end

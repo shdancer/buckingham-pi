@@ -1,0 +1,17 @@
+One energized MDI pair, three terminated. Low frequency topology only.
+.include models/buckingham.lib
+Vtest stim 0 dc 0 ac 0.1
+Rsrc stim p2 100
+Rreturn p3 0 1m
+Cct pct 0 10n
+Xjack pct p2 p3 p4 p5 p6 p7 p8 p9 0 j1 j2 j3 j4 j5 j6 j7 j8 BP_HR911130C
+Rb p4 p7 100
+Rc p5 p6 100
+Rd p8 p9 100
+Rao j1 j2 100
+Rbo j3 j6 100
+Rco j4 j5 100
+Rdo j7 j8 100
+.ac dec 50 10k 1meg
+.print ac vm(p2,p3) vm(j1,j2) vm(j3,j6)
+.end

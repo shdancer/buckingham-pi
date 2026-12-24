@@ -1,0 +1,29 @@
+Forward and clamp anchors plus small-signal resonators
+.include models/buckingham.lib
+Vstep step 0 0
+Efwd df 0 step 0 0.66
+Vf df f 0
+Xhot f 0 BP_1N5819WS
+Emdd dm 0 step 0 0.55
+Vm dm m 0
+Xmdd m 0 BP_SS34_MDD
+Etvs dt 0 step 0 21.5
+Vt dt t 0
+Xt t 0 BP_SMAJ13CA
+Vac acp 0 dc 0 ac 1
+Xl24 acp 0 BP_FTC252012SR24MBCD
+Xl47 acp 0 BP_FTC252012SR47MBCA
+Xl1 acp 0 BP_FTC252012S1R0MBCA
+Xl4 acp 0 BP_HCM0703_4R7
+Xesd acp 0 BP_PESD5V5C1BL
+V24 q24 0 dc 0 ac 1
+X24 q24 0 BP_X252024MOB4SI
+C24 q24 0 12p
+V26 q26 0 dc 0 ac 1
+X26 q26 0 BP_NX2520SA_26
+C26 q26 0 8p
+.dc Vstep -1 1 0.001
+.print dc v(f) i(Vf) v(m) i(Vm) v(t) i(Vt)
+.ac lin 3001 23meg 27meg
+.print ac im(V24) im(V26) im(Vac)
+.end

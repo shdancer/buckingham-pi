@@ -1,0 +1,13 @@
+U2302 open drain, low pulse and independent supply ramp
+.include models/compat/SN74LVC1G07_ps.lib
+Vio vcc 0 PWL(0 0 100u 3.3 1m 3.3 1.1m 0)
+Vcmd cmd 0 pulse(0 3.3 200u 10n 10n 750u 2m)
+Rdrive cmd ctl 50
+R2306 ctl 0 10k
+C2310 vcc 0 100n
+XU2302 rst ctl vcc 0 SN74LVC1G07
+Rhub vcc rst 25k
+Ctrace rst 0 20p
+.tran 50n 1.2m
+.print tran v(vcc) v(ctl) v(rst)
+.end

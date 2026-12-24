@@ -1,0 +1,14 @@
+Reference only: TPS22975N has NO output discharge. Never assign to U3702.
+* Start in simulation/ and set ngbehavior=ps before source.
+.include models/compat/TPS22975N_reference_ps.lib
+Vpre vin 0 3.3
+Vbias bias 0 5
+Ven en 0 pulse(0 3.3 1m 1u 1u 6m 25m)
+Xref ct en vin vin out out 0 bias 0 TPS22975N_TRANS
+Cct ct 0 1n
+Cin vin 0 1u
+Cout out 0 100n
+Rload out 0 10
+.tran 1u 16m
+.print tran v(out) v(ct)
+.end

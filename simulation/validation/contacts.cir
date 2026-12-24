@@ -1,0 +1,23 @@
+Low-voltage contact and passive smoke test, not an assembled-board test
+.include models/buckingham.lib
+Vplug plus 0 5
+Vinsert ctl 0 pulse(0 1 1m 1u 1u 4m 10m)
+Xjack plus 0 center sleeve nc ctl 0 BP_DC005
+Xjack10 plus 0 barrel ret spare ctl 0 BP_DC005 rc=30m
+Rfuse barrel load 5.6m
+Rpair load ret 50
+Rfloat spare 0 100meg
+Rground ret 0 1meg
+Xtvs load ret BP_SMAJ20A
+Rnc plus nc 100k
+Rref sleeve 0 1meg
+Rdc center sleeve 50
+Xhdr plus feed BP_HDR
+Xsocket feed card ctl 0 BP_TF01A
+Xload card 0 BP_R rval=100
+Xcap card 0 BP_MLCC cnom=10u esr=20m esl=1n
+Ipost 0 post 8
+Xpost post 0 BP_PESD_TLP_POST
+.tran 1u 9m
+.print tran v(center,sleeve) v(nc) v(card) v(post)
+.end

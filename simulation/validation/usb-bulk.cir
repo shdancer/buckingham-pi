@@ -1,0 +1,10 @@
+A1 VBUS - replace ramp and feed impedance with measured port later
+.include models/buckingham.lib
+Vport supply 0 PWL(0 0 1m 0 3m 5 12m 5 14m 0)
+Rfeed supply vbus 100m
+Xc2602 vbus 0 BP_01EC1801
+C2603 vbus 0 100n
+Itest vbus 0 pulse(0 100m 6m 20u 20u 2m 20m)
+.tran 2u 18m
+.print tran v(vbus) i(Vport)
+.end

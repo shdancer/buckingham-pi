@@ -1,0 +1,11 @@
+* Buckingham Pi A0. Resolve paths from simulation/, no analysis directives.
+.include models/passive/passive.lib
+.include models/passive/protection.lib
+.include models/custom/control.lib
+.include models/custom/switches.lib
+.include models/custom/bucks.lib
+.include models/custom/rk806s.lib
+.include models/custom/loads.lib
+.include models/passive/interfaces.lib
+.include models/custom/interfaces.lib
+.include models/custom/tps7a91.lib

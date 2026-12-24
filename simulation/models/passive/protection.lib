@@ -1,0 +1,38 @@
+* Positive current A to K. Four-point continuous linear forward approximation.
+* Reverse leakage is only a secant. No avalanche or thermal model.
+.subckt BP_SCHOTTKY a k params: v01=0.30 v1=0.43 v3=0.66 irev=500u vrated=40 cj=85p
+Biv a k i=min(v(a,k),0)*irev/vrated
++ +0.1*min(max((v(a,k)-0.2)/(v01-0.2),0),1)
++ +0.9*min(max((v(a,k)-v01)/(v1-v01),0),1)
++ +2*max((v(a,k)-v1)/(v3-v1),0)
+Cj a k {cj}
+.ends BP_SCHOTTKY
+.subckt BP_1N5819WS a k params: v01=0.30 v1=0.43 v3=0.66 irev=500u cj=85p
+Xdi a k BP_SCHOTTKY v01={v01} v1={v1} v3={v3} irev={irev} cj={cj}
+.ends BP_1N5819WS
+.subckt BP_SS34_MDD a k params: v01=0.34 v1=0.43 v3=0.55 irev=500u cj=250p
+Xdi a k BP_SCHOTTKY v01={v01} v1={v1} v3={v3} irev={irev} cj={cj}
+.ends BP_SS34_MDD
+
+* Symmetric piecewise curve through (Vstand,leak), (Vbr,1mA), (Vcl,Ipk).
+.subckt BP_SMAJ13CA p n params: vstand=13 ileak=1u vbr=15.9 vcl=21.5 ipk=18.6
+Biv p n i=(v(p,n)>=0 ? 1 : -1)*(
++ ileak*min(abs(v(p,n))/vstand,1)
++ +(1m-ileak)*min(max((abs(v(p,n))-vstand)/(vbr-vstand),0),1)
++ +(ipk-1m)*max((abs(v(p,n))-vbr)/(vcl-vbr),0))
+.ends BP_SMAJ13CA
+
+* Port loading only. No snapback trigger. POST is a separate post-trigger branch.
+.subckt BP_PESD5V5C1BL p n params: cd=0.245p ileak=1n
+Cj p n {cd}
+Rleak p n {5.5/ileak}
+.ends BP_PESD5V5C1BL
+.subckt BP_PESD_TLP_POST p n params: rdyn=0.35 v8=5.4
+Rdc p n 1e10
+Bpost p n i=(v(p,n)>=0 ? 1 : -1)*max(0,abs(v(p,n))-v8+8*rdyn)/rdyn
+.ends BP_PESD_TLP_POST
+
+* Positive surge only, no reverse leakage model.
+.subckt BP_SMAJ20A k a params: knee=24.5
+Bclamp k a i=max(0,v(k,a)-knee)*12.3/(32.4-knee)
+.ends BP_SMAJ20A

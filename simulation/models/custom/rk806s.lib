@@ -1,0 +1,35 @@
+* RK806S-5 master, board power ports (not package pins). Slot 1 = start edge.
+* RUN is external sequence permission, not the physical PWRON pin.
+* SYS feeds all bucks, PLDO4/5/6. VP feeds PLDO1..3, VN feeds NLDO1..5.
+.subckt BP_RK806S5 sys vp vn run ext rstb g
++ b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 p1 p2 p3 p4 p5 p6 n1 n2 n3 n4 n5
++ params: slot=1m trise=300u vp4=3.0 vp5=3.3 eta=0.88 rb=0.01 rl=0.05
++ vfb=0.5 ratio5=0.499 ratio6=0.22 ratio9=1.2 vbok=2.8
++ vb1=0.85 vb2=0.75 vb3=0.85 vb7=0.75
+Bgo go g v=(v(run,g)>0.5 ? (v(sys,g)>vbok ? 1 : 0) : 0)
+Bext ext g v=v(go,g)*max(0,v(sys,g))
+Xseq go g age BP_AGE span={(12*slot+trise)*1000+1}
+Brst rstb g i=(v(age,g)*1m>11*slot ? v(rstb,g)/1e10 : v(rstb,g)/10)
+* Buck outputs sensed after L. FB5/6/9 ratios are top/bottom resistances.
+Xb1  sys g age b1  BP_RAIL vset={vb1} tstart={slot} trise={trise} rout={rb} imax=6.5 eta={eta}
+Xb2  sys g age b2  BP_RAIL vset={vb2} tstart={slot} trise={trise} rout={rb} imax=5 eta={eta}
+Xb3  sys g age b3  BP_RAIL vset={vb3} tstart={slot} trise={trise} rout={rb} imax=5 eta={eta}
+Xb4  sys g age b4  BP_RAIL vset=3.3 tstart={4*slot} trise={trise} rout={rb} imax=5 eta={eta}
+Xb5  sys g age b5  BP_RAIL vset={vfb*(1+ratio5)} tstart={slot} trise={trise} rout={rb} imax=3 eta={eta}
+Xb6  sys g age b6  BP_RAIL vset={vfb*(1+ratio6)} tstart={6*slot} trise={trise} rout={rb} imax=3 eta={eta}
+Xb7  sys g age b7  BP_RAIL vset={vb7} tstart={slot} trise={trise} rout={rb} imax=3 eta={eta}
+Xb8  sys g age b8  BP_RAIL vset=1.8 tstart={2*slot} trise={trise} rout={rb} imax=3 eta={eta}
+Xb9  sys g age b9  BP_RAIL vset={vfb*(1+ratio9)} tstart={3*slot} trise={trise} rout={rb} imax=3 eta={eta}
+Xb10 sys g age b10 BP_RAIL vset=0.85 tstart={slot} trise={trise} rout={rb} imax=3 eta={eta}
+Xp1 vp  g age p1 BP_RAIL vset=1.8 tstart={2*slot} trise={trise} rout={rl} imax=0.5 linear=1
+Xp2 vp  g age p2 BP_RAIL vset=1.8 tstart={4*slot} trise={trise} rout={rl} imax=0.3 linear=1
+Xp3 vp  g age p3 BP_RAIL vset=1.2 tstart={3*slot} trise={trise} rout={rl} imax=0.3 linear=1
+Xp4 sys g age p4 BP_RAIL vset={vp4} tstart={4*slot} trise={trise} rout={rl} imax=0.5 linear=1
+Xp5 sys g age p5 BP_RAIL vset={vp5} tstart={4*slot} trise={trise} rout={rl} imax=0.3 linear=1
+Xp6 sys g age p6 BP_RAIL vset=1.8 tstart={2*slot} trise={trise} rout={rl} imax=0.3 linear=1
+Xn1 vn g age n1 BP_RAIL vset=0.75 tstart={slot} trise={trise} rout={rl} imax=0.3 linear=1
+Xn2 vn g age n2 BP_RAIL vset=0.85 tstart={slot} trise={trise} rout={rl} imax=0.3 linear=1
+Xn3 vn g age n3 BP_RAIL vset=0.75 tstart={slot} trise={trise} rout={rl} imax=0.5 linear=1
+Xn4 vn g age n4 BP_RAIL vset=0.85 tstart={slot} trise={trise} rout={rl} imax=0.5 linear=1
+Xn5 vn g age n5 BP_RAIL vset=0.75 tstart={slot} trise={trise} rout={rl} imax=0.3 linear=1
+.ends BP_RK806S5

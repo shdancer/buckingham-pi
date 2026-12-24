@@ -1,0 +1,24 @@
+* 11 V fixed-rail budget reference and cable/plug sensitivity under constant power
+* Volts on main/aux are watts. 1ms through 7ms, see power-budget-a0.
+Vmain main 0 PWL(0 26.28326 3.5m 26.28326 3.6m 28.4535 4.5m 28.4535 4.6m 31.065 5.5m 31.065 5.6m 28.4535)
+Vaux aux 0 PWL(0 0.391725 0.5m 0.391725 0.6m 10.522725 1.5m 10.522725 1.6m 20.446425 2.5m 20.446425 2.6m 25.147125 3.5m 25.147125 3.6m 28.280925 5.5m 28.280925 5.6m 33.822528)
+.subckt entry p q jack bus aux draw heat params: loop=0.03 eta=0.85 feed=11.64 copper=0
+Vsrc src 0 {feed}
+Rjack src jack {loop}
+Rfuse jack joint 5.6m
+Rpcb joint node {copper+1u}
+Rmain node bus 45m
+Raux node aux 45m
+Bmain bus 0 i=v(p)/(eta*max(9,v(bus)))
+Baux aux 0 i=v(q)/(eta*max(9,v(aux)))
+Bdraw draw 0 v=-i(Vsrc)
+Bheat heat 0 v=v(draw)*v(draw)*loop
+.ends entry
+Xone main aux j1 ma1 ax1 a1 w1 entry
+Xtwo main aux j2 ma2 ax2 a2 w2 entry loop=0.06
+Xextra main aux j3 ma3 ax3 a3 w3 entry loop=0.06 copper=0.015 eta=0.8
+Bsys sys 0 v=v(main)/9.35
+Bauxiliary usb 0 v=v(aux)/9.35
+.save v(sys) v(usb) v(ma1) v(ax1) v(a1) v(w1) v(ma2) v(ax2) v(a2) v(w2) v(ma3) v(ax3) v(a3) v(w3)
+.tran 5u 7m 0 5u
+.end

@@ -1,0 +1,6 @@
+* Load ports are analog commands in V. Each supply folds back below 0.1 V
+* for numerical regularity. Commands and transition times are test inputs.
+.subckt BP_LOAD rail cmd g params: ilow=0 ihigh=1
+Bload rail g i=min(1,max(0,v(rail,g)/0.1))*(ilow+(ihigh-ilow)*min(1,max(0,v(cmd,g))))
+Rdc cmd g 1e12
+.ends BP_LOAD

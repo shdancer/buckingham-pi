@@ -1,0 +1,96 @@
+* A0 Type-C page 45. R/C actual values, threshold and logic timing approximations.
+* A comparator with the external feedback path, open drain and 10 pF load
+.subckt BP_TLV9021 plus minus out vdd g
+Bod out g i=(v(vdd,g)>1.5 ? (v(minus,g)>v(plus,g) ? v(out,g)/40 : 0) : 0)
+Cpar out g 10p
+.ends BP_TLV9021
+* one noninverting Schmitt channel, example rising/falling thresholds
+.subckt BP_LVC17 a y vdd g params: rise=1.05 fall=0.55
+Sgate vdd tmp a g sch
+Roff tmp g 1meg
+Bdrv y g v=v(tmp,g)
+.model sch sw(ron=10 roff=1e12 vt={(rise+fall)/2} vh={(rise-fall)/2})
+.ends BP_LVC17
+.subckt BP_LVC11 a b c y vdd g
+Bout y g v=(min(v(a,g),min(v(b,g),v(c,g)))>0.9 ? v(vdd,g) : 0)
+.ends BP_LVC11
+* Master samples when clock low. Slave takes stored value while clock high.
+* Async clear dominates slave. PRE tied high.
+.subckt BP_LVC74 ck d clr q vdd g
+Bclk nck g v=v(vdd,g)-v(ck,g)
+Bgate track g v=(v(ck,g)>1 ? (v(clr,g)>0.9 ? v(vdd,g) : 0) : 0)
+Sm master d nck g tr
+Rm master g 1e12
+Cm master g 10p
+Bbuf mb g v=(v(master,g)>0.9 ? v(vdd,g) : 0)
+Ss slave mb track g tr
+Rs slave g 1e12
+Cs slave g 10p
+Bclear clear g v=v(vdd,g)-v(clr,g)
+Bwipe wipe g v=(v(ck,g)>1 ? v(clear,g) : 0)
+Sreset master g wipe g tr
+Sc slave g clear g tr
+Bq q g v=(v(vdd,g)>1.5 ? (min(v(clr,g),v(slave,g))>0.9 ? v(vdd,g) : 0) : 0)
+.model tr sw(ron=100 roff=1e14 vt=1 vh=0.01)
+.ends BP_LVC74
+* Forward-only ideal-diode approximation. Dynamic reverse interval tested separately.
+.subckt BP_TPS259470A vin en ov out g params: imax=1.111
+Vhi hi g 1
+Sov hi inhibit ov g ovlo
+Rpd inhibit g 1meg
+.model ovlo sw(ron=1 roff=1e12 vt=1.145 vh=0.055)
+Bgo go g v=(min(v(en,g),v(vin,g)/2.25)>1.2 ? 1-v(inhibit,g) : 0)
+Ct ramp g 1n
+Bt g ramp i=(v(go,g)>0.5 ? min(2u,(6-v(ramp,g))/100) : -v(ramp,g)/1k)
+Bpath vin out i=(v(go,g)>0.5 ? min(imax,max(0,(min(v(vin,g),v(ramp,g))-v(out,g)-0.017)/0.045)) : 0)
+.ends BP_TPS259470A
+V18 vdd 0 1.8
+V33 s0 0 PWL(0 3.3 42m 3.3 42.01m 0 43m 0 43.01m 3.3)
+Vreset reset 0 PWL(0 1.8 21m 1.8 21.01m 0 22m 0 22.01m 1.8)
+Vreq req 0 PWL(0 0 2m 0 2.01m 1.8 9m 1.8 9.01m 0 12m 0 12.01m 1.8
++ 24m 1.8 24.01m 0 27m 0 27.01m 1.8 34m 1.8 34.01m 0 37m 0 37.01m 1.8)
+Vfault fault 0 pulse(0 1 32m 1u 1u 200u 100m)
+Sflt oc 0 fault 0 sw1
+.model sw1 sw(ron=1 roff=1e12 vt=0.5 vh=0.05)
+R2304 req 0 47k
+R2605 s0 oc 10k
+R2608 oc 0 47k
+R4501 vbus sense 100k
+R4502 sense 0 10k
+R4503 vdd ref 75k
+R4504 ref 0 2.2k
+R4505 vdd low 10k
+R4508 ok ref 510k
+XU4501 ref sense low vdd 0 BP_TLV9021
+XU4502a low ok vdd 0 BP_LVC17
+XU4503a req buf vdd 0 BP_LVC17
+XU4503b reset rst vdd 0 BP_LVC17
+XU4503c oc flt vdd 0 BP_LVC17
+R4506 buf wait 10k
+C4501 wait 0 100n
+XU4502b wait ck vdd 0 BP_LVC17
+XU4504 buf rst flt clr vdd 0 BP_LVC11
+XU4505 ck ok clr gate vdd 0 BP_LVC74
+R4507 gate 0 22k
+Vusb usb 0 5.1
+R2606 usb ov 34.8k
+R2607 ov 0 10k
+XU2604 usb gate ov vbus 0 BP_TPS259470A
+R2201 vbus 0 10k
+C2201 vbus 0 4.7u
+C2202 vbus 0 100n
+C2303 vbus 0 100n
+* First prepowered, then unplugged. Later a lower, sink-capable voltage.
+Vpeer peer 0 PWL(0 5 10m 5 11m 5.0)
+Vplug plug 0 PWL(0 1 4m 1 4.001m 0 18m 0 18.001m 1 20m 1 20.001m 0)
+Splug vbus cable plug 0 connector
+.model connector sw(ron=1m roff=1e12 vt=0.5 vh=0.05)
+Rcable cable peer 199m
+* External discharge fixture, NOT fitted to board
+Vdrain load 0 PWL(0 0 5m 0 5.01m 1 6m 1 6.01m 0 23m 0 23.01m 1 24m 1 24.01m 0 33m 0 33.01m 1 34m 1 34.01m 0)
+Sfixture vbus 0 load 0 dis
+.model dis sw(ron=30 roff=1e12 vt=0.5 vh=0.05)
+.save v(vbus) v(gate) v(req) v(ck) v(ok) v(clr) v(oc) i(Vpeer) i(Vusb)
+.options method=gear reltol=0.00001
+.tran 4u 46m 0 4u
+.end

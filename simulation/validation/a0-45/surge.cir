@@ -1,0 +1,37 @@
+* A0 45 - net downstream surge, positive current, zero incremental load
+* current per volt. Peak at 8 us and half at 20 us relative to injection.
+Vwave amps 0 PWL(0 0 2u 0 10u 12 22u 6 70u 0)
+.subckt BP_ESDA7P120 k a params: knee=6.8
+Bav k a i=1m*min(1,max(0,(v(k,a)-5.5)/(knee-5.5)))+119.999*max(0,(v(k,a)-knee)/(11.5-knee))
+.ends BP_ESDA7P120
+.subckt BP_RL470 p g params: cval=470u esr=20m
+Rloss p a {esr}
+Cbody a g {cval}
+.ends BP_RL470
+.subckt rail bus cmd params: start=5.223 n=2 cap=376u ceramic=1p leg=20m lead=1n knee=6.8 gain=1 clamp=1
+Vstart supply 0 {start}
+* Supply maintains starting voltage only. Cannot sink surge.
+Bfeed supply bus i=max(0,v(supply,bus)/0.045)
+Gpulse 0 bus cmd 0 {gain}
+Lpkg bus p {lead/n}
+Xbulk p 0 BP_RL470 cval={cap*n} esr={leg/n}
+Rcer bus c 3m
+Ccer c 0 {ceramic}
+Btap tap 0 v=v(bus)*clamp
+Ftap bus 0 Vmon {clamp}
+Vmon tap pin 0
+Xd202 pin 0 BP_ESDA7P120 knee={knee}
+.ends rail
+Xnom nominal amps rail cap=470u ceramic=172u
+Xder derated amps rail ceramic=80u
+Xlow polymer amps rail
+Xhigh late amps rail start=5.491
+Xone single amps rail start=5.491 n=1
+Xearly early amps rail start=5.491 n=1 knee=6.4
+Xesr cold amps rail start=5.491 leg=60m
+Xpeak stress amps rail gain=5 ceramic=80u
+Xno no_tvs amps rail gain=5 ceramic=80u clamp=0
+.save v(amps) v(nominal) v(derated) v(polymer) v(late) v(single) v(early) v(cold) v(stress) v(no_tvs)
+.options method=gear reltol=1e-5
+.tran 50n 85u 0 50n
+.end

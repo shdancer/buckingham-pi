@@ -1,0 +1,14 @@
+25 MHz PHY passive crystal - same component values for Y3101
+.include models/buckingham.lib
+Vtest src 0 dc 0 ac 1
+Rsrc src xo 1meg
+R2914 xo drv 1m
+Xy2901 xi drv BP_LIMING_25M
+C2903 xi 0 18p
+C2904 drv 0 18p
+* Include differential stray capacitance to put 9 pF + 3 pF across the crystal.
+Cstray xi drv 3p
+Rdc xi 0 1g
+.ac lin 6001 24.985meg 25.015meg
+.print ac im(Vtest) vm(xi,drv)
+.end

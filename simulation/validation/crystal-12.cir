@@ -1,0 +1,8 @@
+12 MHz passive resonator with a single equivalent load
+.include models/buckingham.lib
+Vtest port 0 dc 0 ac 1
+Xcrystal port 0 BP_X322512MSB4SI
+Cload port 0 20p
+.ac lin 4001 11.998meg 12.002meg
+.print ac im(Vtest)
+.end

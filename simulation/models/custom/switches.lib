@@ -1,0 +1,45 @@
+* SGM2590D. RILIM in ohms replaces external resistor. FOLD=0 normal, 1 forced short.
+.subckt BP_SGM2590D vin en out g params: rilim=4.7k ron=65m rdis=47
++ scalei=1 fold=0 vtrip=0.8 tr1090=1.3m td10=1.1m
+Ren en g 1.2meg
+Xuv vin g uv BP_HYST up=2.23 dn=2.13
+Bgo go g v=(v(en,g)>vtrip ? v(uv,g) : 0)
+Xtime go g age BP_AGE span={(td10+tr1090*1.5)*1000+1}
+Bfrac frac g v=min(1,max(0,0.1+(v(age,g)*1m-td10)*0.8/tr1090))
+Bpass vin out i=(v(go,g)>0.5 ?
++ min(6.612*scalei*(1-0.4*fold)/pow(rilim/1000,0.982),
++ max(0,(v(frac,g)*v(vin,g)-v(out,g))/ron)) : 0)
+Bdis out g i=(v(en,g)<vtrip ? v(out,g)/rdis : 0)
+Biq vin g i=(v(go,g)>0.5 ? 27u : 0.28u*min(1,max(0,v(vin,g))))
+Roff out g 1e10
+.ends BP_SGM2590D
+
+* TPS259474A board variant. Divider inputs are external. PG is open drain.
+* Fixed ILM=750 ohm calibration. No fast short-circuit or thermal protection.
+* Time state blank is 0..1 V. Trip at 1, retry near 0.02.
+.subckt BP_TPS259474A vin uv ov pgth pg out g params: ron=28.2m
++ itrip=4.452 cit=2.2n cdv=3.3n retry=110m vup=1.2 vdn=1.09
++ td10=2.35m slew=610 pgdelay=12u
+Xuv uv g uvok BP_HYST up={vup} dn={vdn}
+Xov ov g ovbad BP_HYST up={vup} dn={vdn}
+Xpg pgth g pgok BP_HYST up={vup} dn={vdn}
+Ruv uv g 1e12
+Rov ov g 1e12
+Rpgth pgth g 1e12
+Bvalid valid g v=v(uvok,g)*(1-v(ovbad,g))
+Xtrip blank g trip BP_HYST up=1 dn=0.02
+Bgo go g v=v(valid,g)*(1-v(trip,g))
+Xtime go g age BP_AGE span=100
+Bramp ramp g v=max(0,1.2+(v(age,g)*1m-td10)*slew*3.3n/cdv)
+Bpass vin sense i=(v(go,g)>0.5 ?
++ max(0,(min(v(vin,g),v(ramp,g))-v(out,g))/ron) : 0)
+Vmeas sense out 0
+Ctimer blank g 1n
+Btimer g blank i=(v(valid,g)<0.5 ? -0.01*v(blank,g) :
++ (v(trip,g)>0.5 ? -0.98n/retry :
++ (i(Vmeas)>itrip ? 1n*1.8u/(cit*1.51) : -1n*v(blank,g)/(15k*cit))))
+Bgood good g v=(v(ramp,g)>=v(vin,g) ? v(go,g)*v(pgok,g) : 0)
+Xdelay good g gd BP_AGE span=1
+Bpg pg g i=(v(gd,g)*1m>pgdelay ? v(pg,g)/1e10 : v(pg,g)/10)
+Roff out g 1e10
+.ends BP_TPS259474A

@@ -1,0 +1,16 @@
+* Divider, trip, and recovery. Slow raw ramps, no fast transient model.
+Vraw raw 0 PWL(0 0 6m 5.1 7m 5.1 8m 5.8 9m 5.1 10m 5.1 11m 4.7 12m 5.1)
+R4401 raw uv 510k
+R4402 uv 0 200k
+R4403 raw ov 34.8k
+R4404 ov 0 10k
+Vlogic vdd 0 1
+Suv vdd enabled uv 0 cmp
+Sov vdd over ov 0 cmp
+Ruv enabled 0 1meg
+Rov over 0 1meg
+.model cmp sw(ron=1 roff=1e12 vt=1.145 vh=0.055)
+Bgo permitted 0 v=v(enabled)*(1-v(over))
+.save v(raw) v(uv) v(ov) v(permitted)
+.tran 1u 12m 0 1u
+.end

@@ -1,0 +1,23 @@
+* U3702 disabled. Precharged caps. Optional uncharacterized body path.
+* Current monitor output in volts per amp. Clamp law assumed only.
+.subckt decay input output monitor params: cin=45u stay=1 discharge=100 knee=0.5
+Vhold src 0 3.316
+Vtime ctl 0 pulse(1 0 1m 1u 1u 100m 200m)
+Si src input ctl 0 start
+So src output ctl 0 start
+.model start sw(ron=1m roff=1e12 vt=0.5 vh=0.05)
+Cin input 0 {cin}
+Cout output 0 41.2u
+Roff input 0 {discharge}
+Bdiode output input i=max(0,v(output,input)-knee)/0.2
+Bmon monitor 0 v=max(0,v(output,input)-knee)/0.2
+Bqod output 0 i=(v(ctl)<0.5 ? (stay>0.5 ? v(output)/230 : (v(input)>2.5 ? v(output)/230 : 0)) : 0)
+.ends decay
+Xold a old io decay
+Xmove b moved ib decay cin=46u stay=0
+Xnone c none ic decay cin=46u stay=0 knee=10
+Xlight d light idd decay cin=46u stay=0 discharge=1000
+Xheavy e heavy ie decay cin=46u stay=0 discharge=22
+.save v(a) v(b) v(old) v(moved) v(none) v(light) v(heavy) v(io) v(ib) v(idd) v(ie)
+.tran 2u 16m 0 2u
+.end

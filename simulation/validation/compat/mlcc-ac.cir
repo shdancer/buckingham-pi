@@ -1,0 +1,25 @@
+MLCC small signal references at fixed bias, each port independent
+.include models/vendor/Samsung/CL21A226MAQNNN_Precise_DC0.85V_25degC_P.lib
+.include models/vendor/Samsung/CL21A226MAQNNN_Precise_DC1.8V_25degC_P.lib
+.include models/vendor/Samsung/CL21A226MAQNNN_Precise_DC2.168V_25degC_P.lib
+.include models/vendor/Samsung/CL21A476MQYNNN_Precise_DC0.85V_25degC_P.lib
+.include models/vendor/Murata/GRM033R61A105ME44.mod
+.include models/vendor/Murata/GRM033R61A104KE15.mod
+.include models/vendor/Murata/GRM033R60J105MEA2.mod
+Va out85 0 0.85 AC 1
+Vb out18 0 1.8 AC 1
+Vc pre 0 2.168 AC 1
+Vd cpu 0 0.85 AC 1
+Ve ref1 0 0 AC 1
+Vf ref2 0 0 AC 1
+Vg ref3 0 0 AC 1
+Xc4203 out85 0 CL21A226MAQNNN_Precise_DC0.85V_25degC
+Xc4206 out18 0 CL21A226MAQNNN_Precise_DC1.8V_25degC
+Xc4201 pre 0 CL21A226MAQNNN_Precise_DC2.168V_25degC
+Xc944 cpu 0 CL21A476MQYNNN_Precise_DC0.85V_25degC
+Xc2112 ref1 0 GRM033R61A105ME44
+Xc2307 ref2 0 GRM033R61A104KE15
+Xc2703 ref3 0 GRM033R60J105MEA2
+.ac dec 50 100 10meg
+.print ac i(Va) i(Vb) i(Vc) i(Vd) i(Ve) i(Vf) i(Vg)
+.end

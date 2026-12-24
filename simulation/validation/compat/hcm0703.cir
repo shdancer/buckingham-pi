@@ -1,0 +1,7 @@
+Eaton HCM0703-4R7-R - isolated positive bias ramp, no buck controller
+* For LTspice change only the include to HCM0703-4R7-R_lt.lib and resolve its path.
+.include models/compat/HCM0703-4R7-R_approx.lib
+Ibias 0 in PWL(0 0 10u 0 210u 5 250u 5 450u 0 500u 0)
+Xind in 0 HCM0703-4R7-R
+.tran 50n 500u 0 50n
+.end

@@ -1,0 +1,114 @@
+* A0 pages 21-40. See interfaces.md and parameters.csv. All fits are unverified.
+.subckt BP_AMDLA7030Q_3R3MT p n params: dcr=19m delta=0
+Rw p a {dcr}
+Lw a n {3.3u*(1+delta)}
+.ends BP_AMDLA7030Q_3R3MT
+
+.subckt BP_FTC252012S2R2MBCA p n params: dcr=55m delta=0
+Rw p a {dcr}
+Lw a n {2.2u*(1+delta)}
+.ends BP_FTC252012S2R2MBCA
+
+.subckt BP_X322512MSB4SI p n params: cmot=5f csh=3p rmot=80 cload=20p
+Xq p n BP_BVD fnom=12meg cload={cload} cmot={cmot} csh={csh} rmot={rmot}
+.ends BP_X322512MSB4SI
+
+.subckt BP_QT252S_37M4 p n params: cmot=5f csh=3p rmot=60 cload=18p
+Xq p n BP_BVD fnom=37.4meg cload={cload} cmot={cmot} csh={csh} rmot={rmot}
+.ends BP_QT252S_37M4
+
+* Only untriggered pin loading. IO-IO measurement is not an extra parallel capacitor.
+.subckt BP_ESD73034D_ES io1 io2 io4 io5 g params: cd=0.18p ileak=1n
+C1 io1 g {cd}
+C2 io2 g {cd}
+C4 io4 g {cd}
+C5 io5 g {cd}
+R1 io1 g {3.3/ileak}
+R2 io2 g {3.3/ileak}
+R4 io4 g {3.3/ileak}
+R5 io5 g {3.3/ileak}
+.ends BP_ESD73034D_ES
+
+* Optional post-trigger only, fit to 1 A and 6 A from 8/20 us data.
+.subckt BP_ESD73034_POST p n params: v1=2.5 v6=5.5
+Bpost p n i=(v(p,n)>=0 ? 1 : -1)*max(0,1+(abs(v(p,n))-v1)*5/(v6-v1))
+Rdc p n 1e10
+.ends BP_ESD73034_POST
+
+* 40 V curve is not specified for low HDMI loads. Use a separate low-current fit.
+.subckt BP_B5819W_JD a k params: v100=0.50 v1=0.60 v3=0.90 irev=1m cj=110p slope=40m
+Biv a k i=min(v(a,k),0)*irev/40
++ +0.1*max(0,exp((min(v(a,k),v100)-v100)/slope)-exp(-v100/slope))/(1-exp(-v100/slope))
++ +0.9*min(1,max(0,(v(a,k)-v100)/(v1-v100)))
++ +2*max(0,(v(a,k)-v1)/(v3-v1))
+Cj a k {cj}
+.ends BP_B5819W_JD
+
+* Typical LED curves at 25 C, interpolate between 0 / 1 / 5 / 10 / 20 mA.
+.subckt BP_KT0603R a k params: dv=0
+Biv a k i=1m*min(1,max(0,(v(a,k)-dv-1.75)/0.11))
++ +4m*min(1,max(0,(v(a,k)-dv-1.86)/0.08))
++ +5m*min(1,max(0,(v(a,k)-dv-1.94)/0.06))
++ +10m*max(0,(v(a,k)-dv-2.00)/0.08)
+Roff a k 1e10
+.ends BP_KT0603R
+.subckt BP_KT0805G a k params: dv=0
+Biv a k i=1m*min(1,max(0,(v(a,k)-dv-2.2)/0.18))
++ +4m*min(1,max(0,(v(a,k)-dv-2.38)/0.26))
++ +5m*min(1,max(0,(v(a,k)-dv-2.64)/0.21))
++ +10m*max(0,(v(a,k)-dv-2.85)/0.20)
+Roff a k 1e10
+.ends BP_KT0805G
+
+* Three-terminal low-current NMOS switch. Conduction limited to the ohmic use case.
+* Drive from the lower potential channel end, fixed body diode from S to D.
+.subckt BP_IO_NMOS d gate s params: vt=1.4 rbase=7.21818 alpha=2.42364
++ ciss=50p coss=25p cgd=5p vf=1.5 idiode=0.2
+Bover u s v=max(0,v(gate,s)-min(0,v(d,s))-vt)
+Bds d s i=v(d,s)*v(u,s)/(rbase*v(u,s)+alpha)
+Bbody s d i=idiode*max(0,exp(min(10,(v(s,d)-vf)/0.05))-exp(-vf/0.05))
+Roff d s 1e10
+Rgate gate s 1e11
+Cgs gate s {ciss-cgd}
+Cgd gate d {cgd}
+Cds d s {coss-cgd}
+.ends BP_IO_NMOS
+.subckt BP_WNM6002_3 d gate s params: vt=1.3 vf=0.9
+Xch d gate s BP_IO_NMOS vt={vt} rbase=1.22545 alpha=1.51855
++ ciss=23.37p coss=7.33p cgd=5.2p vf={vf} idiode=0.3
+.ends BP_WNM6002_3
+.subckt BP_2SK3018_SLK d gate s params: vt=1.4 cgd=5p vf=1.5
+Xch d gate s BP_IO_NMOS vt={vt} cgd={cgd} vf={vf}
+.ends BP_2SK3018_SLK
+
+* One 1CT:1CT channel, four mutually coupled half-windings. Not an SI model.
+.subckt BP_HR_PAIR pp pn pct sp sn sct params: lm=350u kc=0.9999 rh=0.1
+Rp pp a {rh}
+Rn pn b {rh}
+Rs sp c {rh}
+Rt sn d {rh}
+La a pct {lm/(2*(1+kc))}
+Lb pct b {lm/(2*(1+kc))}
+Lc c sct {lm/(2*(1+kc))}
+Ld sct d {lm/(2*(1+kc))}
+Kab La Lb {kc}
+Kac La Lc {kc}
+Kad La Ld {kc}
+Kbc Lb Lc {kc}
+Kbd Lb Ld {kc}
+Kcd Lc Ld {kc}
+.ends BP_HR_PAIR
+* Physical pin order P1..P10 then cable J1..J8. Excludes indicators and shield tabs.
+.subckt BP_HR911130C p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 j1 j2 j3 j4 j5 j6 j7 j8
++ params: lm=350u kc=0.9999 rh=0.1
+Xa p2 p3 p1 j1 j2 cta BP_HR_PAIR lm={lm} kc={kc} rh={rh}
+Xb p4 p7 p1 j3 j6 ctb BP_HR_PAIR lm={lm} kc={kc} rh={rh}
+Xc p5 p6 p1 j4 j5 ctc BP_HR_PAIR lm={lm} kc={kc} rh={rh}
+Xd p8 p9 p1 j7 j8 ctd BP_HR_PAIR lm={lm} kc={kc} rh={rh}
+Ra cta star 75
+Rb ctb star 75
+Rc ctc star 75
+Rd ctd star 75
+Cshield star p10 1n
+Rref star p10 1e12
+.ends BP_HR911130C

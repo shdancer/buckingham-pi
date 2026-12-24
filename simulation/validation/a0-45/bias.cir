@@ -1,0 +1,21 @@
+* U3702. Compare VBIAS sources, light-load discharge. No reverse path.
+.include models/custom/control.lib
+.include models/custom/interfaces.lib
+Vsys sys 0 PWL(0 5.1 22m 5.1 23m 0)
+Vio io 0 PWL(0 0 1m 0 2m 3.316 11m 3.316 12m 0)
+Vctl ctl 0 PWL(0 0 3m 0 3.01m 3 10m 3 10.01m 0)
+R3705 ctl en 10k
+R3706 en 0 100k
+C3709 sys 0 1u
+Calt io 0 1u
+Xold io sys en existing 0 BP_TPS22975
+Xnew io io en tied 0 BP_TPS22975 tr1090=2.15m td10=1.12m ron=25m
+Xslow io io en slow 0 BP_TPS22975 tr1090=2.85m td10=1.12m ron=25m
+Xbest io io en fast 0 BP_TPS22975 tr1090=1.19m td10=556u
+C1 existing 0 41.2u
+C2 tied 0 41.2u
+C3 slow 0 41.2u
+C4 fast 0 41.2u
+.save v(sys) v(io) v(en) v(existing) v(tied) v(slow) v(fast) i(Vio)
+.tran 2u 25m 0 2u
+.end

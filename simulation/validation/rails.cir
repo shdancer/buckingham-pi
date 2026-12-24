@@ -1,0 +1,22 @@
+A0 PMIC master slot test - external VP/VN, no OTP or boot ROM
+.include models/buckingham.lib
+Vsys sys 0 5
+Vvp vp 0 2.168
+Vvn vn 0 1.14545
+Vrun run 0 pulse(0 1 1m 1u 1u 25m 40m)
+Xpm sys vp vn run ext reset 0
++ b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 p1 p2 p3 p4 p5 p6 n1 n2 n3 n4 n5
++ BP_RK806S5 vp4=3
+Rpull b8 reset 10k
+Crst reset 0 200n
+R605 p2 ain 10k
+R606 ain 0 23.2k
+Vpress press 0 pulse(0 1 17m 1u 1u 2m 30m)
+R604 ain mask 100
+Xmask mask 0 press 0 BP_TS1088
+* Synthetic 100 mA step on 3.3 V for testing the PMIC only.
+Vcmd cmd 0 pulse(0 1 15m 20u 20u 5m 30m)
+Xtest b4 cmd 0 BP_LOAD ihigh=100m
+.tran 2u 24m
+.print tran v(reset) v(b4) v(b8) v(b9) v(b6) v(p4) v(p2) v(ain)
+.end

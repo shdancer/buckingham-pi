@@ -1,0 +1,30 @@
+A0 average regulators - independent test fixtures, NOT a board netlist
+.include models/buckingham.lib
+V5 v5 0 5
+V12 v12 0 12
+Ven en 0 pulse(0 3.3 1m 1u 1u 6m 20m)
+Xp v5 en fp op 0 BP_TMI3112H
+R802 op fp 39.2k
+R803 fp 0 15k
+C802 op fp 620p
+Cp op 0 67.1u
+Rp op 0 20
+Xn v5 en fn onet 0 BP_TMI3112H
+R805 onet fn 100k
+R806 fn 0 110k
+C806 onet fn 100p
+Cn onet 0 24.1u
+Rn onet 0 11
+Xsys v12 en fs os 0 BP_TMI3255S
+R1303 os fs 75k
+R1304 fs 0 10k
+Cs os 0 20u
+Rs os 0 10
+Xusb v12 en fu ou 0 BP_TMI3255S
+R1307 ou fu 75k
+R1308 fu 0 10k
+Cu ou 0 20u
+Ru ou 0 10
+.tran 2u 10m
+.print tran v(op) v(onet) v(os) v(ou) i(V12)
+.end

@@ -1,0 +1,10 @@
+* Buckingham A0 divider and RC
+Vdc dc 0 1
+R1 dc div 10k
+R2 div 0 10k
+Vstep vin 0 PWL(0 0 1u 0 1.001u 1)
+R3 vin rc 10k
+R4 rc 0 10k
+C1 rc 0 100n
+.tran 1u 4m 0 1u
+.end

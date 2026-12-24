@@ -1,0 +1,25 @@
+* Hysteretic comparator. Output 0/1 V relative to local g.
+.subckt BP_HYST sig g logic params: up=1.2 dn=1.09
+Vhi one g 1
+Scomp one logic sig g trip
+Rpd logic g 1meg
+.model trip sw(ron=1 roff=1e12 vt={(up+dn)/2} vh={(up-dn)/2})
+.ends BP_HYST
+
+* Timer ramp 1 V/ms with a smooth stop over its last 0.1 mV.
+* Starts on an external enable edge. Behaviour at DC is the final state.
+.subckt BP_AGE en g age params: span=30
+Ct age g 1n
+Bt g age i=(v(en,g)>0.5 ? min(1u,0.01*(span-v(age,g))) : -0.01*v(age,g))
+.ends BP_AGE
+
+* One directional, current-limited voltage follower. Soft start specified 0-100%.
+* When linear=1, take output current directly from input. Otherwise reflect power.
+.subckt BP_RAIL vin g age out params: vset=1.8 tstart=1m trise=300u
++ rout=0.02 imax=1 eta=0.88 linear=0
+Bcmd cmd g v=min(max(0,v(vin,g)),vset*min(1,max(0,(v(age,g)*1m-tstart)/trise)))
+Bsource g sense i=min(imax,max(0,(v(cmd,g)-v(out,g))/rout))
+Vsense sense out 0
+Bdraw vin g i=i(Vsense)*(linear>0.5 ? 1 : max(0,v(out,g))/(eta*max(0.1,v(vin,g))))
+Rbleed out g 1e10
+.ends BP_RAIL

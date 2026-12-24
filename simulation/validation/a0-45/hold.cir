@@ -1,0 +1,28 @@
+* Stored energy after load release, VDC edge, residual charge on Type-C.
+* Residual rectangular current pulse after abrupt unloading.
+* Step-down output continues to source for an assumed control latency.
+.subckt dump n params: duration=10u cap=832u
+Vhold ref 0 5.223
+Bsource ref n i=max(0,v(ref,n)/0.045)
+Iextra 0 n pulse(0 3.5 2u 50n 50n {duration} 5)
+Rloss n x 10m
+Cstore x 0 {cap}
+.ends dump
+X10 u10 dump
+X50 u50 dump duration=50u
+X100 u100 dump duration=100u
+Vinit sys 0 PWL(0 0 1m 0 13m 5.1)
+C203 sys vrc 4.7u
+R203 vrc vdc 200k
+R204 vdc 0 200k
+C204 vdc 0 1n
+R2201 vbus 0 10k
+Rsense vbus 0 110k
+Cvbus vbus 0 4.9u
+Vstart ctl 0 pulse(1 0 1m 10n 10n 5 10)
+Vusb usb 0 5.1
+Sstart usb vbus ctl 0 sw
+.model sw sw(ron=0.045 roff=1e12 vt=0.5 vh=0.01)
+.save v(u10) v(u50) v(u100) v(vdc) v(vbus) v(sys) i(Vinit)
+.tran 1u 2.3 0 50u
+.end

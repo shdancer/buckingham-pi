@@ -1,0 +1,6 @@
+C4203 - LTspice only - Samsung factory interactive model, one capacitor
+.include ../../models/vendor/Samsung/LTspice/CL21A226MAQNNN_Precise_Interactive_LT.mod
+Vrail supply 0 0.85 AC 1
+Xc4203 supply 0 CL21A226MAQNNN_Precise_Interactive temperature=25
+.ac dec 50 100 10Meg
+.end

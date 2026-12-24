@@ -1,0 +1,14 @@
+* System 5V constant power stress and estimates of plug heating
+* Markers at 1 ms / 3 ms / 5 ms / 7 ms. Load sustained, not actual trace.
+Vraw raw 0 4.977
+Rsw raw sys 45m
+Vpower p 0 PWL(0 7.846 2m 7.846 2.1m 10.415 4m 10.415 4.1m 15.24 6m 15.24 6.1m 17.81)
+Bload sys 0 i=v(p)/max(3,v(sys))
+Csys sys 0 832u
+* Steady thermal sensitivity only. Voltage is rise in K. Resistance in K/W.
+Vamps current 0 6.6
+Bheat 0 rise i=0.030*v(current)^2
+Rtheta rise 0 30
+.save v(sys) i(Vraw) v(p) v(rise)
+.tran 1u 8m
+.end

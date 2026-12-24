@@ -1,0 +1,8 @@
+37.4 MHz passive resonator with a single equivalent load
+.include models/buckingham.lib
+Vtest port 0 dc 0 ac 1
+Xcrystal port 0 BP_QT252S_37M4
+Cload port 0 18p
+.ac lin 4001 37.394meg 37.406meg
+.print ac im(Vtest)
+.end

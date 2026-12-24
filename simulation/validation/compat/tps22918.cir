@@ -1,0 +1,12 @@
+TPS22918 - isolated switch test, artificial load, no UFS model
+* Start from simulation/ with set ngbehavior=ps BEFORE source.
+.include models/compat/TPS22918_ps.lib
+Vinput vin 0 3.3
+Venable en 0 PULSE(0 3.3 1m 1u 1u 8m 25m)
+Xswitch vin en ct out qod 0 TPS22918_TRANS
+Ctiming ct 0 1n
+Rdischarge out qod 100
+Cload out 0 1u
+Rload out 0 100
+.tran 1u 15m
+.end

@@ -1,0 +1,10 @@
+# Local Python, ngspice and LTspice byproducts
+__pycache__/
+*.py[cod]
+*.raw
+*.log
+*.op
+*.fft
+*.plt
+*.db
+.DS_Store

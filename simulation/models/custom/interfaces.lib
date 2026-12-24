@@ -1,0 +1,56 @@
+* Pin groups and valid stimulus ranges in interfaces.md. No protocol engines.
+* U2301 source=1 selects Rp on both CCs, 0 selects Rd. IRQ is active-high command.
+.subckt BP_HUSB311BLA vdd cc1 cc2 alert source irq g
++ params: rd=5.1k irp=80u iq=2m ral=200
+Xuv vdd g live BP_HYST up=2.7 dn=2.64
+Bsrc src g v=(v(source,g)>0.5 ? v(live,g) : 0)
+Bcc1 vdd cc1 i=irp*v(src,g)*min(1,max(0,v(vdd,cc1)/0.1))
+Bcc2 vdd cc2 i=irp*v(src,g)*min(1,max(0,v(vdd,cc2)/0.1))
+Brd1 cc1 g i=v(cc1,g)*(1-v(src,g))/rd
+Brd2 cc2 g i=v(cc2,g)*(1-v(src,g))/rd
+R1 cc1 g 1e10
+R2 cc2 g 1e10
+Birq alert g i=(v(irq,g)>0.5 ? v(live,g)*v(alert,g)/ral : 0)
+Biq vdd g i=iq*v(live,g)
+.ends BP_HUSB311BLA
+
+* U2501. V5 and VDD33 are tied together on this board.
+.subckt BP_CH334H v33 resetn xi xo active g params: irun=42m isleep=120u cin=16p
+Rrst v33 resetn 25k
+Cxi xi g {cin}
+Cxo xo g {cin}
+Xload v33 active g BP_LOAD ilow={isleep} ihigh={irun}
+.ends BP_CH334H
+
+* U2901/U3101. Observable input rail load, internal LDO output and reset loading.
+* ALDPS power is referenced to the whole PHY. The supplied external I/O load is extra.
+.subckt BP_RTL8211F_CG v33 v18 resetn demand g
++ params: pidle=43.8m istress=1 iin=0.5u rout=0.1 trise=1.5m
+Xload v33 demand g BP_LOAD ilow={pidle/3.3} ihigh={istress}
+Rrst resetn g {3.3/iin}
+Bready ok g v=(v(v33,g)>=2.97 ? 1 : 0)
+Xtime ok g age BP_AGE span={1+1000*trise}
+Bldo v33 v18 i=max(0,(min(max(0,v(v33,g)),1.8*min(1,v(age,g)*1m/trise))-v(v18,g))/rout)
+Roff v18 g 1e9
+.ends BP_RTL8211F_CG
+
+* U3501 peak-current stimulus. Independent WL and BT enables are measured externally.
+.subckt BP_AP6275S vbat vio wl_en bt_en burst g params: ipeak=1.2 ibase=0 iio=0
+Breq req g v=(max(v(wl_en,g),v(bt_en,g))>0.65*v(vio,g) ?
++ (v(vio,g)>=1.68 ? min(1,max(0,v(burst,g))) : 0) : 0)
+Xload vbat req g BP_LOAD ilow={ibase} ihigh={ipeak}
+Bio vio g i=iio*min(1,max(0,v(vio,g)/0.1))
+.ends BP_AP6275S
+
+* U3702 non-N variant. CT is represented by tr1090 (1 nF default), no external CT.
+* Only valid for a pre-established 3.3 V input and 5 V bias, ON toggled afterwards.
+.subckt BP_TPS22975 vin bias en out g params: ron=16m rpd=230 tr1090=1.19m
++ td10=556u vtrip=0.8 iq=37u
+Ben run g v=(v(en,g)>vtrip ? (v(bias,g)>=2.5 ? 1 : 0) : 0)
+Xtime run g age BP_AGE span={1000*(td10+1.25*tr1090)+1}
+Bfrac frac g v=min(1,max(0,0.1+0.8*(v(age,g)*1m-td10)/tr1090))
+Bpass vin out i=v(run,g)*max(0,(v(vin,g)*v(frac,g)-v(out,g))/ron)
+Bqod out g i=(v(bias,g)>=2.5 ? (1-v(run,g))*v(out,g)/rpd : 0)
+Biq bias g i=v(run,g)*iq
+Roff out g 1e10
+.ends BP_TPS22975

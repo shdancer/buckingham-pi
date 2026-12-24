@@ -1,0 +1,83 @@
+* External parameters in SI. Documentation and evidence in parameters.csv.
+* Keep the actual population/DNP decisions outside the instance.
+.subckt BP_R p n params: rval=1k delta=0
+Rbody p n {rval*(1+delta)}
+.ends BP_R
+
+.subckt BP_MLCC p n params: cnom=100n factor=1 delta=0 esr=1u esl=1f
+Rloss p x {esr}
+Lpkg x y {esl}
+Cbody y n {cnom*factor*(1+delta)}
+.ends BP_MLCC
+
+* Series DCR, L, first parallel resonance from typical SRF. Below saturation only.
+.subckt BP_COIL p n params: lnom=1u dcr=35m fsrf=45meg delta=0
+Rw p a {dcr}
+Lw a n {lnom*(1+delta)}
+Cp p n {1/(39.478417604357*fsrf*fsrf*lnom)}
+.ends BP_COIL
+.subckt BP_FTC252012SR24MBCD p n params: dcr=6.5m delta=0
+Xw p n BP_COIL lnom=240n dcr={dcr} fsrf=108meg delta={delta}
+.ends BP_FTC252012SR24MBCD
+.subckt BP_FTC252012SR47MBCA p n params: dcr=13m delta=0
+Xw p n BP_COIL lnom=470n dcr={dcr} fsrf=64meg delta={delta}
+.ends BP_FTC252012SR47MBCA
+.subckt BP_FTC252012S1R0MBCA p n params: dcr=35m delta=0
+Xw p n BP_COIL lnom=1u dcr={dcr} fsrf=45meg delta={delta}
+.ends BP_FTC252012S1R0MBCA
+
+* Alternative to the unmodified LTspice file. Eaton simple equivalent, Fig. 1.
+.subckt BP_HCM0703_4R7 p n params: dcr=37m delta=0
+Rw p a {dcr}
+Lw a n {4.7u*(1+delta)}
+Rp p n 8691.03
+Cp p n 8.24p
+.ends BP_HCM0703_4R7
+
+* BVD resonator, lossless loaded-frequency calibration. No oscillator amplifier.
+* Motional C is deliberately an estimate. External load network NOT included.
+.subckt BP_BVD p n params: fnom=24meg cload=12p cmot=5f csh=3p rmot=100
+Cshunt p n {csh}
+Rmot p a {rmot}
+Lmot a b {(1+cmot/(cload+csh))/(39.478417604357*fnom*fnom*cmot)}
+Cmot b n {cmot}
+.ends BP_BVD
+.subckt BP_X252024MOB4SI p n params: cmot=5f csh=3p rmot=100 cload=12p
+Xxt p n BP_BVD fnom=24meg cload={cload} cmot={cmot} csh={csh} rmot={rmot}
+.ends BP_X252024MOB4SI
+.subckt BP_NX2520SA_26 p n params: cmot=5f csh=2p rmot=60 cload=8p
+Xxt p n BP_BVD fnom=26meg cload={cload} cmot={cmot} csh={csh} rmot={rmot}
+.ends BP_NX2520SA_26
+
+* Control 0/1 V referred to g. One contact per instance. Bounce is external.
+.subckt BP_TS1088 p n press g params: rc=100m riso=100meg
+Skey p n press g key
+.model key sw(ron={rc} roff={riso} vt=0.5 vh=0.01)
+.ends BP_TS1088
+.subckt BP_HDR p n params: rc=20m
+Rpin p n {rc}
+.ends BP_HDR
+.subckt BP_TF01A p n inserted g params: rc=50m
+Scontact p n inserted g card
+.model card sw(ron={rc} roff=1e10 vt=0.5 vh=0.01)
+.ends BP_TF01A
+* Plug side: plus, minus. Board: center, sleeve, normally closed contact.
+.subckt BP_DC005 plus minus center sleeve nc inserted g params: rc=50m
+Spos plus center inserted g jack
+Sneg minus sleeve inserted g jack
+Bempty empty g v=1-v(inserted,g)
+Snc nc sleeve empty g jack
+.model jack sw(ron={rc} roff=100meg vt=0.5 vh=0.01)
+.ends BP_DC005
+
+* LIMING pin 1 to 3. Ground the case (2 and 4) separately on the board.
+.subckt BP_LIMING_25M p n params: cmot=5f csh=3p rmot=40 cload=12p
+Xxt p n BP_BVD fnom=25meg cload={cload} cmot={cmot} csh={csh} rmot={rmot}
+.ends BP_LIMING_25M
+
+* KNSCHA SHG. Positive terminal first. LF loss scenario, no reverse model.
+.subckt BP_01EC1801 pos neg params: delta=0 esr=0.965 rleak=454545
+Rloss pos a {esr}
+Cbulk a neg {220u*(1+delta)}
+Rleak pos neg {rleak}
+.ends BP_01EC1801

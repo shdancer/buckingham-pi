@@ -1,0 +1,18 @@
+* A0 sequencing only. Both IN pins common, both OUT pins common.
+* SS_CTRL, PAD and AGND at g. External Cnr, FB divider, pullup and caps.
+.subckt BP_TPS7A91 vin en out fb pg nr g params: vref=0.8 inr=6.2u rtail=280k
++ ven=0.75 pgfall=0.889 gmout=500 rpass=0.2 ilim=1.7 iq=2.1m ifb=0
+Xuv vin g uv BP_HYST up=1.31 dn=1.02
+Bactive active g v=(v(en,g)>ven ? v(uv,g) : 0)
+* Assumed 1k NR reset. Slow tail after 97% of target.
+Bnr g nr i=(v(active,g)>0.5 ? (v(nr,g)<0.97*vref ? inr :
++ (vref-v(nr,g))/rtail) : -v(nr,g)/1k)
+Bpass vin out i=(v(active,g)>0.5 ? min(ilim,min(max(0,v(vin,out)/rpass),
++ max(0,gmout*(v(nr,g)-v(fb,g))))) : 0)
+Bquiescent vin g i=(v(active,g)>0.5 ? iq : 0)
+Bfeedback fb g i=ifb*v(active,g)
+Bdis out g i=(v(active,g)>0.5 ? 0 : v(out,g)/250)
+Xgood fb g good BP_HYST up={vref*(pgfall+0.01)} dn={vref*pgfall}
+* PG state below 1.4 V is not specified. Assume high impedance there.
+Bpg pg g i=(v(vin,g)>=1.4 ? (v(good,g)*v(active,g)>0.5 ? 0 : v(pg,g)/400) : 0)
+.ends BP_TPS7A91

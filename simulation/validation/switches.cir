@@ -1,0 +1,25 @@
+Independent load-switch and input-path checks
+.include models/buckingham.lib
+Vs cardin 0 5
+Ven en 0 pulse(0 3.3 1m 1u 1u 6m 25m)
+Xcard cardin en card 0 BP_SGM2590D rilim=4.53k
+Ccard card 0 100n
+Rcard card 0 100
+Vin dc 0 pulse(0 12 1m 100u 100u 195m 300m)
+R1 dc uv 1.5meg
+R2 uv ov 56k
+R3 ov 0 140k
+R4 bus th 75k
+R5 th 0 10k
+R1301 bus pg 100k
+R1309 pg sys_en 22k
+R1302 sys_en 0 22k
+Xdc dc uv ov th pg bus 0 BP_TPS259474A
+Cbus bus 0 20u
+Rbus bus 0 100
+Vfault fault 0 pulse(0 1 35m 5u 5u 5m 250m)
+Sload bus 0 fault 0 heavy
+.model heavy sw(ron=2.4 roff=1e10 vt=0.5 vh=0.01)
+.tran 2u 190m
+.print tran v(card) v(bus) v(pg) v(sys_en) i(Vin)
+.end
