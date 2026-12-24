@@ -1,5 +1,5 @@
 from core_util import *
-def usb(tag,k=1,r=.08,t=1,volts=5.1):
+def usb_text(k=1,r=.08,t=1,volts=5.1):
     txt=f"""Three A outputs + HDMI, TI generic model test
 .include models/compat/TPS2553_ps.lib
 Vsource v 0 PWL(0 0 .3m {volts})
@@ -23,7 +23,10 @@ Ii{i} o{i} 0 PULSE(0 {load} 7m 20u 20u 2m 20m)
 .tran {t}u 11m
 .end
 """
-    d=run('ports-'+tag,txt,True,80)
+    return txt
+
+def usb(tag,k=1,r=.08,t=1,volts=5.1):
+    d=run('ports-'+tag,usb_text(k,r,t,volts),True,80)
     row=[tag,k,r,volts,-min(d['i(vsource)'][d['time']<.006]),*[edge(d,'o'+str(i),volts*.9) for i in range(4)],*[sample(d,'o'+str(i),8) for i in range(4)]]
     assert np.isfinite(row[4:]).all() and min(row[9:])>volts-.2 and sample(d,"o0",.9)<.05
     print(row,flush=True)

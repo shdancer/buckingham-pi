@@ -1,0 +1,195 @@
+﻿vendor,release_or_package,source_url,local_path,role,sha256
+Eaton,HCM0703 2018,https://ssl-uk.eaton.com/content/dam/eaton/products/electronic-components/resources/product-data/eaton-spice-ltspice-hcm0703.zip,Eaton/HCM0703-4R7-R.sub,model,eccaec6fff01b0119ca64c566fee0dcfce762ef94c089548331d6545ad09c729
+Eaton,HCM0703 2018,https://ssl-uk.eaton.com/content/dam/eaton/products/electronic-components/resources/product-data/eaton-spice-ltspice-hcm0703.zip,Eaton/eaton-spice-ltspice-hcm0703.zip,archive,08dde0261511806b0a4005a42ac1f0f2c8c1c04c58f847135384c8ebc0e68154
+Murata,GRM v79,https://www.murata.com/tool/data/spicedata/netlist-mlcc,Murata/GRM033R60J105MEA2.mod,model,c8a9e57dc64cabb7525d1c6bfdfbd3606d8645f751eec200a74dee804f2128b3
+Murata,GRM v79,https://www.murata.com/tool/data/spicedata/netlist-mlcc,Murata/GRM033R61A104KE15.mod,model,fa03fcb9eec3cdf0589217427cc42694d7cc423a417539f93de06169c474f46d
+Murata,GRM v79,https://www.murata.com/tool/data/spicedata/netlist-mlcc,Murata/GRM033R61A105ME44.mod,model,25f5ccfd8ea3aea038040fdb2bbe1803994f0697cfca2758fea93a932058047d
+Murata,GRM v79,https://www.murata.com/tool/data/spicedata/netlist-mlcc,Murata/grm-n-v79.zip,archive,dca681edf75f5e06c124d821632c3cb44e88cbd31d88504a0263754f3f960200
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL03A104KP3NNN_Precise_DC0V_25degC_P.lib,model,8245eb2c1d47d5efa00ca997946fa0cf1f96d03eb5276e2b283e5ed2d13c8907
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL03A104KP3NNN_Precise_DC1.8V_25degC_P.lib,model,dd2a8244462337c79b3308f9047d6cb9e48ed1536b0ccca0368e2709d1b70c74
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL03A104KP3NNN_Precise_DC3.3V_25degC_P.lib,model,7f3150ac3f9fe67004ae3c055e08afe3927041a85a3eed2277a0d9da6a5e0fab
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL03A104KP3NNN_Precise_Interactive_P.lib,model,9a7b58e26c7e2501100d57f2c745229b3bad14b17a134200812048a53401e4e7
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL03A104KP3NNN_Simple_DC0V_25degC_P.lib,model,8ad58dc1614d151dca51833919b909afcf2c387d5e5d328aa3a4e9f776f6c201
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL03A104KP3NNN_Simple_DC1.8V_25degC_P.lib,model,137e82d7537bd19e1b16bf29a1bd8cf271f2628b0f407167f7faea67898a1ffa
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL03A104KP3NNN_Simple_DC3.3V_25degC_P.lib,model,b5edecb2548c85057f2bdfc312744546f80f3976d16ee7fab7762fc5f1b9c1ea
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL03A224KP3NNN_Precise_DC0V_25degC_P.lib,model,308a9090be7162d7f1af050c541a5efbc313390cb890e7405e0744ef202b152d
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL03A224KP3NNN_Precise_Interactive_P.lib,model,4cd2c7e9bb5f8ef88f0d26e1bd1c318c64fb3b680751df67d1fa6b3ad684dfca
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL03A224KP3NNN_Simple_DC0V_25degC_P.lib,model,2fe33a5ac0e5a8fe69369d826203d84429af117152f3b6d084888ed15a7530f3
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A105KA5NQN_Precise_DC0.85V_25degC_P.lib,model,55bee78032a821436df161ddabeb1fc4676bf20c4f3e5677090f3bef7b6168a9
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A105KA5NQN_Precise_DC0V_25degC_P.lib,model,80de71c6b98271a0deb42123cba038c815c222d8e6a4d12b1dcdd22823f49de8
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A105KA5NQN_Precise_DC1.8V_25degC_P.lib,model,b36e502cf7ab93a4d611f7878b1a8ff0e36c4f6c4ccf7fb56eeb0118571672ec
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A105KA5NQN_Precise_DC3.3V_25degC_P.lib,model,7398dee5bf9f3439bb798fc7db61190cdc032e34de1cbcce04d2360f545679a0
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A105KA5NQN_Precise_DC5.1V_25degC_P.lib,model,59476caf27187a1bfad173c798890091cc5811c9839a02dc12574b368caa4ad9
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A105KA5NQN_Precise_Interactive_P.lib,model,bf50b295664b47564e9abb6433070c128e223ddbdca9d699ed2f9c805b80d5ab
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A105KA5NQN_Simple_DC0.85V_25degC_P.lib,model,f8a8417c3f209c228b11516f3149d139fb9dece903bfc9d5b15bbe75821847f9
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A105KA5NQN_Simple_DC0V_25degC_P.lib,model,0cb7e0da1b9811c2d98743e8d953a8b66c04a9aa32ec23d0312ab8cbefc11407
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A105KA5NQN_Simple_DC1.8V_25degC_P.lib,model,5398ba4e3bc32f6716b6cc46db328c23a6f3f80102804289178f92bcc0ee0f0a
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A105KA5NQN_Simple_DC3.3V_25degC_P.lib,model,1e2f4621228ed8ee1121d0448a6f7420399bb79f73d7d7c06c8e45136c8a7e7c
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A105KA5NQN_Simple_DC5.1V_25degC_P.lib,model,49e51df2334710d0d97bba0865887f3f25621033ba6857d8814facaef5388751
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A106MQ5NUN_Precise_DC0.61V_25degC_P.lib,model,9ed135641a23f5bba92909dac2162fa9a6c4f1615c694149d32420586fddd77a
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A106MQ5NUN_Precise_DC0.75V_25degC_P.lib,model,dc0b9b51c164748a1287e2ae3be1dafef88399cbed9b9e989095b6d003a79879
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A106MQ5NUN_Precise_DC0.85V_25degC_P.lib,model,da9f30b82294dc28bb5aa14ff8bd32af92965c688fa41baf667328e0e6527c63
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A106MQ5NUN_Precise_DC0V_25degC_P.lib,model,9fad4afd48de3d5ec23467cec693d50f74f685aa4d3ebd4f71212ce459372273
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A106MQ5NUN_Precise_Interactive_P.lib,model,a4cd8a35b75e9a9cd35c725faccc403900dd9fcc20a6de22ef7db1133a5ea647
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A106MQ5NUN_Simple_DC0.61V_25degC_P.lib,model,1fa8f45905366d1483126231da418e5069442ac8f7b6b8736fc78f603ec37149
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A106MQ5NUN_Simple_DC0.75V_25degC_P.lib,model,466d04e53d311568f16c7589c360a6067d3c1491c5f27e52b12fe3787c3fb0e3
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A106MQ5NUN_Simple_DC0.85V_25degC_P.lib,model,8bd326201267f6e5e7fc5c3485e0f4038776d20ff6f1aa2cdc5f2fdc8a44c124
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A106MQ5NUN_Simple_DC0V_25degC_P.lib,model,6c35e86a4f13ba609072a1f1859dfb2670844bf282796451155de41c3520f9a7
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A474KO5NNN_Precise_DC0V_25degC_P.lib,model,833bad21048f7c1776c6f584667a6e83fea39856c71a29db63c649d9467a1bf9
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A474KO5NNN_Precise_DC1.8V_25degC_P.lib,model,a70a61539343d408ceb2c102dfc1a8746ef772f3865046be893d697f2ff32c2b
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A474KO5NNN_Precise_DC3V_25degC_P.lib,model,dbe510e7c01318ebcd093e094f8fda24a60131f7a8f0fa318a50d6c064569ad9
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A474KO5NNN_Precise_Interactive_P.lib,model,be6fbe7835e3851f50098ab05af8c9613b17a75ff8dfd56ed77cc805242b99ce
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A474KO5NNN_Simple_DC0V_25degC_P.lib,model,048f7491b3f6966fdaa93823a28d62e2cae5b5c4894232589ad6304d3953fd59
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A474KO5NNN_Simple_DC1.8V_25degC_P.lib,model,ff2dcd4845d54d1ac9ad94076c72fd24d397d0d9c788960aa546306bfd01aede
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05A474KO5NNN_Simple_DC3V_25degC_P.lib,model,5dcb46e7b33b11f798b3a0b64d850a60ae358d9139e575066bed60e51f6ddac6
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B103KB5NNN_Precise_DC0.8V_25degC_P.lib,model,e55a380e79aace61b24bdad5bdc00eec2ba91c5fcdac98852ef4991881d1496e
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B103KB5NNN_Precise_DC0V_25degC_P.lib,model,10e06437693c959220af483a9df42518e21e8968a223065e759713f5abe898fd
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B103KB5NNN_Precise_Interactive_P.lib,model,473bebad6db87d8694ae1e6b0298333398093a838b660861a53b05a90632df0b
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B103KB5NNN_Simple_DC0.8V_25degC_P.lib,model,a9633f74925c21ed0a54fe684163476f54e915e109a1a3b6a53ba23ab548edf9
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B103KB5NNN_Simple_DC0V_25degC_P.lib,model,5fdd9918e41bac6eb6a0f013d140ceddb2beecfb848ea57b06e988f0c4fa48e7
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Precise_DC0V_25degC_P.lib,model,c20380323da23bcf95f5bf13d25b16677dcf562dada2903688dd234604735ecc
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Precise_DC1.145V_25degC_P.lib,model,991b686146126b5ffca0720ecc9a8084ba50938baea391de023d4881f0685645
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Precise_DC1.8V_25degC_P.lib,model,218b7661353358bfca14c89a42123dfad3f1bbb95a78984873603e076e7bcc63
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Precise_DC12V_25degC_P.lib,model,c2e33083c3c4e729aeabd3c68c36143e2e43d2793f7fa42d6ec833e41f07bb87
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Precise_DC2.168V_25degC_P.lib,model,f0f777be3292dcf0a23e29bd97860a38058d763589aeaa1e61e9e401fa7cf0fe
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Precise_DC3.3V_25degC_P.lib,model,8e7765f9e38b3ba48fc8c05aa987295baaab8ef258822b2cd62dc99f57b02383
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Precise_DC5.1V_25degC_P.lib,model,785e68d71b11507c457d3e63ac7344cee1246436b0f2c61b85cde6598c4edf7f
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Precise_Interactive_P.lib,model,a2c14ddf8988aacf2314f512ed2bcff346a98c3c548f7eb78d55f7396d9345e6
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Simple_DC0V_25degC_P.lib,model,235af53cc7d31b4ef3e0587aa40d94075090a139fae52fb59d9d2d2d9b2736c5
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Simple_DC1.145V_25degC_P.lib,model,f96d7cec12697256ccc58625d50cd4efe9bab6333990b6a1691604f7873ed3a8
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Simple_DC1.8V_25degC_P.lib,model,26aa46b57c61e08700731ce972fe8f01d2ecf52dc1b9353f4d80e79ffcd80ed1
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Simple_DC12V_25degC_P.lib,model,31c0da557cb2ebc9fd9ce05b22e5e69ce775c8bcb99fc2af194862a5c71a1414
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Simple_DC2.168V_25degC_P.lib,model,e558dd03c908bf3c92607acbb5a65155137b29ae8a1e034a5f19463a6ab1cb0d
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Simple_DC3.3V_25degC_P.lib,model,f554c2b175968b514222e21e54f6055f81a137dcbb77b816d0c30eca2bf8cd71
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL05B104KB54PN_Simple_DC5.1V_25degC_P.lib,model,d819f07ed39e4f7b3992dca7ef9e480798614922a117cfe078b8c712ada10454
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A105KB8NNN_Precise_DC0V_25degC_P.lib,model,80380f1cf57afa0c2da2aab206c2f12d5f2d98e740e25396a43d1623bbcab617
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A105KB8NNN_Precise_DC1.145V_25degC_P.lib,model,9cc98483fef04ca1a65597847ecd249d2c6ec73e63fca8c3564009e6282ea8a9
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A105KB8NNN_Precise_DC2.168V_25degC_P.lib,model,6198e27401010bfadb94f1a77a3dbfa9ad9aac541fe6c90e3f879ede9b20c5b3
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A105KB8NNN_Precise_DC4.992V_25degC_P.lib,model,66de59f0ed89d4e5ff87be592e1a5de323d2dee8b5706def3ffaaf87aa470b17
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A105KB8NNN_Precise_Interactive_P.lib,model,32af1debbfe4720d865f4a141a3df91778abce47a281bb24685ce87081d6fd22
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A105KB8NNN_Simple_DC0V_25degC_P.lib,model,0b8fe192df39e05867e48a9c03b068025d8fe2719f57442a622d2ee65afd01ea
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A105KB8NNN_Simple_DC1.145V_25degC_P.lib,model,ae09a6fd937a79ae80088e2a30c5893c2a30cd49b983d16b7517cecf3b1a755c
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A105KB8NNN_Simple_DC2.168V_25degC_P.lib,model,032e4bce414ef266d1862deff82a88060bef40615fcd5df75003c186e42902b3
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A105KB8NNN_Simple_DC4.992V_25degC_P.lib,model,b62aebce9c502d5e5d80800aee30f9b4edb827ca8f92fb91a33a8f79f66101f6
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A226MQ8NRN_Precise_DC0.61V_25degC_P.lib,model,074f755d635cdaeeef175b23b292f0c7c60c8a795ed85e74bf88fc9a630c7183
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A226MQ8NRN_Precise_DC0.75V_25degC_P.lib,model,bcd573d283b37ff7702a51a58934867802f13e366f1c3aaa8d0d004742843496
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A226MQ8NRN_Precise_DC0.85V_25degC_P.lib,model,4cb247fb4a2e99a71d5332ae0dfc4490f1e74f3626d9ff22ab8aef4482ebe8f6
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A226MQ8NRN_Precise_DC0V_25degC_P.lib,model,e509a28d3c76ed4a311566a311980e5405124e612b7f32b11fce5f6b257600bb
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A226MQ8NRN_Precise_DC1.1V_25degC_P.lib,model,cfbef3b2e930751a2b9ce3700ef46a83539357d13c2720807a3529be381da21b
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A226MQ8NRN_Precise_Interactive_P.lib,model,df95d946bfac2d38305ada2e81074e5b982c6a38c79714195d36d89452b3a645
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A226MQ8NRN_Simple_DC0.61V_25degC_P.lib,model,dc3ff9e9636cdcdd27b65fcb4a49a995f63948137a0c48934cf41b93b93f5d86
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A226MQ8NRN_Simple_DC0.75V_25degC_P.lib,model,478e9f456001f8377973dca3f04d150ba1eedd98304d39d92a45690e1ff5fc55
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A226MQ8NRN_Simple_DC0.85V_25degC_P.lib,model,4486ca94e3a19d8bc8295d0d35dac22bcc170b659c733da4c12ea3f679baf41b
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A226MQ8NRN_Simple_DC0V_25degC_P.lib,model,b9ece50c447d7f893ff72ba4e1b75f31f13491da24844461871cbcdd1fa3848d
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A226MQ8NRN_Simple_DC1.1V_25degC_P.lib,model,616e24414076e96b303471f650426e1248cda755f068df9d3a9c615967b5682a
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A475KO8NNN_Precise_DC0.75V_25degC_P.lib,model,4ff64866f39819a695d38f45221195db349e1170f42db91f36f87dd9c2fb4cb0
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A475KO8NNN_Precise_DC0.85V_25degC_P.lib,model,052a9aa305a3441bb755b44b0eda15d7f4a28d1e08f8f2a989e5482b23e8225c
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A475KO8NNN_Precise_DC0V_25degC_P.lib,model,efac26a8856e240abccd22ed239ff76b6afcebb88e125e16aeb392b36c6c670e
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A475KO8NNN_Precise_DC1.8V_25degC_P.lib,model,3b08c41fdaea0d8e6159073f362eaee87a6fced4e66b1cbce14a843fd77f365e
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A475KO8NNN_Precise_DC3.3V_25degC_P.lib,model,b26ee298e08c8d1743556daf2836e1915b64959696619efd7ee52c1df70cb1ab
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A475KO8NNN_Precise_Interactive_P.lib,model,3e1e0e120f4bec85a58c0a35d0731e0612b750520fb8d4e5843d4f5a18ef9423
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A475KO8NNN_Simple_DC0.75V_25degC_P.lib,model,8e372f06a3b242b4d2d9d7a151fdc92fd9195f40e6ba3b5eb4ede14dfa758a20
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A475KO8NNN_Simple_DC0.85V_25degC_P.lib,model,8b1dddafc37e5647b53513bf601dc42af09ee92a471df7f248239612e1da2353
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A475KO8NNN_Simple_DC0V_25degC_P.lib,model,e538e061206c484abab66fbc12a01b148a6ef349774d13386f5353d505d8f4c3
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A475KO8NNN_Simple_DC1.8V_25degC_P.lib,model,6101038ce3ff1fcb0c6447777fe005daf98a80b88afc765d771c3c7f0dc9fdb5
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL10A475KO8NNN_Simple_DC3.3V_25degC_P.lib,model,a0498d2dfa82e0708f1092ea458a0983763bb5531c509faa983ba7ea8305efcb
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A106KAYNNN_Precise_DC0V_25degC_P.lib,model,406d895072e8265b4d56d65441eb4b789efa7e91bc06fc564a6cfab36a95a97f
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A106KAYNNN_Precise_DC4.992V_25degC_P.lib,model,bfe96f0564e485a88f8cdd3b217d7d8e6d785904bb5aa0d13d348799d454712d
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A106KAYNNN_Precise_Interactive_P.lib,model,0eff19664f22d0f121259a7ef2076b7f1a12220ffb260f5c3938da4f47c3d271
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A106KAYNNN_Simple_DC0V_25degC_P.lib,model,2d41a5e976855df78a6ae85678bbf1ebee58af13b64175c1f128cd5444df490a
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A106KAYNNN_Simple_DC4.992V_25degC_P.lib,model,958243c95c2b7e11502f3a03b975884dab91d577310b283399d13b05103654e9
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC0.61V_25degC_P.lib,model,daf027e95dc1794ffa36a4ef83191f7a6d6a87b43f0b5d45c0f1b98ae593747f
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC0.75V_25degC_P.lib,model,37f6bbe73b2c9d25e9aa6154f37b91df7f4f3e9ebf949c7e0b94d429e353de7c
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC0.85V_25degC_P.lib,model,68a8cb495639fa266f51d8a5895dc878ab3414d361ad65fdaf5c64a6f717c7cd
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC0V_25degC_P.lib,model,a9b2b595e757f7486be5706247cafd38f29bfd5c94958edae9673ed82d071c24
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC1.145V_25degC_P.lib,model,62e2a28941224b06ca55c800933cad8eddf6123eafdf7060b467b58566b97777
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC1.1V_25degC_P.lib,model,3ea667cbbb9e5125904a9888b533fd0ba7041ae3f4773c88191978e7f827e7da
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC1.8V_25degC_P.lib,model,0233f6dc39401bd81b2888c6abe1c514c195ae2a3f489c741caffc2ee96b87a8
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC2.168V_25degC_P.lib,model,80a8ba91ec31252ed3e0e01207d2353492cc8e54e4659cffb759d036c2f034ac
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC3.302V_25degC_P.lib,model,0dd29c2c27152d5625d5e756e91347fb6592462c25f898f7479c2915832c8d83
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC3.316V_25degC_P.lib,model,149228655e8bb7a971d5d787ffe923c7e82e3ba096fd8d896f48bf2d94bb6c86
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC3.3V_25degC_P.lib,model,d51f22cf440dc28197bd5252871d8b3cc2c8bbc8bb165afb2338bec159faab91
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC4.992V_25degC_P.lib,model,17e4dad6c2e200b9ad5f8286b36ccca679f20c545e336a4bffcf9de10536c80b
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC5.1V_25degC_P.lib,model,ad1028f35f898a086e4e21477ff9b494d87230731bae8a63a95b294698cdb2d2
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_DC5V_25degC_P.lib,model,c6d9427be763a162e74986e674343c57f7dee10b684e1dc07285b1d8e5e71fe3
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Precise_Interactive_P.lib,model,1aef1cf40eb7f6c1361321f8883ca50b653067cd1fd3b2dfd4e0bea584de25b2
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC0.61V_25degC_P.lib,model,563d0e3777d90ab3bdc3cbc8f33caca6adad2b31ea800d8bd69dfb608a834994
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC0.75V_25degC_P.lib,model,a662359dd454a77afb74d787b721192c810402e60fa940b4f581509e8d097276
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC0.85V_25degC_P.lib,model,64cc48b647c5b416627b7ce1ed13fde62cd641a2f42a3b2f390028461f2f788e
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC0V_25degC_P.lib,model,4ef7f4a752bbe5e29fccc7b669b915203a3fe73d1ab6278b4604bf2a297fa94a
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC1.145V_25degC_P.lib,model,54c4cc91cc5a8dba4c7a226228fc5271c074fd5112b842398e2b7a0626bab147
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC1.1V_25degC_P.lib,model,d786c969ce6f822cfd00dfc3268a98c1cc501b208619137ce790fa1e0b168e19
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC1.8V_25degC_P.lib,model,a2cc5c577230b67c52c6ca24bdd8d4d63cd5dd6b7394b20a530c749fb4f87576
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC2.168V_25degC_P.lib,model,c838f12bebfe81b460f2350a89d84bd5c6448befcf5e1ba8bbfc9e402ffc045d
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC3.302V_25degC_P.lib,model,ea510f1ea3e05acace0a8740f0badebdfa972895d4a9db733960e3a4eb2fa972
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC3.316V_25degC_P.lib,model,fb75acb42327bf3bf45b8f8773fb0730cb7876675b98b0e29f019057c69a5bc8
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC3.3V_25degC_P.lib,model,854a402948b961b011ff8761c0f4f82b2363290845eeef3982ed301448e79a9a
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC4.992V_25degC_P.lib,model,b7241fba3ae90aaf5e29c3b4c4faf2421a42bcf71ef2f21ccf962bea8683c240
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC5.1V_25degC_P.lib,model,6a99e904d8256a77e1cce67d8adc76dc5c8ae7e9046c4e76249b97874c663430
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_DC5V_25degC_P.lib,model,6cab3ce9ea9a363cfc0eefb55513d9ab88bb7275c7294332985669dde41fce85
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A226MAQNNN_Simple_Interactive_P.lib,model,c8ab82a60e930d12fa79f094a201b9a83884e60eb488d57a5c5d4486e66edf5f
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A476MQYNNN_Precise_DC0.75V_25degC_P.lib,model,4b4a9504c71cd2b56fe45065008b9dbfd90123e4208a4f1234e90a566d89c260
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A476MQYNNN_Precise_DC0.85V_25degC_P.lib,model,04b30d75c5fc95cd10d41c1e3ff56337e0ac05ebd2ec55da4a9046773bc32cf6
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A476MQYNNN_Precise_DC0V_25degC_P.lib,model,a464f36f0f1d13cf6a86eca2957ddc71cd569fd78d9a0988594b34c7f86adef6
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A476MQYNNN_Precise_Interactive_P.lib,model,207e34715d26502ca3cae982310dba1fd6f855dcb9cd097c7fff0aea364ef9c5
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A476MQYNNN_Simple_DC0.75V_25degC_P.lib,model,4063b667cba29d1113fd848a6bff10d9b0430547bc49ff494d84b7b9f03fec98
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A476MQYNNN_Simple_DC0.85V_25degC_P.lib,model,60836319ed09a3bb4add534fc589242ca8f94649ec01d3858013219e94eddc53
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL21A476MQYNNN_Simple_DC0V_25degC_P.lib,model,e572570d72a46d64d0c6df242cdbafda432527fd62b1f5aacfbedc52822f6d73
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL31A106KBHNNN_Precise_DC0V_25degC_P.lib,model,a58767a040bb143828249ec663d0348db6d1037429e045c5016d6ca0fd160a45
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL31A106KBHNNN_Precise_DC12V_25degC_P.lib,model,bc862ed7ff9c5dad6653ad3cc06458c780bac4d1a5f3c594caf04e50ebf08932
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL31A106KBHNNN_Precise_Interactive_P.lib,model,fc1579de27efc6df9076f53fa197de93256f07a4141b60f58df192fdbfe11a83
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL31A106KBHNNN_Simple_DC0V_25degC_P.lib,model,ec0f7b26f56aaff56f68b4f5465827d8a0a281e9330f14348879bd8881d17f7f
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL31A106KBHNNN_Simple_DC12V_25degC_P.lib,model,3534b8cf69cdb76876a3da0a637aa644e225c6d5db318f421ad0aab6e727c40f
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/CL31A106KBHNNN_Simple_Interactive_P.lib,model,71eabd19c5df5bb0635bb8275e062dcfa2d85e125eb5802a4ba2234af2233b6f
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL03A104KP3NNN_Precise_Interactive_LT.asy,symbol,f4004d7cbbe73c3085f46321d208e1397007af5048203eb4f39769337a2aefb2
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL03A104KP3NNN_Precise_Interactive_LT.mod,model,dbd9f7309c099cae93b1031d4dc6d8234c4ed40369dee0aa4af8f34da443b89f
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL03A224KP3NNN_Precise_Interactive_LT.asy,symbol,e7edda0f9ac681f7e992920a06f43c7c6a64b19a32b545b751a4f1479056f55a
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL03A224KP3NNN_Precise_Interactive_LT.mod,model,524891c2fbdb5ab6afbde73f72bd03ee7c0409011fdfe78dbf98bfb20e614ec2
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL05A105KA5NQN_Precise_Interactive_LT.asy,symbol,e71e523e9eea94d060c3df7a1b1f9ae22379bb88cf7848b37694acb4f968a1ff
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL05A105KA5NQN_Precise_Interactive_LT.mod,model,e085313b0a8179a49bda17646bcc1c45ae3174b8c0933df8b668f449d3c96912
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL05A106MQ5NUN_Precise_Interactive_LT.asy,symbol,02eee10c0cc002a32dd769f0279d256a7d4ef3baaa00a65f4ed5e8ea783cb914
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL05A106MQ5NUN_Precise_Interactive_LT.mod,model,38b4c6ed4ae1df653f7e672c777bfc68b3194c0e79ce7f6aba8245758c530ae2
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL05A474KO5NNN_Precise_Interactive_LT.asy,symbol,7fed4310e5b848fd9fc23ab7f8ccfde22563be6708c613feefcb182d0ce1a731
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL05A474KO5NNN_Precise_Interactive_LT.mod,model,8eebb9dc5ee9505d550e2790125ed48878b7274033d28590dc7dcb8acbb6b795
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL05B103KB5NNN_Precise_Interactive_LT.asy,symbol,a599faff7646888aa96efcab388c4066182ae700fb86c93fa1c395cc85d66022
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL05B103KB5NNN_Precise_Interactive_LT.mod,model,5cb5c4c5d9b634a0d62b7c711bfff0461b5776d9fff1175f83f28f8287555905
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL05B104KB54PN_Precise_Interactive_LT.asy,symbol,8bf9e6ce9761ac7ad373fd9e3bd389b3bb993636cb6e307c5b1aa7eb17c2c5df
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL05B104KB54PN_Precise_Interactive_LT.mod,model,f02be99a8a172f41e2be13f4c3b04e0d9e9ed11d95e2fcf9e4eb5af0bd75b2e1
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL10A105KB8NNN_Precise_Interactive_LT.asy,symbol,d4a131e7a99fde857b69205d2b3dadc803db4eb651e1e54aa2f30d6c88fbda8f
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL10A105KB8NNN_Precise_Interactive_LT.mod,model,7003fd89006a6b169e9fae31b584efd560233505594ee1cd6b47c9b79127d5a4
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL10A226MQ8NRN_Precise_Interactive_LT.asy,symbol,9ab7fcde80808c784fd692d1f88ed976558f9f826b05cee4d2715976b6e039e1
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL10A226MQ8NRN_Precise_Interactive_LT.mod,model,a67b6aa1f99fdd80b8bced6c727a72689de5de8eaab948af23305cf09ee74983
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL10A475KO8NNN_Precise_Interactive_LT.asy,symbol,67aec02461206e832707ed2deabe4a598b078a5a551b3f8088eb70d631d098e4
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL10A475KO8NNN_Precise_Interactive_LT.mod,model,c61f8b251fc7c5ea5af95829368eb3f75b247f408f4cdff9b424dcf3e327cbbe
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL21A106KAYNNN_Precise_Interactive_LT.asy,symbol,cef22f4046b936e15a8bf82e3d55abc701f4ef54490387f44ae37a1d6417b6c2
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL21A106KAYNNN_Precise_Interactive_LT.mod,model,647e32021702b7e54a799f50e9c5ac231263fb3cb10ab251e19851feb63849c4
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL21A226MAQNNN_Precise_Interactive_LT.asy,symbol,afb639791ec105ff81f7198fd7f7594f2f9acdbd4e9a345c1c9a7e6a7da9573c
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL21A226MAQNNN_Precise_Interactive_LT.mod,model,85a78b112b9ce810d00ac7e4c1326a227c2edfcd35d50ce6cf7c2847d707376a
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL21A226MAQNNN_Simple_Interactive_LT.asy,symbol,da70075e49e3a83be837c3526c1863428e3f91e9dabcc467ec7696cb05b4ce47
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL21A226MAQNNN_Simple_Interactive_LT.mod,model,4d1796fd1fd3845d8a356a6792d2fda2cd326b8285faf4ec19ab7a243eb12461
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL21A476MQYNNN_Precise_Interactive_LT.asy,symbol,acbbd040faaf3af6b18fbde64b8a2c8487dc48ca8c1f14ca8f353bb05803ceba
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL21A476MQYNNN_Precise_Interactive_LT.mod,model,00aae689d8c2482b4c6327b647d0cd9b287abf1fe23226c7a99aa345d7a2479f
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL31A106KBHNNN_Precise_Interactive_LT.asy,symbol,cb4ee0f2a8563f94452728297ca43c1f2c713d58ee5b1399fdf70bcc9cb4356b
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL31A106KBHNNN_Precise_Interactive_LT.mod,model,c07e401d2214f6adaf54519f2423ff3a90c85e0c7b8f13204149e11f61dce90d
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL31A106KBHNNN_Simple_Interactive_LT.asy,symbol,b5695ec95fb1aafed498b52c34ced64356ad02db94ebc49b344c84a56adc2936
+Samsung,WebLib 5.0,https://weblib.samsungsem.com/mlcc/mlcc-ec.do,Samsung/LTspice/CL31A106KBHNNN_Simple_Interactive_LT.mod,model,fb9be9219d6e8619306acb6dbbc820f46e1b61345ba9d1fa4346eb953b727c84
+TI,SCAJ005,https://www.ti.com/lit/zip/SCAJ005,TI/SN74LVC1G07/SCAJ005.zip,archive,db617806bae14a3198da0059f63b715a149ace8bc96ad1a43f4447e87b53c3db
+TI,SCAM106,https://www.ti.com/lit/zip/SCAM106,TI/SN74LVC1G07/SCAM106.zip,archive,3c7dae0459753d0e7ff34e06012f5685a9bcb8ba0b6268734fae24bdb1e3ae43
+TI,SCEM571,https://www.ti.com/lit/zip/SCEM571,TI/SN74LVC1G07/SCEM571.zip,archive,07a41805b25a656312364a6220d3f97502927d13ae46db0d7cf062d00aef098d
+TI,SCEM571,https://www.ti.com/lit/zip/SCEM571,TI/SN74LVC1G07/SN74LVC1G07.LIB,model,e3085498a15a24dc2b17960f4900ef77ff501c24f7ff69af1c80045deef2bacc
+TI,SCAM106,https://www.ti.com/lit/zip/SCAM106,TI/SN74LVC1G07/SN74LVC1G07.cir,model,d74e8c7f5976e5a591f921649a226d6533959531d17fcda59a8980952fb2cbf9
+TI,SCEJ231,https://www.ti.com/lit/zip/SCEJ231,TI/SN74LVC1T45/SCEJ231.zip,archive,4c351fb7de05ae96fe2c1968c15f0ce5243e50c1b1a990fc71772af2b2ba31f5
+TI,SCEM546A,https://www.ti.com/lit/zip/SCEM546,TI/SN74LVC1T45/SCEM546A.zip,archive,9f7143c684c92ac2824ae77f138c43025421e7c5eedbd50b902dbce19dcefc96
+TI,SCEM546A,https://www.ti.com/lit/zip/SCEM546,TI/SN74LVC1T45/SN74LVC1T45.LIB,model,a38591abb44f1df50bf9d0ad6efdafd7285aaee8ef0374a351c2554d8746a722
+TI,SLVMBI6A,https://www.ti.com/lit/zip/SLVMBI6,TI/TPS22918/SLVMBI6A.zip,archive,c3cfe13a6aa72afe2fca9dec791a6dd4d9b591b6c136c16fac910f74e153cf00
+TI,SLVMBI6A,https://www.ti.com/lit/zip/SLVMBI6,TI/TPS22918/TPS22918_TRANS.LIB,model,de4d6521d9e6ae4c6352d52fe26bffc16a9b5ad91c3cfac6e75e9ef5b1545fba
+TI,SLVM425B,https://www.ti.com/lit/zip/SLVM425,TI/TPS2553/SLVM425B.zip,archive,615c68db56115e44fda07a3d871ea2d29f8890ebc26c4b90374291d003417f0e
+TI,SLVM425B,https://www.ti.com/lit/zip/SLVM425,TI/TPS2553/tps2553_trans.lib,model,7e40f58d8c69445d15f9f153c9624a945191cb83b113f7651a20a7b44df289d8
+TI,SLVMDJ6A,https://www.ti.com/lit/zip/SLVMDJ6,TI/TPS25947x/SLVMDJ6A.zip,archive,9bfd3f61435af48179c56bf8c4d9911471154511db272241a9b4c2a9c9c28a2b
+TI,SLVMDJ6A,https://www.ti.com/lit/zip/SLVMDJ6,TI/TPS25947x/TPS25947x_TRANS.lib,model,54586d04715478c3094dc1be645a36d44f014a321b9e655a95034f34ce7c4d69
+TI,SBVM661,https://www.ti.com/lit/zip/SBVM661,TI/TPS7A91/SBVM661.zip,archive,6a4fcc0c8f67c87d6b8e5d8694796634bda51434aaddefb437cf50e9956f6720
+TI,SBVM662,https://www.ti.com/lit/zip/SBVM662,TI/TPS7A91/SBVM662.zip,archive,2abb42cc986d0cb8771a9d7ef0ad8e8696fae89dc22bc0f3182f7d2920d7795f
+TI,SBVM661,https://www.ti.com/lit/zip/SBVM661,TI/TPS7A91/TPS7A91_TRANS.LIB,model,434fca772976736755946bca46b8a04500aab05de91e0999abfbd36a231f1293
+TI,SLVMBP1A,https://www.ti.com/lit/zip/SLVMBP1,reference-only/TI/TPS22975N/SLVMBP1A.zip,reference-only,229274340858aa750d2828de4932dcc16f83170212ab8c6827ccef590cb8193f
+TI,SLVMBP1A,https://www.ti.com/lit/zip/SLVMBP1,reference-only/TI/TPS22975N/TPS22975N_TRANS.LIB,reference-only,d9b9474480868c22322a1f0b3ddff8ef5303124bef914ddac6b9b1135b5004ad
+Vishay,SS34 88170,https://www.vishay.com/docs/88170/ss34.txt,reference-only/Vishay/ss34.txt,reference-only,1a0e30b8ccfd69ee5a69b3cd8c08c6c30f2be4c86a50a0e6234aa6827ad4ddf9

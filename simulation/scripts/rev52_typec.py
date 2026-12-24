@@ -9,7 +9,7 @@ def src(n,val=1.8,points=()):
         sig+=f' {time}m {val} {time+.0001}m {new}'
         t=time+.0001;val=new
     return sig+')\n'
-def case(name,td=20):
+def case_text(name,td=20):
     base=template('typec')
     # Independent C_RAIL_OK timer applied at the open drain pin of U4601..03.
     txt=base[:base.index('V18 vdd')]+base[base.index('R2304'):base.index('XU4504')]+base[base.index('R4507'):base.index('Vusb usb')]+base[base.index('R2606'):base.index('* First prepowered')]
@@ -95,7 +95,10 @@ Rload vbus 0 1meg
 .tran 3u 116m 0 3u
 .end
 """
-    d=run('tc-'+name+'-'+str(td),txt)
+    return txt
+
+def case(name,td=20):
+    d=run('tc-'+name+'-'+str(td),case_text(name,td))
     def peak(n,t1,t2):
         x=d['time']*1e3
         return max(d[n][(x>=t1)&(x<t2)])

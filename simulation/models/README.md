@@ -14,6 +14,8 @@
 
 ## 原厂库适配
 
+[外部文件索引](manifest.csv)记录来源、版本和 SHA-256。[归档说明](../reports/A0/README.md)提供本地校验清单恢复与复跑方法。
+
 [兼容性与替代方案](compatibility.md) 列出 149 份已提取库的使用路径、16 对新增的三星 LTspice 文件，以及 TI 和 Eaton 的本地转换方法。运行 `python3 simulation/scripts/prepare_compat.py` 可静态复核并重建副本。
 
 [第 42 页修订](revision42.md) 记录 39 个新增位号、TPS7A91、25 MHz 晶体、USB 铝电解和新增偏压模型。本版 868 个位号有模型入口，含标称及简化模型。

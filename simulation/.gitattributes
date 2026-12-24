@@ -1,0 +1,6 @@
+# Preserve exact upstream bytes for input checks and recorded CSV hashes.
+netlists/A0/** -text
+reports/A0/**/*.csv -text whitespace=cr-at-eol
+reports/A0/**/*.svg -text
+models/coverage.csv -text
+models/manifest.csv -text

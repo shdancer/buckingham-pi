@@ -1,0 +1,259 @@
+case,metric,value,unit
+rc,v(div),0.5,V
+rc,v(rc),0.316060067,V
+eda-rc,v(div),0.5,V
+eda-rc,v(rc),0.316060067,V
+surge,v(nominal),5.49751993,Vpk
+surge,v(derated),5.58770944,Vpk
+surge,v(polymer),5.62656927,Vpk
+surge,v(late),5.89455277,Vpk
+surge,v(single),6.29806262,Vpk
+surge,v(early),6.29802503,Vpk
+surge,v(cold),5.9321463,Vpk
+surge,v(stress),6.94375274,Vpk
+surge,v(no_tvs),7.0465592,Vpk
+eda-surge,v(nominal),5.49751993,Vpk
+eda-surge,v(derated),5.58770944,Vpk
+eda-surge,v(polymer),5.62656927,Vpk
+eda-surge,v(late),5.89455277,Vpk
+eda-surge,v(single),6.29806262,Vpk
+eda-surge,v(early),6.29802503,Vpk
+eda-surge,v(cold),5.9321463,Vpk
+eda-surge,v(stress),6.94375274,Vpk
+eda-surge,v(no_tvs),7.0465592,Vpk
+surge,charge,300,uC
+move-c3709,nominal,5.49776878,Vpk
+raw,v(raw),12,Vpk
+raw,v(uv),3.38028169,Vpk
+raw,v(ov),2.67857143,Vpk
+raw,v(weak),5.36202776,Vpk
+raw,v(typ),5.52474102,Vpk
+raw,v(low),5.95038059,Vpk
+raw,v(delayed),6.20788683,Vpk
+raw,v(single),6.59445373,Vpk
+hold,v(u10),5.30017353,Vpk
+hold,v(u50),5.46844276,Vpk
+hold,v(u100),5.6787793,Vpk
+hold,v(vdc),2.54106959,Vpk
+hold,v(vbus),5.09997496,Vpk
+hold,v(sys),5.1,Vpk
+hold,vbus to 0.8,83.2027032,ms
+hold,vbus to 0.562,99.0632194,ms
+hold,vdc to .88 after ramp,1.99429183,s
+ov-recovery,permit at 6 ms,0.999998,V
+ov-recovery,permit at 8 ms,9.99998e-07,V
+ov-recovery,permit at 9.5 ms,9.99998e-07,V
+ov-recovery,permit at 11 ms,0.999998,V
+ov-recovery,permit at 12 ms,0.999998,V
+bias,existing t10-90,1.19,ms
+bias,existing avg charge current 10-90,91.8448403,mA
+bias,existing at 20ms,1.1552796,V
+bias,tied t10-90,2.15,ms
+bias,tied avg charge current 10-90,50.8350512,mA
+bias,tied at 20ms,2.90919359,V
+bias,slow t10-90,2.85,ms
+bias,slow avg charge current 10-90,38.3492491,mA
+bias,slow at 20ms,2.90919359,V
+bias,fast t10-90,1.19,ms
+bias,fast avg charge current 10-90,91.8448403,mA
+bias,fast at 20ms,2.90937663,V
+bias,old to 2 V after EN low,4.78952598,ms
+qod,tied residual delay 0ms,3.23329118,V
+qod,tied residual delay 1ms,2.90919359,V
+qod,tied residual delay 3ms,2.35564931,V
+qod,tied residual delay 5ms,1.90743019,V
+qod,tied residual delay 8ms,1.38981078,V
+body,old 10ms after off,0.957374692,V
+body,moved 10ms after off,1.40328992,V
+body,none 10ms after off,2.89025622,V
+body,light 10ms after off,1.15432598,V
+body,heavy 10ms after off,0.516589709,V
+body,io backflow,4.52862184,mA
+body,ib backflow,11.2462328,mA
+body,idd backflow,0,mA
+body,ie backflow,53.2140645,mA
+typec,gate 3ms,0,V
+typec,gate 7ms,0,V
+typec,gate 17ms,1.8,V
+typec,gate 19ms,1.8,V
+typec,gate 22.5ms,0,V
+typec,gate 30ms,1.8,V
+typec,gate 32.5ms,0,V
+typec,gate 41ms,1.8,V
+typec,gate 44ms,0,V
+typec,board to peer 19ms,0.338673967,A
+typec,sample delay from req midpoint,877.691769,us
+eda-typec,gate 3ms,0,V
+eda-typec,gate 7ms,0,V
+eda-typec,gate 17ms,1.8,V
+eda-typec,gate 19ms,1.8,V
+eda-typec,gate 22.5ms,0,V
+eda-typec,gate 30ms,1.8,V
+eda-typec,gate 32.5ms,0,V
+eda-typec,gate 41ms,1.8,V
+eda-typec,gate 44ms,0,V
+eda-typec,board to peer 19ms,0.338673967,A
+eda-typec,sample delay from req midpoint,877.691769,us
+peer-no-FLT,4.75 V at 19 ms,1.11045759,A
+peer-no-FLT,4.95 V at 19 ms,0.542755784,A
+peer-no-FLT,5.0 V at 19 ms,0.338673967,A
+peer-no-FLT,5.05 V at 19 ms,0.134592151,A
+peer-no-FLT,5.1 V at 19 ms,-0.000556351503,A
+peer-no-FLT,5.25 V at 19 ms,-0.000572714782,A
+uv,gate 16.5ms,1.8,V
+uv,supply 16.5ms,-0,A
+uv,gate 19ms,1.8,V
+uv,supply 19ms,0.000113839286,A
+uv,gate 20.8ms,1.8,V
+uv,supply 20.8ms,0.00066834566,A
+ov,gate 16.5ms,1.8,V
+ov,supply 16.5ms,0.000122519841,A
+ov,gate 19ms,1.8,V
+ov,supply 19ms,0.000113839286,A
+ov,gate 20.8ms,1.8,V
+ov,supply 20.8ms,0.000113839286,A
+reset-before-sample,gate 16.5ms,0,V
+reset-before-sample,peer 16.5ms,-4.99879312e-12,A
+reset-before-sample,gate 19ms,0,V
+reset-before-sample,peer 19ms,-0.00054544265,A
+reset-before-sample,gate 20.8ms,0,V
+reset-before-sample,peer 20.8ms,-9.10992866e-14,A
+dead-logic,gate 16.5ms,0,V
+dead-logic,peer 16.5ms,2.67792488e-14,A
+dead-logic,gate 19ms,1.8,V
+dead-logic,peer 19ms,-0.00054544265,A
+dead-logic,gate 20.8ms,1.8,V
+dead-logic,peer 20.8ms,8.03377465e-14,A
+usb-restart,gate 16.5ms,1.8,V
+usb-restart,peer 16.5ms,2.23160407e-14,A
+usb-restart,gate 19ms,1.8,V
+usb-restart,peer 19ms,-0.00054544265,A
+usb-restart,gate 20.8ms,1.8,V
+usb-restart,peer 20.8ms,0.338673967,A
+forced-reverse-flt,gate 16.5ms,1.8,V
+forced-reverse-flt,peer 16.5ms,-1.68713731e-13,A
+forced-reverse-flt,gate 19ms,0,V
+forced-reverse-flt,peer 19ms,-0.000572714782,A
+forced-reverse-flt,gate 20.8ms,0,V
+forced-reverse-flt,peer 20.8ms,-9.46743164e-14,A
+reverse,fast peak,0.570683152,A
+reverse,fast charge,0.0922516142,uC
+reverse,mid peak,0.657141114,A
+reverse,mid charge,0.574774135,uC
+reverse,slow peak,0.657318142,A
+reverse,slow charge,1.88938899,uC
+reverse,shortwire peak,1.91813404,A
+reverse,shortwire charge,1.74004879,uC
+reverse,bleed 2us,0.545454545,mA
+reverse,bleed 7us,1.30909091,mA
+reverse,bleed 13us,2.18181818,mA
+power,1 total at 11V,2.85293957,A
+power,1 aux at 11V,0.0418957219,A
+power-row1-path1,ma,11.4203448,V
+power-row1-path1,ax,11.5403888,V
+power-row1-path1,a,2.74751263,A
+power-row1-path1,w,0.22646477,W
+power-row1-path2,ma,11.3356631,V
+power-row1-path2,ax,11.4566042,V
+power-row1-path2,a,2.7680313,A
+power-row1-path2,w,0.459719836,W
+power-row1-path3,ma,11.2704015,V
+power-row1-path3,ax,11.399647,V
+power-row1-path3,a,2.95802947,A
+power-row1-path3,w,0.524996302,W
+power,2 total at 11V,3.93646898,A
+power,2 aux at 11V,1.12542513,A
+power-row2-path1,ma,11.3825714,V
+power-row2-path1,ax,11.4561893,V
+power-row2-path1,a,3.7971742,A
+power-row2-path1,w,0.432555957,W
+power-row2-path2,ma,11.264783,V
+power-row2-path2,ax,11.3391774,V
+power-row2-path2,a,3.83673062,A
+power-row2-path2,w,0.883230112,W
+power-row2-path3,ma,11.1766056,V
+power-row2-path3,ax,11.2563007,V
+power-row2-path3,a,4.10807683,A
+power-row2-path3,w,1.01257771,W
+power,3 total at 11V,4.99782727,A
+power,3 aux at 11V,2.18678342,A
+power-row3-path1,ma,11.3450156,V
+power-row3-path1,ax,11.3724835,V
+power-row3-path1,a,4.84071622,A
+power-row3-path1,w,0.702976006,W
+power-row3-path2,ma,11.1938591,V
+power-row3-path2,ax,11.2217043,V
+power-row3-path2,a,4.90594094,A
+power-row3-path2,w,1.44409539,W
+power-row3-path3,ma,11.0822653,V
+power-row3-path3,ax,11.1121705,V
+power-row3-path3,a,5.26456663,A
+power-row3-path3,w,1.66293971,W
+power,4 total at 11V,5.50057594,A
+power,4 aux at 11V,2.68953209,A
+power-row4-path1,ma,11.327027,V
+power-row4-path1,ax,11.3323928,V
+power-row4-path1,a,5.34052998,A
+power-row4-path1,w,0.855637814,W
+power-row4-path2,ma,11.1597195,V
+power-row4-path2,ax,11.1651675,V
+power-row4-path2,a,5.42055736,A
+power-row4-path2,w,1.76294652,W
+power-row4-path3,ma,11.036669,V
+power-row4-path3,ax,11.0425275,V
+power-row4-path3,a,5.82343319,A
+power-row4-path3,w,2.03474244,W
+power,5 total at 11V,6.06785294,A
+power,5 aux at 11V,3.02469786,A
+power-row5-path1,ma,11.2963022,V
+power-row5-path1,ax,11.2971206,V
+power-row5-path1,a,5.90847967,A
+power-row5-path1,w,1.04730396,W
+power-row5-path2,ma,11.1103282,V
+power-row5-path2,ax,11.1111606,V
+power-row5-path2,a,6.00737337,A
+power-row5-path2,w,2.16531209,W
+power-row5-path3,ma,10.9732571,V
+power-row5-path3,ax,10.9741536,V
+power-row5-path3,a,6.46254275,A
+power-row5-path3,w,2.50586753,W
+power,6 total at 11V,6.34715775,A
+power,6 aux at 11V,3.02469786,A
+power-row6-path1,ma,11.2737651,V
+power-row6-path1,ax,11.2869947,V
+power-row6-path1,a,6.18956813,A
+power-row6-path1,w,1.14932261,W
+power-row6-path2,ma,11.0783509,V
+power-row6-path2,ax,11.0918195,V
+power-row6-path2,a,6.29862105,A
+power-row6-path2,w,2.38035763,W
+power-row6-path3,ma,10.9336675,V
+power-row6-path3,ax,10.9481836,V
+power-row6-path3,a,6.7804819,A
+power-row6-path3,w,2.75849609,W
+power,7 total at 11V,6.66053775,A
+power,7 aux at 11V,3.61738267,A
+power-row7-path1,ma,11.2747666,V
+power-row7-path1,ax,11.249195,V
+power-row7-path1,a,6.50624275,A
+power-row7-path1,w,1.26993584,W
+power-row7-path2,ma,11.0691486,V
+power-row7-path2,ax,11.043088,V
+power-row7-path2,a,6.62741294,A
+power-row7-path2,w,2.63535614,W
+power-row7-path3,ma,10.9179119,V
+power-row7-path3,ax,10.8898004,V
+power-row7-path3,a,7.1400259,A
+power-row7-path3,w,3.05879819,W
+stress,current 1ms,1.59958618,A
+stress,voltage 1ms,4.90501862,V
+stress,current 3ms,2.13379311,A
+stress,voltage 3ms,4.88097931,V
+stress,current 5ms,3.15190959,A
+stress,voltage 5ms,4.83516407,V
+stress,current 7ms,3.702401,A
+stress,voltage 7ms,4.81039195,V
+thermal,one 30m contact at 6.6A and 10 K/W,13.068,K
+thermal,one 30m contact at 6.6A and 20 K/W,26.136,K
+thermal,one 30m contact at 6.6A and 30 K/W,39.204,K
+thermal,one 30m contact at 6.6A and 50 K/W,65.34,K

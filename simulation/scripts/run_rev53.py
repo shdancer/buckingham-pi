@@ -27,6 +27,8 @@ def validate(lt):
     print(len(rows),'verified complete ngspice decks')
 if __name__=='__main__':
     if '--check' not in sys.argv:
+        from review_change import audit
+        audit(OUT)
         for script in ['rev53','rev53_io','rev53_limits','rev53_power','rev53_supply']:
             subprocess.run([sys.executable,'-B',str(SIM/'scripts'/(script+'.py'))]+(['--lt'] if '--lt' in sys.argv and script=='rev53_supply' else []),check=True,cwd=SIM)
     validate('--lt' in sys.argv)

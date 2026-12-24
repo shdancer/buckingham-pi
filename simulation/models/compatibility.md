@@ -36,11 +36,11 @@ Xcap rail 0 CL21A226MAQNNN_Precise_DC5V_25degC
 
 静态库适合选定直流工作点附近的分析。大幅充放电时，可用不同偏压的静态库分次估算差异，不可当成连续的电容随电压变化曲线。
 
-交互版 PSpice 文件含 `$CDNENCSTART_ADV2`，通用语法转换不能读取内部模型。已从 [Samsung WebLib](https://weblib.samsungsem.com/mlcc/mlcc-ec.do) 另取 [LTspice macOS](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html) 使用的原厂格式，存于 [本地目录](vendor/Samsung/LTspice/)。将所选同名 `.asy` 和 `.mod` 与独立 LTspice 图纸放在同一工作目录，用该符号放置器件。已核对 ModelFile、SpiceModel 和文件名。原生 .mod 也有加密标记，仍须实测 Mac 版能否加载。
+交互版 PSpice 文件含 `$CDNENCSTART_ADV2`，通用语法转换不能读取内部模型。已从 [Samsung WebLib](https://weblib.samsungsem.com/mlcc/mlcc-ec.do) 另取 [LTspice macOS](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html) 使用的原厂格式，存于 本地目录 `vendor/Samsung/LTspice/`。将所选同名 `.asy` 和 `.mod` 与独立 LTspice 图纸放在同一工作目录，用该符号放置器件。已核对 ModelFile、SpiceModel 和文件名。原生 .mod 也有加密标记，仍须实测 Mac 版能否加载。
 
 ## TPS22918 负载开关
 
-[ngspice 手册 §12.11](https://ngspice.sourceforge.io/docs/ngspice-manual.pdf#page=376) 说明 ps 兼容模式作用于 `.include` 引入的库。适配副本 [TPS22918_ps.lib](compat/TPS22918_ps.lib) 规范了锁存器初值、地端名称和 6 个 VSWITCH 声明。3 个低电平导通的开关交换了控制端，并同时对两个门限取负，保持各端点电阻。第六脚接节点 0，原库内部也引用 0。TABLE、IF、逻辑表达式及 POLY 仍依赖解释器支持。已在本机 Homebrew 安装目录看到 analog.cm、spice2poly.cm 和相应的 spinit 配置。
+[ngspice 手册 §12.11](https://ngspice.sourceforge.io/docs/ngspice-manual.pdf#page=376) 说明 ps 兼容模式作用于 `.include` 引入的库。适配副本 `compat/TPS22918_ps.lib` 规范了锁存器初值、地端名称和 6 个 VSWITCH 声明。3 个低电平导通的开关交换了控制端，并同时对两个门限取负，保持各端点电阻。第六脚接节点 0，原库内部也引用 0。TABLE、IF、逻辑表达式及 POLY 仍依赖解释器支持。已在本机 Homebrew 安装目录看到 analog.cm、spice2poly.cm 和相应的 spinit 配置。
 
 原理图完成后，若嘉立创无法在读入前设置兼容模式，在独立版 ngspice 新会话中按下列顺序加载[单体网表](../validation/compat/tps22918.cir)。仅在该会话使用 ps，避免影响其他库。
 
@@ -57,9 +57,9 @@ source validation/compat/tps22918.cir
 
 | 本地适配副本 | 原始入口与端序 | 改动与边界 |
 | --- | --- | --- |
-| [TPS2553_ps.lib](compat/TPS2553_ps.lib) | [SLVM425B](https://www.ti.com/lit/zip/SLVM425) 1.00，TPS2553_TRANS，IN GND EN PWPD FAULT_B ILIM OUT | 修正 .IC 格式、规范五个 VSWITCH。将 XNOR 控制门中的 PSpice 逻辑异或改写为两侧比较结果不等，避免 ngspice 按幂运算处理。[同条件复测](../results/core-45/polarity.csv)通过后才采用输出。该模型由 Q1 产品页提供，库名为通用型号。PWPD 在库内仅见于接口声明，独立测试时接 0。DBV 六脚封装不可按七端口顺排，不能据此验证车规温度范围 |
-| [SN74LVC1T45_ps.lib](compat/SN74LVC1T45_ps.lib) | [SCEM546A](https://www.ti.com/lit/zip/SCEM546) 1.0，SN74LVC1T45，VCCA GND A VCCB DIR B | 规范续行和 .ends，保留供电相关延迟表达式。如不能加载，回到 TINA-TI 原包。B 和 DIR 次序与某些封装符号不同，按功能接线 |
-| [SN74LVC1G07_ps.lib](compat/SN74LVC1G07_ps.lib) | [SCAM106](https://www.ti.com/lit/zip/SCAM106) 2.0，SN74LVC1G07，Y A VCC AGND | 避开 AND 等参数名与逻辑运算符冲突，按文件内 .PARAM 的 6.5 V 和 5.5 V 展开开关门限。仅用于 25 °C 典型行为，接外部上拉，核查 VCC 接近零时表达式的除零风险 |
+| `compat/TPS2553_ps.lib` | [SLVM425B](https://www.ti.com/lit/zip/SLVM425) 1.00，TPS2553_TRANS，IN GND EN PWPD FAULT_B ILIM OUT | 修正 .IC 格式、规范五个 VSWITCH。将 XNOR 控制门中的 PSpice 逻辑异或改写为两侧比较结果不等，避免 ngspice 按幂运算处理。[同条件复测](../reports/A0/45/polarity.csv)通过后才采用输出。该模型由 Q1 产品页提供，库名为通用型号。PWPD 在库内仅见于接口声明，独立测试时接 0。DBV 六脚封装不可按七端口顺排，不能据此验证车规温度范围 |
+| `compat/SN74LVC1T45_ps.lib` | [SCEM546A](https://www.ti.com/lit/zip/SCEM546) 1.0，SN74LVC1T45，VCCA GND A VCCB DIR B | 规范续行和 .ends，保留供电相关延迟表达式。如不能加载，回到 TINA-TI 原包。B 和 DIR 次序与某些封装符号不同，按功能接线 |
+| `compat/SN74LVC1G07_ps.lib` | [SCAM106](https://www.ti.com/lit/zip/SCAM106) 2.0，SN74LVC1G07，Y A VCC AGND | 避开 AND 等参数名与逻辑运算符冲突，按文件内 .PARAM 的 6.5 V 和 5.5 V 展开开关门限。仅用于 25 °C 典型行为，接外部上拉，核查 VCC 接近零时表达式的除零风险 |
 
 [SCEM571](https://www.ti.com/lit/zip/SCEM571) 1.0 的 PSpice 库也叫 SN74LVC1G07，端序为 NC A GND Y VCC，VDD 参数默认为 5 V。只在原生 PSpice 对照时单独使用，按实际供电调整 VDD。两款逻辑芯片的 HSPICE 包 [SCEJ231](https://www.ti.com/lit/zip/SCEJ231) 和 [SCAJ005](https://www.ti.com/lit/zip/SCAJ005) 含 .prot FREELIB 保护段，应交由兼容的 HSPICE 读取。明文行为库不能代替晶体管级验证。
 
@@ -67,14 +67,14 @@ source validation/compat/tps22918.cir
 
 [TI TPS22975 产品页](https://www.ti.com/product/TPS22975) 把 [SLVMBO6A](https://www.ti.com/lit/zip/SLVMBO6) 标为 TPS22975。再次下载后，包内仍是 SLVMBO8/TPS4H000B_Q1_TRANS.LIB，库头型号相同，已排除。U3702 默认使用 [BP_TPS22975](interfaces.md#u3702-的型号与时序)。
 
-另存 [TI SLVMBP1A](https://www.ti.com/lit/zip/SLVMBP1) 及其中的原始库到 [本地参考目录](vendor/reference-only/TI/TPS22975N/)。库头标明 2016-06-21、Final 1.00、PSpice 16.2，型号 TPS22975N。此库没有关断放电和温度模型。原库 IQ 行为源经内部独立电源取电，不能将外部 VBIAS 支路的电流直接视为完整静态电流。
+另存 [TI SLVMBP1A](https://www.ti.com/lit/zip/SLVMBP1) 及其中的原始库到 本地参考目录 `vendor/reference-only/TI/TPS22975N/`。库头标明 2016-06-21、Final 1.00、PSpice 16.2，型号 TPS22975N。此库没有关断放电和温度模型。原库 IQ 行为源经内部独立电源取电，不能将外部 VBIAS 支路的电流直接视为完整静态电流。
 
-[适配副本](compat/TPS22975N_reference_ps.lib) 保留 TPS22975N_TRANS 名称。归一化 3 个 VSWITCH，低有效的一个交换控制端并反转门限。整理空续行、零伏检测源和嵌套表达式，地端使用 G_RETURN。[独立网表](../validation/compat/tps22975n-reference.cir) 按 CT、ON、VIN_0、VIN_1、VOUT_0、VOUT_1、PAD、VBIAS、G_RETURN 顺序调用，外接 1 nF。与 TPS22918 一样，加载前先在独立会话设置 ngbehavior=ps。只在相同外接条件下比较导通期间波形，N 型不能作为 U3702 关断放电的判据。
+`compat/TPS22975N_reference_ps.lib` 保留 TPS22975N_TRANS 名称。归一化 3 个 VSWITCH，低有效的一个交换控制端并反转门限。整理空续行、零伏检测源和嵌套表达式，地端使用 G_RETURN。[独立网表](../validation/compat/tps22975n-reference.cir) 按 CT、ON、VIN_0、VIN_1、VOUT_0、VOUT_1、PAD、VBIAS、G_RETURN 顺序调用，外接 1 nF。与 TPS22918 一样，加载前先在独立会话设置 ngbehavior=ps。只在相同外接条件下比较导通期间波形，N 型不能作为 U3702 关断放电的判据。
 
 ## HCM0703-4R7-R 电感
 
-- [LTspice 对照副本](compat/HCM0703-4R7-R_lt.lib) 只移除 .backanno、将 .end 改为 .ends 并添加注释，保留原厂 12 个开关。
-- [ngspice 近似副本](compat/HCM0703-4R7-R_approx.lib) 保留全部无源元件及连接。[ADI 的开关说明](https://www.analog.com/en/resources/analog-dialogue/articles/how-to-add-a-voltage-controlled-switch.html) 指出负 Vh 产生平滑过渡。此处假设过渡区为 Vt ± |Vh|，把区间内的控制电压归一为 0–1 的 s，以 s²(3−2s) 在关断和导通两端的对数电导之间插值。保留 SW2、SW3 的反向电阻变化。插值属于工程近似。
+- `compat/HCM0703-4R7-R_lt.lib` 只移除 .backanno、将 .end 改为 .ends 并添加注释，保留原厂 12 个开关。
+- `compat/HCM0703-4R7-R_approx.lib` 保留全部无源元件及连接。[ADI 的开关说明](https://www.analog.com/en/resources/analog-dialogue/articles/how-to-add-a-voltage-controlled-switch.html) 指出负 Vh 产生平滑过渡。此处假设过渡区为 Vt ± |Vh|，把区间内的控制电压归一为 0–1 的 s，以 s²(3−2s) 在关断和导通两端的对数电导之间插值。保留 SW2、SW3 的反向电阻变化。插值属于工程近似。
 - [单体网表](../validation/compat/hcm0703.cir) 使用 0–5 A 人工斜坡。两种引擎分别只载入对应副本，比较同一电流下的端电压、拐点与恢复过程。未验证前沿用 BP_HCM0703_4R7 估算小信号和直流损耗。禁止串接到已省略开关节点的平均降压器输出上来推断真实开关纹波。
 
 ## TPS259474A 电子保险丝

@@ -1,16 +1,16 @@
 # Buckingham Pi 电路仿真
 
-仓库保留项目自建模型、参数与位号索引、验证网表、脚本和报告。报告中的 `results/` 链接指向本地文件，包括各版网表快照、量测表、波形和日志。`models/vendor/` 与 `models/compat/` 也只保存在本地。新克隆可直接阅读报告，并在 `simulation/` 下运行 `ngspice -n -b -r results/rc.raw validation/a0-45/rc.cir` 检查求解器。完整复跑需要各版对应的输入和本地模型，详见各报告的复现说明。
+[三版仿真归档与复跑步骤](reports/A0/README.md)汇总正式网表、BOM、关键量测与波形。[原厂文件清单](models/manifest.csv)记录来源及哈希。完整求解输出、原厂库和转换副本仅保存在本地。新克隆可直接阅读报告，并在 `simulation/` 下运行 `ngspice -n -b -r results/rc.raw validation/a0-45/rc.cir` 检查求解器。完整复跑需要各版对应的输入和本地模型，详见各报告的复现说明。
 
-**[A0 53 页改版复测](rev53.md)** 覆盖 1,123 位号网表的变更支路，含[差异](results/rev53/changes.csv)、[测试清单](results/rev53/runs.csv)与[双求解器核对](results/rev53/compare.csv)。
+**[A0 53 页改版复测](rev53.md)** 覆盖 1,123 位号网表的变更支路，含[差异](reports/A0/53/changes.csv)、[测试清单](reports/A0/53/runs.csv)与[双求解器核对](reports/A0/53/compare.csv)。
 
 **[三项风险交叉复核](cross52.md)** 更新了 Type-C 过压恢复、前级失控和 IO 残压的判读。
 
-**上一轮为 A0 52 页版、1,090 位号。** 见[改版对比与风险](rev52.md)、[仿真明细](results/rev52/runs.csv)和[两版逐位号比对](results/rev52/diff.csv)。下文原模型覆盖表与先前测试保留 45 页基线，不能用作 52 页全料号覆盖声明。
+**上一轮为 A0 52 页版、1,090 位号。** 见[改版对比与风险](rev52.md)、[仿真明细](reports/A0/52/runs.csv)和[两版逐位号比对](reports/A0/52/diff.csv)。下文原模型覆盖表与先前测试保留 45 页基线，不能用作 52 页全料号覆盖声明。
 
-**A0 第 45 页版已完成首轮局部仿真。** 嘉立创专业版 4.1.140 和 NGspice 仿真 1.11.2 已跑通分压、RC、SYS_5V 浪涌和 Type-C 联锁。本机 ngspice 47 执行批量扫描。详见[保护仿真报告](a0-45.md)、[波形总览](results/a0-45/summary.svg)及[量测表](results/a0-45/metrics.csv)。尚未验证整板或实物。
+**A0 第 45 页版已完成首轮局部仿真。** 嘉立创专业版 4.1.140 和 NGspice 仿真 1.11.2 已跑通分压、RC、SYS_5V 浪涌和 Type-C 联锁。本机 ngspice 47 执行批量扫描。详见[保护仿真报告](a0-45.md)、[波形总览](reports/A0/45/protection.svg)及[量测表](reports/A0/45/metrics.csv)。尚未验证整板或实物。
 
-[第二轮局部仿真](core-45.md)覆盖时序、去耦、启动与接口。见[波形](results/core-45/summary.svg)和 [TPS2553 极性复核](results/core-45/polarity.csv)。
+[第二轮局部仿真](core-45.md)覆盖时序、去耦、启动与接口。见[波形](reports/A0/45/core.svg)和 [TPS2553 极性复核](reports/A0/45/polarity.csv)。
 
 U1、U3、U4 不建芯片或专用负载模型，仅验证外围电路。下文中的负载均为独立测试激励。
 

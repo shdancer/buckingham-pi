@@ -12,6 +12,9 @@ def extract(path):
     data=json.loads((path/'source.json').read_text())
     return {i['props']['Designator']:(i['props']['Value'] or i['props'].get('Manufacturer Part',''),{p:v['net'] for p,v in i['pinInfoMap'].items()}) for i in data['components'].values()}
 a,b=extract(old),extract(OUT)
+def add_oc_pulldowns(src):
+    return src.replace('Vlogic vlogic','R4608 oc0 0 100k\nR4609 oc1 0 100k\nR4610 oc2 0 100k\nVlogic vlogic')
+
 def audit():
     rows=[]
     for ref in sorted(set(a)|set(b)):
@@ -21,7 +24,7 @@ def audit():
     assert all(a[i]==b[i] for i in 'U1 U2601 U2602 U2603 U3401 R2601 R2602 R2603 R3413 C2602 C2605 C2608'.split())
     for tag in ('min','typ','max'):
         src=(old/f'ports-{tag}.cir').read_text()
-        src=src.replace('Vlogic vlogic','R4608 oc0 0 100k\nR4609 oc1 0 100k\nR4610 oc2 0 100k\nVlogic vlogic')
+        src=add_oc_pulldowns(src)
         d=run('usb-'+tag,src,True)
         assert sample(d,'o0',.9)<.05 and sample(d,'o0',6)>4.9
         print(tag,'A1',sample(d,'o0',8),'OC',sample(d,'oc0',8))
