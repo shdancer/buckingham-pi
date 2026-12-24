@@ -434,6 +434,78 @@
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 45,
         "source": ""
+      },
+      "0698cf67255a02c9": {
+        "uuid": "0698cf67255a02c9",
+        "title": "46 Port Supervisors",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 46,
+        "source": "",
+        "version": "1798093961137",
+        "updateTime": 1798093961137
+      },
+      "70f325f9ce3e7846": {
+        "uuid": "70f325f9ce3e7846",
+        "title": "47 CC Monitor",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 47,
+        "source": "",
+        "version": "1798093961137",
+        "updateTime": 1798093961137
+      },
+      "dd546355357bd473": {
+        "uuid": "dd546355357bd473",
+        "title": "48 Source Permit",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 48,
+        "source": "",
+        "version": "1798093961137",
+        "updateTime": 1798093961137
+      },
+      "ab3f817f4fe8dfeb": {
+        "uuid": "ab3f817f4fe8dfeb",
+        "title": "49 IO Discharge",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 49,
+        "source": "",
+        "version": "1798093961137",
+        "updateTime": 1798093961137
+      },
+      "8bec8ea5bc6f177f": {
+        "uuid": "8bec8ea5bc6f177f",
+        "title": "50 PHY Hold",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 50,
+        "source": "",
+        "version": "1798093961137",
+        "updateTime": 1798093961137
+      },
+      "fbc19f467258ea35": {
+        "uuid": "fbc19f467258ea35",
+        "title": "51 IO Supervisors",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 51,
+        "source": "",
+        "version": "1798093961137",
+        "updateTime": 1798093961137
+      },
+      "4d8f0ca5cafb44e8": {
+        "uuid": "4d8f0ca5cafb44e8",
+        "title": "52 LAN Reset",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 52,
+        "source": "",
+        "version": "1798093961137",
+        "updateTime": 1798093961137
+      },
+      "13d22aea283f6b32": {
+        "uuid": "13d22aea283f6b32",
+        "title": "53 USB Supply",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 53,
+        "source": "",
+        "version": "1798093961137",
+        "updateTime": 1798093961137
       }
     },
     "pcbs": {

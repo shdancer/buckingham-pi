@@ -1,17 +1,19 @@
 # A0 独立 DC 输入与四路降压
 
+**53 页版**　J1201 为低阻接头候选，仍待实物确认。 见[保护和时序修订](protection-revision-a0.md)。
+
 2026-12-24 · 嘉立创第 12、13、28、37、43、44 页 · [并发预算及门限计算](power-budget-a0.md) · [系统保护](system-protection-a0.md) · [端口保护](port-protection-a0.md)
 
-[规格](../spec/README.md) 确认首版仅从独立 DC 受电。A0 暂按 5.5 × 2.5 mm 中心正极、插头端稳压 12 V ±3%、10 A 且带短路关断或打嗝的电源验证。插座尺寸、功率和热限额均属设计候选。Type-C 无整板受电路径。手册见本地 `reference/components/` 下的 DC-A0、Budget-A0 和 System-protection-A0。
+[规格](../spec/README.md) 确认首版仅从独立 DC 受电。A0 暂按 XT30PW-M 配 XT30U-F 线束、插头端稳压 12 V ±3%、10 A 且带短路关断或打嗝的电源验证。插座尺寸、功率和热限额均属设计候选。Type-C 无整板受电路径。手册见本地 `reference/components/` 下的 DC-A0、Budget-A0、System-protection-A0 和 Interlock-A0。
 
 ## 供电路径
 
 | 页 | 器件 | 输出与负载 |
 | --- | --- | --- |
-| 12 | J1201 → F1201 → D1201 所在输入节点 | DC_JACK 经 10 A 总熔断器至 DC_IN，双向 SMAJ13CA 并联到地。中心脚 1、外套 2、脚 3 空置、壳脚 4/5 接地 |
+| 12 | J1201 → F1201 → D1201 所在输入节点 | DC_JACK 经 10 A 总熔断器至 DC_IN，双向 SMAJ13CA 并联到地。2 脚正、1 脚负，固定脚 3/4 独立留空。实物键位先复核 |
 | 12、43 | U1201 与 U4301 共用 DC_IN | DC_BUS 给 U1301 和 U3701，DC_AUX 给 U1302 和 U2801。输出相互独立，禁止并联。D1202 和 D4301 阴极各接本路输出 |
 | 13、44 | U1301 → U4401 | 5.10 V 的 SYS_RAW 经独立过压切断、限浪涌和储能送 SYS_5V，供 RK806S、预稳压等。U1301 反馈取保护前端 |
-| 13、26、34 | U1302 | USB_5V 标称 5.10 V，由 PLDO4 使能。U2601–03 接三只 A 口，U2604 接 Type-C，U3401 接 HDMI 18 脚，D3402 接 DDC，另供 VCONN 输入 |
+| 13、26、34、53 | U1302 → U5301 | PLDO4 使能 U1302，反馈取 USB_RAW，标称 5.10 V。经 U5301 公共保护到 USB_5V。U2601–03 接三只 A 口，U2604 接 Type-C，U3401 接 HDMI 18 脚，D3402 接 DDC，另供 VCONN 输入 |
 | 28、37 | U2801、U3701 | 分供 SSD 和接口。Hub 取接口 3.3 V，避免重复算入 USB 端口的预算 |
 
 瑞芯微 EVB1 LP4X V1.2 第 20 页、AIoT V1.1 第 21 页将系统和外设 5 V 分开，AIoT 第 56 页另有 PCIe 电源。嘉立创 Baicai V5 第 18 页、V1 第 17 页对照 SY8105IADC 与 SY8156IADC 分工。这里按本板 3A+1C、双网、无线和 SSD 的负载重新核算。原 42 页单路 5 A 插座和 3.7 A 预算已撤销。
