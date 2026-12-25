@@ -1,8 +1,10 @@
 # Buckingham Pi A0 六层 PCB R6 供电与共享地
 
-2026-12-25，原理图基线 90197ff，A0 网表 d646145f，BOM fb9b5b44。**本地试排，禁止投板。** 保留 [R5](pcb-a0-r5.md) 和 A0 封装，正式工程未替换。[R6 检查结果](../simulation/pcb/r6/)随仓库保存。可编辑工程、布线几何和交互审阅页仅保存在本机的 `design/pcb-a0-local/r6/` 目录。
+2026-12-25，原理图基线 90197ff，A0 网表 d646145f，BOM fb9b5b44。**R6 试排尚未布完，禁止投板。** 保留 [R5](pcb-a0-r5.md) 和 A0 封装，正式工程未替换。
 
-本机入口　[嘉立创 EDA 专业版工程](../design/pcb-a0-local/r6/A0-Route/A0-Route.eprj3) · [12 V 分配图](../design/pcb-a0-local/r6/review/index.html#input) · [共享地](../design/pcb-a0-local/r6/review/index.html#ground) · [压降对照](../design/pcb-a0-local/r6/review/drop.html) · [电源孔和负载孔](../design/pcb-a0-local/r6/review/ports.csv)
+克隆仓库后，用嘉立创 EDA 专业版打开 [A0-Route.eprj3](../design/pcb-a0-local/r6/A0-Route/A0-Route.eprj3)，选择 [PCB1](../design/pcb-a0-local/r6/A0-Route/pcb/PCB1.epcb2)。完整 R6 工程和[检查结果](../simulation/pcb/r6/)随仓库保存。public V5 原始工程、交互审阅页和本地检查工具不随仓库分发。
+
+本机审阅入口　[12 V 分配图](../design/pcb-a0-local/r6/review/index.html#input) · [共享地](../design/pcb-a0-local/r6/review/index.html#ground) · [压降对照](../design/pcb-a0-local/r6/review/drop.html) · [电源孔和负载孔](../design/pcb-a0-local/r6/review/ports.csv)
 
 ## 12 V 输入与保护
 
@@ -94,4 +96,4 @@ V5 只统计铺铜时 L1、L6 分别为 24.28%、34.73%，可见专门的同层�
 
 先保护 L6 并联铜和 L2/L5 回流，再检查 VDD_DDR_S0、VDDQ_DDR_S0、四根 CKE 及同层地补强。收尾 IO、USB、SSD 输出及反馈后，重新核对孔数、保护和散热。U4 料号与启动兼容、2 GB DDR 的 NC 限制、Y3601 温稳供货、封装钢网及电源保护均未签核。全板布线完成后还需重做 DRC、PI/SI、BOM、贴片和生产文件检查。
 
-仓库根目录运行 `python3 design/pcb-a0-local/r6/tools/verify.py` 只读复核本次文件和记录，不会启动 EDA。PCB1 文件 SHA-256 为 `7f3b6b77de1590d1401be582c0b40af74275e3ff979dce0efe0f4e9a6b76a702`。
+保留本地工具和原始审阅数据时，可在仓库根目录运行 `python3 design/pcb-a0-local/r6/tools/verify.py` 只读复核本次文件和记录，不会启动 EDA。PCB1 文件 SHA-256 为 `7f3b6b77de1590d1401be582c0b40af74275e3ff979dce0efe0f4e9a6b76a702`。

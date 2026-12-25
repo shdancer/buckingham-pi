@@ -1,10 +1,10 @@
 # Buckingham Pi A0 六层 PCB 第一阶段
 
-最新的 [R6 输入保护、核心压降与共享地](pcb-a0-r6.md) 包含 12 V 支路、供电平面比较、public V5 同层地对照和六层钻孔预算。[R5 核心供电与回流](pcb-a0-r5.md) 包含系统 5 V、预稳压、PMIC 启动电路、DDR 电源铜和地平面复核。[R4.1 封装与 DRC 复核](pcb-a0-r4.md) 包含 PLL 试布和待接清单。[R3 核心区试排记录](pcb-a0-r3.md) 说明 DDR、回流孔和核心供电的计算方法。本页保留第一阶段试排基线。
+[R6 可编辑工程](../design/pcb-a0-local/r6/A0-Route/A0-Route.eprj3) 已纳入版本管理。[R6 输入保护、核心压降与共享地](pcb-a0-r6.md) 包含 12 V 支路、供电平面比较、public V5 同层地对照和六层钻孔预算。[R5 核心供电与回流](pcb-a0-r5.md) 包含系统 5 V、预稳压、PMIC 启动电路、DDR 电源铜和地平面复核。[R4.1 封装与 DRC 复核](pcb-a0-r4.md) 包含 PLL 试布和待接清单。[R3 核心区试排记录](pcb-a0-r3.md) 说明 DDR、回流孔和核心供电的计算方法。本页保留第一阶段试排基线。
 
 2026-12-25，原理图基线 90197ff，53 页，网表 d646145f，BOM fb9b5b44。**试排 A0-Fit，仅供评审。正式 PCB 尚为空，禁止从试排工程投板。**
 
-在本机 design/pcb-a0-local/ 下用嘉立创 EDA 专业版打开 A0-Fit/A0-Fit.eprj3，选择 PCB1。review/index.html 可切换整板及 DDR 各信号层。试排采用用户提供的参考板几何，本地目录整体忽略，不随 Git 分发。板框右侧为待放器件区。NET 的 retLine 暂设为 false，查连接请打开飞线或运行 DRC。
+在本机 design/pcb-a0-local/ 下用嘉立创 EDA 专业版打开 A0-Fit/A0-Fit.eprj3，选择 PCB1。review/index.html 可切换整板及 DDR 各信号层。最初的 A0-Fit 试排和参考板原始工程仅保留在本机。板框右侧为待放器件区。NET 的 retLine 暂设为 false，查连接请打开飞线或运行 DRC。
 
 ## 机械决策与空间
 
