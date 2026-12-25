@@ -1,5 +1,7 @@
 # Buckingham Pi A0 上下电与复位复核
 
+本文为 53 页历史基线。新版已拆开主辅 PG、删除第 46–48 页并改接 USB。请按[50 页接线与复测记录](power-simplification-a0.md)调试。
+
 **53 页版**　增加 PHY_HOLD、无线及接口使能、双网复位监测。 见[保护和时序修订](protection-revision-a0.md)。
 
 2026-12-25 · [整板图纸](schematic-a0.md) · [接口供电](io-rails-a0.md) · [双千兆](ethernet-a0.md)

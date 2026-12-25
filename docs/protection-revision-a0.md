@@ -1,6 +1,8 @@
 # A0 保护和时序复核 · 53 页版
 
-2026-12-25 · [嘉立创工程](../design/Buckingham-Pi/Buckingham-Pi.eprj3) · [图页与 ERC](schematic-a0.md) · [器件表](parts-a0.csv) · [输入功率预算](power-budget-a0.md)
+本文为 53 页历史基线。新版已拆开主辅 PG、删除第 46–48 页并改接 USB。请按[50 页接线与复测记录](power-simplification-a0.md)调试。
+
+2026-12-25 · [嘉立创工程](../design/pcb-a0-local/r6/A0-Route/A0-Route.eprj3) · [图页与 ERC](schematic-a0.md) · [器件表](../simulation/netlists/A0/53-io-rc/bom.csv) · [输入功率预算](power-budget-a0.md)
 
 **当前为原理图候选，不能投板。** 45 页基线的局部等效仿真提示了几个失效条件。下文区分设计计算与文末的新版局部复算，均需在样板上确认。保留 HUSB311、I²C2_M0 的 0x4E、GPIO0_A5 中断、GPIO0_D1 源电源请求和 VCONN 连接。未改驱动和设备树。U1 的全部 698 个球位连接保持不变。
 

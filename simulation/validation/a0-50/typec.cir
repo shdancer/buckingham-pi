@@ -1,0 +1,50 @@
+* A0 50-page Type-C source. Stimuli and comparator/Schmitt/AND models from typec50.py.
+.include models/custom/control.lib
+.include models/custom/protection53.lib
+* INPUTS
+* U4301 PG and U2604 FLT are injected open drains. DC_AUX and USB_RAW are independent stimuli.
+Vs0 s0 0 3.3
+R1305 s0 aux 10k
+R1306 aux 0 100k
+R2801 aux ssd 10k
+R2802 ssd 0 100k
+C2804 ssd 0 100n
+Spg aux 0 pg_low 0 pull
+Sflt oc 0 flt_low 0 pull
+.model pull sw(ron=12.3 roff=1e12 vt=0.5 vh=0.05)
+R2605 aux oc 22k
+R2608 oc 0 100k
+R2304 req 0 47k
+XU4503a req buf vdd 0 BP_LVC17
+XU4503b reset rst vdd 0 BP_LVC17
+XU4503c oc flt vdd 0 BP_LVC17
+XU4504 buf rst flt clr vdd 0 BP_LVC11
+* SAMPLE
+R4501 vbus sense 100k
+R4502 sense 0 10k
+R4503 vdd ref 75k
+R4504 ref 0 2.2k
+R4505 vdd low 10k
+R4508 ok ref 510k
+XU4501 ref sense low vdd 0 BP_TLV9021
+XU4502a low ok vdd 0 BP_LVC17
+R4506 buf wait 10k
+C4501 wait 0 {cwait}
+XU4502b wait ck vdd 0 BP_LVC17
+XU4505 ck ok clr gate vdd 0 BP_LVC74
+* POWER
+R4507 gate 0 22k
+R2606 usb ov 34.8k
+R2607 ov 0 10k
+XU2604 usb gate ov vbus ready 0 BP_TPS259470A
+R2201 vbus 0 10k
+R2202 vbus 0 10k
+C2201 vbus 0 4.7u
+C2202 vbus 0 100n
+C2303 vbus 0 100n
+* Fixture, positive I(Vpeer) flows into the peer.
+Splug vbus cable plug 0 connector
+.model connector sw(ron=1m roff=1e12 vt=0.5 vh=0.05)
+Rcable cable peer 199m
+.save v(vbus) v(gate) v(req) v(clr) v(aux) v(ssd) v(oc) i(Vpeer) i(Vusb)
+.options method=gear reltol=0.00001

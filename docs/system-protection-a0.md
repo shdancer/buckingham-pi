@@ -1,5 +1,7 @@
 # A0 系统 5 V 保护与放行条件
 
+本文为 53 页历史基线。新版已拆开主辅 PG、删除第 46–48 页并改接 USB。请按[50 页接线与复测记录](power-simplification-a0.md)调试。
+
 **53 页版**　U3702 的偏置已移出 SYS_5V，监测与储能变化会影响过压与重启。 见[保护和时序修订](protection-revision-a0.md)。
 
 2026-12-24 · 第 02、12、13、43、44、53 页 · [直流入口与功率](power-budget-a0.md) · [接口保护](port-protection-a0.md) · [上下电时序](sequence-review-a0.md)

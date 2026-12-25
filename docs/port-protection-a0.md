@@ -1,5 +1,7 @@
 # A0 USB 与 HDMI 供电保护
 
+本文为 53 页历史基线。新版已拆开主辅 PG、删除第 46–48 页并改接 USB。请按[50 页接线与复测记录](power-simplification-a0.md)调试。
+
 2026-12-25 · [接口总表](interfaces-a0.md) · [整板电源](power-review-a0.md) · [上电时序](sequence-review-a0.md)
 
 图纸覆盖 3A+1C、OTG0 正反插、USB 2.0 Maskrom 和 HDMI。独立 DC 供电。第 45 页版已加入 VBUS 检测、锁存和反向阻断。**[53 页版](protection-revision-a0.md)保留 HUSB311，增设 CC 电平筛查、电源监测、A 口告警减载、低电平预备、公共过压切断和本地开关状态反馈。** 协议角色仍由软件判定。未做实板带电或合规测试。

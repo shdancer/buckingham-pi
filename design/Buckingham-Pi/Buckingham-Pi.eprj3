@@ -31,8 +31,8 @@
         "name": "Buckingham-Pi",
         "board": "e13169fe1ea8b463",
         "source": "",
-        "version": "1798104606317",
-        "updateTime": 1798104606317
+        "version": "1798200341160",
+        "updateTime": 1798200341160
       }
     },
     "sheets": {
@@ -141,8 +141,8 @@
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 12,
         "source": "",
-        "version": "1798104606317",
-        "updateTime": 1798104606317
+        "version": "1798094150000",
+        "updateTime": 1798094150000
       },
       "791494f037c519e6": {
         "uuid": "791494f037c519e6",
@@ -419,39 +419,27 @@
         "title": "43 DC Aux",
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 43,
-        "source": ""
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
       },
       "8582884f1aa8f2bf": {
         "uuid": "8582884f1aa8f2bf",
         "title": "44 System Protection",
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 44,
-        "source": ""
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
       },
       "b66ea0b948452182": {
         "uuid": "b66ea0b948452182",
         "title": "45 USB Safeguards",
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 45,
-        "source": ""
-      },
-      "0698cf67255a02c9": {
-        "uuid": "0698cf67255a02c9",
-        "title": "46 Port Supervisors",
-        "schematic_uuid": "0bab2427b739fa31",
-        "zIndex": 46,
         "source": "",
-        "version": "1798093961137",
-        "updateTime": 1798093961137
-      },
-      "70f325f9ce3e7846": {
-        "uuid": "70f325f9ce3e7846",
-        "title": "47 CC Monitor",
-        "schematic_uuid": "0bab2427b739fa31",
-        "zIndex": 47,
-        "source": "",
-        "version": "1798093961137",
-        "updateTime": 1798093961137
+        "version": "1798094150000",
+        "updateTime": 1798094150000
       },
       "dd546355357bd473": {
         "uuid": "dd546355357bd473",
@@ -459,8 +447,8 @@
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 48,
         "source": "",
-        "version": "1798093961137",
-        "updateTime": 1798093961137
+        "version": "1798094150000",
+        "updateTime": 1798094150000
       },
       "ab3f817f4fe8dfeb": {
         "uuid": "ab3f817f4fe8dfeb",
@@ -468,8 +456,8 @@
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 49,
         "source": "",
-        "version": "1798093961137",
-        "updateTime": 1798093961137
+        "version": "1798094150000",
+        "updateTime": 1798094150000
       },
       "8bec8ea5bc6f177f": {
         "uuid": "8bec8ea5bc6f177f",
@@ -477,8 +465,8 @@
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 50,
         "source": "",
-        "version": "1798093961137",
-        "updateTime": 1798093961137
+        "version": "1798094150000",
+        "updateTime": 1798094150000
       },
       "fbc19f467258ea35": {
         "uuid": "fbc19f467258ea35",
@@ -486,8 +474,8 @@
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 51,
         "source": "",
-        "version": "1798093961137",
-        "updateTime": 1798093961137
+        "version": "1798094150000",
+        "updateTime": 1798094150000
       },
       "4d8f0ca5cafb44e8": {
         "uuid": "4d8f0ca5cafb44e8",
@@ -495,8 +483,8 @@
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 52,
         "source": "",
-        "version": "1798093961137",
-        "updateTime": 1798093961137
+        "version": "1798094150000",
+        "updateTime": 1798094150000
       },
       "13d22aea283f6b32": {
         "uuid": "13d22aea283f6b32",
@@ -504,8 +492,8 @@
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 53,
         "source": "",
-        "version": "1798093961137",
-        "updateTime": 1798093961137
+        "version": "1798094150000",
+        "updateTime": 1798094150000
       }
     },
     "pcbs": {

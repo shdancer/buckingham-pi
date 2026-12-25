@@ -1,5 +1,7 @@
 # Buckingham Pi A0 六层 PCB R6 供电与共享地
 
+本页保留 53 页试排结果。后续[50 页候选](power-simplification-a0.md)已改动 DC_READY、USB 和 SSD 使能，未回写这份试排。
+
 2026-12-25，原理图基线 90197ff，A0 网表 d646145f，BOM fb9b5b44。**R6 试排尚未布完，禁止投板。** 保留 [R5](pcb-a0-r5.md) 和 A0 封装，正式工程未替换。
 
 克隆仓库后，用嘉立创 EDA 专业版打开 [A0-Route.eprj3](../design/pcb-a0-local/r6/A0-Route/A0-Route.eprj3)，选择 [PCB1](../design/pcb-a0-local/r6/A0-Route/pcb/PCB1.epcb2)。完整 R6 工程和[检查结果](../simulation/pcb/r6/)随仓库保存。public V5 原始工程、交互审阅页和本地检查工具不随仓库分发。
