@@ -1,5 +1,9 @@
 # Buckingham Pi 电路仿真
 
+**[53 页模型修正与 P0、P1 复测](recheck.md)** 汇总修正后的 301 份局部仿真、当前限制和复跑入口。以下历史数据保留用于对照。
+
+**[53 页覆盖与模型审查](audit-a0.md)** 列出时钟、低速外设和电源联锁的实测前验证范围。使用旧波形前请先核对触发器保持、过压恢复、A1 使能、短路及网口复位的限制。
+
 [三版仿真归档与复跑步骤](reports/A0/README.md)汇总正式网表、BOM、关键量测与波形。[原厂文件清单](models/manifest.csv)记录来源及哈希。完整求解输出、原厂库和转换副本仅保存在本地。新克隆可直接阅读报告，并在 `simulation/` 下运行 `ngspice -n -b -r results/rc.raw validation/a0-45/rc.cir` 检查求解器。完整复跑需要各版对应的输入和本地模型，详见各报告的复现说明。
 
 **[A0 53 页改版复测](rev53.md)** 覆盖 1,123 位号网表的变更支路，含[差异](reports/A0/53/changes.csv)、[测试清单](reports/A0/53/runs.csv)与[双求解器核对](reports/A0/53/compare.csv)。

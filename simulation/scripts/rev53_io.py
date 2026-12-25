@@ -56,6 +56,9 @@ Bqod s 0 i=(v(en)<.5 ? {qod}*v(s)/230 : 0)
     # Hold the SoC reset through the test handoff, mirroring a valid low reset.
     if tag=='abrupt':txt=txt.replace('9.99m 0 9.9901m 1','10.02m 0 10.0201m 1').replace('9.994m 1 9.9941m 0','10m 1 10.0001m 0')
     if tag=='solo':txt=txt.replace('D5201 chg keep bas','Rold s keep .001').replace('C5202 keep 0 4.8u','C5202 keep 0 .1u')
+    if not legacy:
+        from fixed53 import update_lan
+        txt=update_lan(txt,tag)
     d=run('keep-'+tag,txt)
     idx=d['time']>=.010
     t=edge(d,'keep',1.65,start=10,fall=True)

@@ -63,6 +63,9 @@ Ivconn bus 0 PWL(0 0 43m 0 43.1m .6)
 .tran 2u 46m 0 2u
 .end
 '''
+        if not legacy:
+            from fixed53 import update_ports
+            txt=update_ports(txt)
         d=run(tag,txt,True)
         for time,load in [(42,2.875),(45,3.475)]:
             bus=v-load*(common+extra)

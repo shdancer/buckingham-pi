@@ -1,13 +1,14 @@
 """Verified 53-page local export. Compare with 52-page circuits, do not replace them."""
 import os
-os.environ['BP_RESULT']='rev53'
+legacy = os.environ.get('BP_REPLAY_53') == '1'
+os.environ['BP_RESULT']='rev53' if legacy else 'rev53-fixed'
 from core_util import *
 import hashlib,itertools
 from review_change import parts
 base=SIM/'results/rev52'
 for name,h in [('source.json','d0bdd1bc07b2a39a1b9a0fdc83544212a2a4c53b45ffcc47b67c43649b2d8b68'),('bom.csv','a271a29aa286a55a43d9feb2324ba01fcda7246aed83f602153211362aac59ff')]:
-    assert hashlib.sha256((OUT/name).read_bytes()).hexdigest()==h
-p=parts(OUT)
+    assert hashlib.sha256((SIM/'results/rev53'/name).read_bytes()).hexdigest()==h
+p=parts(SIM/'results/rev53')
 assert p['U5301'][0]=='TPS259480LYWPR' and p['U2601'][0]==p['U2604'][0]=='TPS259470ARPWR'
 assert p['U5302'][1]==dict(zip('12345','C_MR_OK GND C_AUX_REF C_AUX_RC VCC_3V3_S3'.split()))
 assert p['D5302'][1]=={'1':'C_AUX_RC','2':'C_AUX'} and p['D5201'][1]=={'1':'LAN_KEEP','2':'LAN_CHG'}
@@ -78,6 +79,11 @@ Sstop rail 0 stop 0 sw1
     txt=setv(txt,'vdd',str(vdd)).replace('.save v(gate)',add+'.save v(aux) v(arc) v(ref53) v(mr) v(hold) v(latch) v(gate)')
     txt=txt.replace('.tran 3u 116m 0 3u','.tran 2u 116m 0 2u')
     name=f'tc-{tag}-{delay}-{cap}-{auxdelay}-{isat}-{vdd}'
+    if not legacy:
+        from fixed53 import update_tc
+        txt=update_tc(txt,tag,delay)
+        name=name.replace('tc-SHORT-', 'tc-noalert-')
+        if tag=='SHORT': tag='noalert'
     d=run(name,txt)
     def fall(n,l):return edge(d,n,l,33,True)
     row=[tag,delay,cap,auxdelay,isat,vdd,edge(d,'gate',1.2),edge(d,'aux',2),fall('mr',.99),fall('gate',1.2),edge(d,'rail',2,40.01),* [sample(d,n,t) for t in (39,50,95,114) for n in ('gate','vbus')],sample(d,'arc',39),sample(d,'mr',40.5)]

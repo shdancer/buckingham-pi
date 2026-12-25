@@ -25,16 +25,18 @@ python3 -B simulation/scripts/archive_a0.py
 
 [原厂文件索引](../../models/manifest.csv)以 `simulation/models/vendor/` 为起点，包含版本或原厂下载包编号、来源入口、相对路径和 SHA-256。原厂网页可能更新，实际版本以摘要为准。三星需在 WebLib 按具体型号、温度、偏压和模型类型选择。异厂或不同后缀的对照模型标为 `reference-only`。仓库不含原厂库、转换副本、第三方手册或完整求解数据。
 
-## 从新克隆复跑 53 页
+## 从新克隆复跑 53 页历史版
+
+当前修正版及补测请看[最新记录](../../recheck.md)。
 
 需要 Python 3.10+、NumPy、支持 XSPICE 和 PSpice 兼容模式的 ngspice。原记录使用 ngspice 47。只需一份外部库，从 [TI SLVM425](https://www.ti.com/lit/zip/SLVM425) 对应的 SLVM425B 压缩包提取 `tps2553_trans.lib`，放在 `simulation/models/vendor/TI/TPS2553/tps2553_trans.lib`。文件用于 A2、A3 与 HDMI 对照。准备脚本核对原文件摘要后，调用原适配函数生成本地副本。
 
 ```sh
 python3 -B simulation/scripts/archive_a0.py --prepare-53
-python3 -B simulation/scripts/run_rev53.py
+BP_REPLAY_53=1 python3 -B simulation/scripts/run_rev53.py
 ```
 
-第一条命令从快照恢复本地输入，生成 25 份 Type-C 与一份 USB 基线网表，不覆盖内容不同的已有输入。第二条会重写本机 `simulation/results/rev53/` 的运行输出。加 `--lt` 可在原 Mac LTspice 环境重做双求解器核对。只检查本地已生成的 ngspice 结果用 `run_rev53.py --check`。旧版的全套厂商库和运行输出不参与这条复跑路径。
+第一条命令从快照恢复本地输入，生成 25 份 Type-C 与一份 USB 基线网表，不覆盖内容不同的已有输入。第二条会重写本机 `simulation/results/rev53/` 的运行输出。加 `--lt` 可在原 Mac LTspice 环境重做双求解器核对。只检查本地已生成的 ngspice 结果用 `BP_REPLAY_53=1 python3 -B simulation/scripts/run_rev53.py --check`。旧版的全套厂商库和运行输出不参与这条复跑路径。
 
 已在只含待提交文件的干净目录中校验这条路径。补入经哈希验证的 TPS2553 原厂库后，26 份依赖网表与旧版一致，112 份 ngspice 网表运行完成。另用 LTspice 核对 32 个峰值。生成的 14 份结果 CSV（含差异表与双求解器对照，不含 BOM 和绘图采样点）在本机与归档逐字节一致。
 

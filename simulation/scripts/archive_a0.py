@@ -63,9 +63,13 @@ def check(restore, vendor):
 
 def prepare_53(files):
     # The 53-page extraction reuses only these circuits, not the 52-page raw data.
+    # core_util binds OUT once at import. Load rev52 before core_ports so this
+    # step is independent of the caller's BP_RESULT or the core-45 default.
+    import os
+    os.environ['BP_REV52_DIR'] = 'rev52'
+    from rev52 import add_oc_pulldowns
     from core_ports import usb_text
     from prepare_compat import ti_power
-    from rev52 import add_oc_pulldowns
     from rev52_typec import case_text
     dest = SIM / 'results/rev52'
     with (REPORT / '52/typec.csv').open(encoding='utf-8-sig') as f:

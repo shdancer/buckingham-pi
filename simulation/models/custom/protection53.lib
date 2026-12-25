@@ -1,0 +1,60 @@
+* 53-page regression, referenced from simulation/ only.
+* SCES794G table 8-1. PRE high, 1.8 V logic. Static positive feedback in
+* hold, 1 ns numerical tracking. Power loss resets state by assumption.
+.subckt BP_LVC74 ck d clr q vdd g
+Bclear reset g v=(min(v(vdd,g)/1.5,v(clr,g)/.9)<1 ? 1 : 0)
+Bm g m i=((v(reset,g)>.5 ? 0 : (v(ck,g)<.8 ? v(d,g) :
++ (v(m,g)>.9 ? v(vdd,g) : 0)))-v(m,g))/100
+Cm m g 10p
+Bs g s i=((v(reset,g)>.5 ? 0 : (v(ck,g)>1 ? v(m,g) :
++ (v(s,g)>.9 ? v(vdd,g) : 0)))-v(s,g))/100
+Cs s g 10p
+Bq q g v=(v(reset,g)>.5 ? 0 : (v(s,g)>.9 ? v(vdd,g) : 0))
+.ends BP_LVC74
+
+* TPS259470A only. SLVSFC9C 6.5/6.6, 7.3.3, 7.3.7, 7.3.10.
+* ENABLE, UV and OV are external. First enable uses the installed dVdt.
+* OV with EN still asserted bypasses slew after recovery. A new enable
+* starts a new ramp. Reverse path is DC-blocked; model recovery only.
+* AUX is a logical ready indication, not a physical pin driver.
+* Fold factor below 1.9 V is a sensitivity input, not specified by TI.
+.subckt BP_TPS259470A vin en ov out aux g params: imax=1.111 dv=1n fold=.6 ron=.045
++ tov=90u trcb=50u
+Xov ov g high BP_HYST up=1.2 dn=1.09
+Bdelta diff g v=v(out,vin)
+Xrev diff g rev BP_HYST up=.0293 dn=-.1041
+Xen en g permitted BP_HYST up=1.2 dn=1.09
+Xvin vin g live BP_HYST up=2.53 dn=2.42
+Ben enabled g v=v(permitted,g)*v(live,g)
+* RC normalized to 1-exp(-1); inactive state re-arms the timers.
+Bov g ageov i=(v(enabled,g)<.5 ? (1-v(ageov,g))/.1 :
++ (v(high,g)>.5 ? -v(ageov,g)/.1 : (1-v(ageov,g))*1n/tov))
+Cov ageov g 1n
+Brc g agerc i=(v(enabled,g)<.5 ? (1-v(agerc,g))/.1 :
++ (v(rev,g)>.5 ? -v(agerc,g)/.1 : (1-v(agerc,g))*1n/trcb))
+Crc agerc g 1n
+Ct ramp g 1n
+Bt g ramp i=(v(enabled,g)<.5 ? -v(ramp,g)/10 :
++ (v(high,g)>.5 ? (6-v(ramp,g))/10 : min(2u*1n/dv,(6-v(ramp,g))/100)))
+Bready go g v=(min(v(enabled,g),min(1-v(high,g),v(ageov,g)))>.63212056 ? 1 : 0)
+Baux aux g v=(v(ramp,g)>=v(vin,g) ? v(go,g) : 0)
+Blim limit g v=imax*(fold+(1-fold)*.5*(1+tanh((v(out,g)-1.9)/.1)))
+Bpath vin out i=(min(v(go,g),v(agerc,g))>.63212056 ?
++ min(v(limit,g),max(0,(min(v(vin,g),v(ramp,g))-v(out,g))/ron)) : 0)
+.ends BP_TPS259470A
+
+* TPS3808G01. CT open. VIT falling, rising about 1.5% above it.
+* Use 20 us SENSE and 150 ns MR typical response. No precision below VDDmin.
+.subckt BP_SUP53 sns mr vdd reset g params: vit=.405 hyst=.015 td=20m mratio=.5
+Xgood sns g ok BP_HYST up={vit*(1+hyst)} dn={vit}
+Bbuffer sensebuf g v=v(ok,g)
+Rprop sensebuf filt 20k
+Cprop filt g 1n
+Bmr mr01 g v=(v(mr,g)>mratio*v(vdd,g) ? 1 : 0)
+Rmr mr01 mf 150
+Cmr mf g 1n
+Bfail fail g v=(min(v(filt,g),min(v(mf,g),(v(vdd,g)<1.7 ? 0 : 1)))<.36787944 ? 1 : 0)
+Btimer g t i=(v(fail,g)>.5 ? -v(t,g)/10 : (1-v(t,g))*1n/td)
+Ctimer t g 1n
+Bdrain reset g i=(v(vdd,g)>.8 ? (v(t,g)<.63212056 ? v(reset,g)/100 : 0) : 0)
+.ends BP_SUP53
