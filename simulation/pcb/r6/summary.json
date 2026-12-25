@@ -1,0 +1,38 @@
+{
+  "sha256": "7f3b6b77de1590d1401be582c0b40af74275e3ff979dce0efe0f4e9a6b76a702",
+  "source": "d646145f",
+  "validation": {
+    "error": 0,
+    "warning": 0,
+    "info": 1,
+    "byCode": {
+      "REF_UNVERIFIABLE": 1
+    }
+  },
+  "records": 28012,
+  "components": 1134,
+  "pinsChecked": 4057,
+  "primitives": [
+    1134,
+    2864,
+    1147,
+    687,
+    23
+  ],
+  "drcGroups": [
+    [
+      "Connection Error",
+      538,
+      2315
+    ]
+  ],
+  "ddrNets": 69,
+  "ddrLimits": 66,
+  "returnVias": 84,
+  "located": 368,
+  "netsByLocation": {
+    "跨板框": 369,
+    "仅板内": 66,
+    "仅暂存区": 103
+  }
+}
