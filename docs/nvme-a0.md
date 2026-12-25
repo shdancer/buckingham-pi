@@ -1,6 +1,6 @@
 # A0 第 27、28 页 NVMe
 
-2026-12-24 · 按[规格](../spec/README.md)预留一个 M.2 M-Key 插槽，先评估 2280 与 2242。资料、器件手册及校验值见本地 `reference/components/NV-A0/`。原理图初稿，机械、时序和最大负载尚未验证。
+2026-12-25 · 按[规格](../spec/README.md)预留一个 M.2 M-Key 插槽，先评估 2280 与 2242。资料、器件手册及校验值见本地 `reference/components/NV-A0/`。原理图初稿，机械、时序和最大负载尚未验证。
 
 ## 第 27 页 PCIe0
 
@@ -27,4 +27,6 @@ PET/PER 依主机方向标注。[EKF 8423 Ed.9.1](https://ekf.com/media/s/s80/s8
 
 ## 固件和验收
 
-Linux 6.1 本地 `rk3576-pinctrl.dtsi` 的 `pcie0m0_pins` 为 2B2 功能 11。EVB1 启用 `combphy0_ps` 与 `pcie0`，2B4 控制复位。需去掉 AP6275P 电源绑定及跳过恢复扫描的假设，绑定实际 SSD 供电，复核 GPIO 逻辑极性。U-Boot 和 Linux 均须在电源和参考时钟稳定后再释放 PERST#，时序参照 [TI SNLA415](https://www.ti.com/lit/an/snla415/snla415.pdf) 第 4 页及实际 SSD 要求。BootROM 不直启 NVMe。尚未修改软件或验证实板。冷启动、热重启和休眠恢复测枚举及 Gen2 ×1，按规格用 fio 文件负载与 Wi-Fi、USB、双网并发测试。
+**CLKREQ# 高阻窗口**　U2702 由 B 向 A 传输。SSD_3V3 失电而 VCC_1V8_S0 仍在时，若 A 端高阻，R2707 的 47 kΩ 与 U1.1A17 默认 10–50 kΩ 下拉分压仅约 0.316–0.928 V，无法可靠表示释放。启动、热复位及恢复时，在允许时钟门控前确认 GPIO2_B2 已撤下拉，核对两侧独立掉电时的高阻、注入和电平。测 R2702 两侧、插座 52 脚、PERST# 和 REFCLK。掉电期间禁止据此线启动链路。
+
+Linux 6.1 本地 `rk3576-pinctrl.dtsi` 的 `pcie0m0_pins` 为 2B2 功能 11，使用 `pcfg_pull_up`。参考 `rk3576-evb1.dtsi` 第 448 行的默认组仅选 `wifi_poweren_gpio`，需明确选中并读回实际 CLKREQ# 配置。EVB1 启用 `combphy0_ps` 与 `pcie0`，2B4 控制复位。需去掉 AP6275P 电源绑定及跳过恢复扫描的假设，绑定实际 SSD 供电，复核 GPIO 逻辑极性。U-Boot 和 Linux 均须在电源和参考时钟稳定后再释放 PERST#，时序参照 [TI SNLA415](https://www.ti.com/lit/an/snla415/snla415.pdf) 第 4 页及实际 SSD 要求。BootROM 不直启 NVMe。尚未修改软件或验证实板。冷启动、热重启和休眠恢复测枚举及 Gen2 ×1，按规格用 fio 文件负载与 Wi-Fi、USB、双网并发测试。
