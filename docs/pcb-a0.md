@@ -1,5 +1,7 @@
 # Buckingham Pi A0 六层 PCB 第一阶段
 
+[R7 同层地与三路输出复核](pcb-a0-r7.md) 对应 [R7 可编辑工程](../design/pcb-a0-local/r7/A0-Route/A0-Route.eprj3)，包括 DDR 单孔地铜、USB、SSD、IO 反馈取样、剩余连接及孔数预算。
+
 [R6 可编辑工程](../design/pcb-a0-local/r6/A0-Route/A0-Route.eprj3) 已纳入版本管理。[R6 输入保护、核心压降与共享地](pcb-a0-r6.md) 包含 12 V 支路、供电平面比较、public V5 同层地对照和六层钻孔预算。[R5 核心供电与回流](pcb-a0-r5.md) 包含系统 5 V、预稳压、PMIC 启动电路、DDR 电源铜和地平面复核。[R4.1 封装与 DRC 复核](pcb-a0-r4.md) 包含 PLL 试布和待接清单。[R3 核心区试排记录](pcb-a0-r3.md) 说明 DDR、回流孔和核心供电的计算方法。本页保留第一阶段试排基线。
 
 2026-12-25，原理图基线 90197ff，53 页，网表 d646145f，BOM fb9b5b44。**试排 A0-Fit，仅供评审。正式 PCB 尚为空，禁止从试排工程投板。**
