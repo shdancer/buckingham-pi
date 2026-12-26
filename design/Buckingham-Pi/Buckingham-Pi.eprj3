@@ -441,15 +441,6 @@
         "version": "1798094150000",
         "updateTime": 1798094150000
       },
-      "dd546355357bd473": {
-        "uuid": "dd546355357bd473",
-        "title": "48 Source Permit",
-        "schematic_uuid": "0bab2427b739fa31",
-        "zIndex": 48,
-        "source": "",
-        "version": "1798094150000",
-        "updateTime": 1798094150000
-      },
       "ab3f817f4fe8dfeb": {
         "uuid": "ab3f817f4fe8dfeb",
         "title": "49 IO Discharge",
@@ -491,6 +482,15 @@
         "title": "53 USB Supply",
         "schematic_uuid": "0bab2427b739fa31",
         "zIndex": 53,
+        "source": "",
+        "version": "1798094150000",
+        "updateTime": 1798094150000
+      },
+      "6a436ebf3343b872": {
+        "uuid": "6a436ebf3343b872",
+        "title": "54 Fault Recovery",
+        "schematic_uuid": "0bab2427b739fa31",
+        "zIndex": 54,
         "source": "",
         "version": "1798094150000",
         "updateTime": 1798094150000

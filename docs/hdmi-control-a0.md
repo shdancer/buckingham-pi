@@ -1,6 +1,6 @@
 # A0 第 34、49 页 HDMI 热插拔与 CEC
 
-当前 50 页候选的 AUX_EN、USB 分路和 Type-C 使能见[接线与复测记录](power-simplification-a0.md)。
+当前 51 页候选的 AUX_EN、USB 分路、Type-C 使能与 NVMe 复位见[接线与复测记录](recovery-a0.md)。
 
 2026-12-25 · [原理图和 ERC](schematic-a0.md) · [接口供电](io-rails-a0.md) · [改前复测](../simulation/recheck.md)
 

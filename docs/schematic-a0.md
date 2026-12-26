@@ -1,6 +1,14 @@
 # A0 原理图索引与历史审阅
 
-[当前 50 页工程](../design/Buckingham-Pi/Buckingham-Pi.eprj3)沿用页号 01–45、49–53。第 01、12、13、22、23、24、26、28、43、45、53 页有变更。当前拟装 969 颗，见[接线、核查和遗留风险](power-simplification-a0.md)、[BOM](parts-a0.csv)和[ERC 对照](erc-match-a0.csv)。
+[当前 51 页工程](../design/Buckingham-Pi/Buckingham-Pi.eprj3)沿用图号 01–45、49–54。相对 [50 页电源精简稿](power-simplification-a0.md)，修订 01、22、23、26、27、28、45、53 页，增加 54 Fault Recovery。两次重开严格 ERC 均为 0 错误、0 警告。1088 位号，3907 个编号引脚，668 个有名网络，993 颗拟装。
+
+| 图号 | 当前接线 |
+| --- | --- |
+| 12、13、28、43 | 主路 DC_READY 和辅路 AUX_EN 分离。USB 与 SSD 降压器均受 S0 及辅路 PG 控制 |
+| 22、23、26、45、53、54 | 保留 HUSB311 和预带电采样。A1、C 分别取 USB_RAW，U5303 供其余 USB_5V 负载。U5401、U5402 与 U5303 PG 共用 C_PATH_OK |
+| 27、28、54 | U5403 检查插槽供电，U5404 联合主机请求和系统复位控制 PERST#。U5405 分别整形两路监测信号 |
+
+[本版接线与实测清单](recovery-a0.md) · [网表](../simulation/netlists/A0/51-window/source.json) · [BOM](parts-a0.csv) · [ERC 商城对码](erc-match-a0.csv) · [仿真结果](../simulation/window51.md)
 
 ## 53 页基线记录
 

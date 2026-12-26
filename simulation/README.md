@@ -1,6 +1,10 @@
 # Buckingham Pi 电路仿真
 
-**[50 页电源精简候选](../docs/power-simplification-a0.md)** 已导出[网表](netlists/A0/50-power/source.json)和[拟装 BOM](netlists/A0/50-power/bom.csv)。从仓库根目录运行 `python3 simulation/scripts/check_power50.py`，可传入重导出的嘉立创专业版 JSON 路径。检查位号、用料、逐脚改动和静态压降。Type-C 的[单次采样仿真](typec50.md)包含预带电、重试、掉电和采样后并源，运行 `python3 simulation/scripts/typec50.py` 可复测。以下历史瞬态结果仅适用于各自版本。
+**[51 页窗口保护复测](window51.md)** 对应 55e4c728 的 TPS3700 版本，运行 `python3 simulation/scripts/window51.py`。含首启过压、门限交叠、窄脉冲、Type-C 重试及 SSD 复位。
+
+**[51 页故障恢复对照](recovery51.md)** 对应 05edc3f5，含首次启动过压窗口、PG 独立撤销和 SSD 复位。运行 `python3 simulation/scripts/recovery51.py --snapshot`。
+
+**[50 页电源精简候选](../docs/power-simplification-a0.md)** 已导出[网表](netlists/A0/50-power/source.json)和[拟装 BOM](netlists/A0/50-power/bom.csv)。从仓库根目录运行 `python3 simulation/scripts/check_power50.py --snapshot`。快照模式校验 faa9ef0 归档摘要并跳过当前工程与 docs。仅在核验同版工程时去掉该开关，此时可传入重导出的嘉立创专业版 JSON 路径。检查位号、用料、逐脚改动和静态压降。Type-C 的[单次采样仿真](typec50.md)包含预带电、重试、掉电和采样后并源，运行 `python3 simulation/scripts/typec50.py --snapshot` 可复测。以下历史瞬态结果仅适用于各自版本。
 
 **[53 页 I/O 复测](io53-rc.md)** 对应 1,134 位号版，含 CEC 提前关断、MR 滤波、慢降和热复位。
 

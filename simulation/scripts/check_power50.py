@@ -1,6 +1,7 @@
 """Audit the 50-page schematic export against 53-io-rc, including the fitted BOM."""
 import argparse
 import csv
+import hashlib
 import json
 import re
 from collections import Counter
@@ -33,9 +34,20 @@ def load(path):
     return parts, export
 
 
-def check_bom(parts):
-    file = ROOT / "docs/parts-a0.csv"
-    require(file.read_bytes() == (CURRENT / "bom.csv").read_bytes(), "BOM snapshot")
+def check_snapshot():
+    # sha256 of the exact archived inputs at faa9ef0. Never fall back silently.
+    for name, digest in {
+        "source.json": "1b2e0bb6225600a6455e5dc786c0ea2c9480f6231fce4137dd55d6593b063e5f",
+        "bom.csv": "238642fb85168991619717e37143ef007cb67a68a14593bf49f03dca59ed7b52",
+    }.items():
+        require(hashlib.sha256((CURRENT / name).read_bytes()).hexdigest() == digest, name)
+    print("50-power snapshot (faa9ef0), no live schematic or docs checks")
+
+
+def check_bom(parts, snapshot=False, *, folder=CURRENT, expected=969):
+    file = folder / "bom.csv"
+    if not snapshot:
+        require(file.read_bytes() == (ROOT / "docs/parts-a0.csv").read_bytes(), "BOM snapshot")
     rows = list(csv.reader(file.open(encoding="utf-8-sig")))[1:]
     by_ref = {}
     for row in rows:
@@ -45,10 +57,11 @@ def check_bom(parts):
             require(ref not in by_ref, ref)
             by_ref[ref] = row
     fitted = {r for r, (p, _) in parts.items() if p["Add into BOM"] == "yes"}
-    require(fitted == by_ref.keys() and len(fitted) == 969, "fitted parts")
+    require(fitted == by_ref.keys() and len(fitted) == expected, "fitted parts")
     codes = {r: p["Supplier Part"] for r, (p, _) in parts.items() if p.get("Supplier Part")}
-    matched = list(csv.reader((ROOT / "docs/erc-match-a0.csv").open(encoding="utf-8-sig")))[1:]
-    require({row[1]: row[2] for row in matched} == codes and len(matched) == len(codes), "ERC list")
+    if not snapshot:
+        matched = list(csv.reader((ROOT / "docs/erc-match-a0.csv").open(encoding="utf-8-sig")))[1:]
+        require({row[1]: row[2] for row in matched} == codes and len(matched) == len(codes), "ERC list")
     for ref, row in by_ref.items():
         p = parts[ref][0]
         require(p["Origin Footprint"] == row[7], "footprint " + ref)
@@ -77,14 +90,18 @@ def check_enables():
         print(f"FLT grounded={fault}: AUX_EN >= {aux:.3f}, SSD EN >= {ssd:.3f}, C_OC_N >= {oc:.3f} V")
 
 
-def check(path):
+def check(path, *, snapshot=False):
+    if snapshot:
+        require(path == CURRENT / "source.json", "snapshot requires archived export")
+        check_snapshot()
     old, original_rules = load(BASE / "53-io-rc/source.json")
     new, rules = load(path)
-    refs, _ = placements(ROOT / "design/Buckingham-Pi")
-    require(refs.keys() == new.keys(), "sheet/export designators")
-    for r, (p, _) in new.items():
-        require(refs[r][:2] == (" ".join(p.get("Value", "").split()), p.get("Manufacturer Part", "")), r)
-    check_bom(new)
+    if not snapshot:
+        refs, _ = placements(ROOT / "design/Buckingham-Pi")
+        require(refs.keys() == new.keys(), "sheet/export designators")
+        for r, (p, _) in new.items():
+            require(refs[r][:2] == (" ".join(p.get("Value", "").split()), p.get("Manufacturer Part", "")), r)
+    check_bom(new, snapshot)
     expected = {r for r in old if not re.fullmatch(r"[A-Z]+(?:4[6-8]|53)\d\d", r)}
     # The auxiliary branch reuses the exact QFN design from page 44, with one bulk capacitor.
     template = {r.replace("44", "53"): r for r in old if re.fullmatch(r"[A-Z]+44\d\d", r)
@@ -126,4 +143,6 @@ def check(path):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("export", nargs="?", type=Path, default=CURRENT / "source.json")
-    check(parser.parse_args().export)
+    parser.add_argument("--snapshot", action="store_true", help="verify archived 50-power only")
+    args = parser.parse_args()
+    check(args.export, snapshot=args.snapshot)

@@ -1,6 +1,6 @@
 # A0 保护和时序复核 · 53 页版
 
-本文为 53 页历史基线。新版已拆开主辅 PG、删除第 46–48 页并改接 USB。请按[50 页接线与复测记录](power-simplification-a0.md)调试。
+本文为 53 页历史基线。新版已拆开主辅 PG、删除第 46–48 页并改接 USB。当前接线及调试顺序见[51 页故障恢复与复测](recovery-a0.md)。
 
 2026-12-25 · [嘉立创工程](../design/pcb-a0-local/r6/A0-Route/A0-Route.eprj3) · [图页与 ERC](schematic-a0.md) · [器件表](../simulation/netlists/A0/53-io-rc/bom.csv) · [输入功率预算](power-budget-a0.md)
 

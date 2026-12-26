@@ -1,4 +1,5 @@
 """Exercise the 50-page Type-C interlock, including known failure cases."""
+import argparse
 import os
 from itertools import product
 
@@ -52,8 +53,8 @@ def interval(d, signal, start, stop):
     return d[signal][(t >= start) & (t <= stop)]
 
 
-def check():
-    check_export(CURRENT / "source.json")
+def check(*, snapshot=False):
+    check_export(CURRENT / "source.json", snapshot=snapshot)
     rows = []
 
     def record(name, d, ms, on, *, vmin=0, vmax=5.3):
@@ -148,4 +149,6 @@ def check():
 
 
 if __name__ == "__main__":
-    check()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--snapshot", action="store_true", help="replay archived 50-power only")
+    check(snapshot=parser.parse_args().snapshot)

@@ -1,6 +1,6 @@
 # A0 USB 与 HDMI 供电保护
 
-本文为 53 页历史基线。新版已拆开主辅 PG、删除第 46–48 页并改接 USB。请按[50 页接线与复测记录](power-simplification-a0.md)调试。
+本文为 53 页历史基线。新版已拆开主辅 PG、删除第 46–48 页并改接 USB。当前接线及调试顺序见[51 页故障恢复与复测](recovery-a0.md)。
 
 2026-12-25 · [接口总表](interfaces-a0.md) · [整板电源](power-review-a0.md) · [上电时序](sequence-review-a0.md)
 

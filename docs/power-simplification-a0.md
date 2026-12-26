@@ -1,6 +1,8 @@
 # A0 电源精简复核与上电条件
 
-2026-12-25 · [50 页主工程](../design/Buckingham-Pi/Buckingham-Pi.eprj3) · [拟装表](parts-a0.csv) · [新网表](../simulation/netlists/A0/50-power/source.json) · [原网表](../simulation/netlists/A0/53-io-rc/source.json)
+**历史版本 faa9ef0。** 本文保留 50 页原图的设计计算和验证记录。当前接线、测点、复位及测试步骤见[51 页故障恢复与复测](recovery-a0.md)。
+
+2026-12-25 · [50 页拟装表](../simulation/netlists/A0/50-power/bom.csv) · [50 页网表](../simulation/netlists/A0/50-power/source.json) · [原 53 页网表](../simulation/netlists/A0/53-io-rc/source.json)
 
 **候选原理图，禁止投板。** 保留独立 DC、USB 3A+1C、双角色与 Maskrom 目标，未改 U1、U2、内存、存储球位或接口数量。第 46–48 页撤销，保留后续页号便于按位号回查。第 45 页保留独立的插座预带电检测，每次请求只采样一次。**若对端在采样后送电，或故障恢复时旧许可仍在，两个电源仍可能同时送电。** 接入真实电脑前，先按文末顺序用限流夹具验证。
 
@@ -50,7 +52,7 @@ Type-C 900 mA 时，按原静态低角 4.977 V、开关热端 45 mΩ、正负触
 
 ## 验证范围与首次上电
 
-嘉立创 EDA 专业版 4.1.140.8cc86230 离线副本重开，原理图严格 ERC 通过。11 个改动页格式校验均为 0 错误、0 警告，每页 1 条跨文档引用无法独立核实提示。已复查各页渲染图。同一副本关闭再打开，严格 ERC 再次通过，两份导出网表逐字节一致。运行 `python3 simulation/scripts/check_power50.py`，或在命令末追加新导出的 JLCEDA JSON 路径，按 53-io-rc 基线、预期改线和第 44 页原型检查引脚、封装、数值及 BOM。旧 `check_models.py` 在原版和新版均停于 J1201 缺模型，未得到新版整板瞬态结论。
+嘉立创 EDA 专业版 4.1.140.8cc86230 离线副本重开，原理图严格 ERC 通过。11 个改动页格式校验均为 0 错误、0 警告，每页 1 条跨文档引用无法独立核实提示。已复查各页渲染图。同一副本关闭再打开，严格 ERC 再次通过，两份导出网表逐字节一致。从当前工作树运行 `python3 simulation/scripts/check_power50.py --snapshot` 核对归档。仅在同版原理图和 BOM 工作树中去掉该选项并传入新导出的 JLCEDA JSON 路径，按 53-io-rc 基线、预期改线和第 44 页原型检查引脚、封装、数值及 BOM。旧 `check_models.py` 在原版和新版均停于 J1201 缺模型，未得到新版整板瞬态结论。
 
 1. **先迁移 PCB**。原 [R6](pcb-a0-r6.md) 的 DC_READY 5 脚已布通，必须断开 U4301.3 至主路的旧铜。按新网表重接 AUX_EN、R1305、R2801、R2605、U4504、U4505 和 TP4501，替换 U5301，重排 USB_RAW 去耦与保护回路，重核 USB_5V。重新比对全板引脚、DRC、回流、阻抗、热和机械净空。禁止直接沿用旧铜或贴片坐标。
 2. **先限流、无真实电脑**。保持 A/C 请求低和 SSD 复位，测 TP1203、TP4301、AUX_EN、TP2801、TP1302、TP4003、TP5303。分测辅路掉电、欠压、SSD 突载及共用电源打嗝。验证主路启动不再依赖辅路 PG，记录 VDC、RESET_L、PMIC 脚峰值和 UFS 写入压降。

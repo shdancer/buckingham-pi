@@ -33,7 +33,7 @@ HUSB311BLA Rev.2.6 第 7 页分别列出 VBUS_PRESENT 和 0.8 V 的 VBUS_80 中�
 在仓库根目录执行，依赖 Python 3、NumPy 和 PATH 内的 ngspice。本次用 ngspice 42，运行 52 个用例并核对 68 个采样点。脚本将上述风险作为预期结果检查，通过断言只代表结果可复现。
 
 ```sh
-python3 simulation/scripts/typec50.py
+python3 simulation/scripts/typec50.py --snapshot
 ```
 
 [脚本](scripts/typec50.py)先核对整板网表和 BOM，再按[局部电路](validation/a0-50/typec.cir)生成输入。运行产物位于 `simulation/results/typec50/`，包括各用例网表、日志、二进制波形及 metrics.csv。器件采用项目自建的[比较器与门电路](validation/a0-45/typec.cir)、[触发器和 eFuse 修订模型](models/custom/protection53.lib)。插座电容合计 4.9 µF。未模拟芯片供电爬升中的不确定逻辑、亚稳态、全温偏置、线缆寄生、所有漏电或反向尖峰。PG 和 FLT# 由独立激励控制，未模拟真实 TCPC、固件和故障产生时序。

@@ -1,8 +1,8 @@
 # A0 独立 DC 输入与四路降压
 
-当前 50 页候选的 AUX_EN、USB 分路和 Type-C 使能见[接线与复测记录](power-simplification-a0.md)。
+当前 51 页候选的 AUX_EN、USB 分路、Type-C 使能与 NVMe 复位见[接线与复测记录](recovery-a0.md)。
 
-**50 页版**　J1201 为低阻接头候选，仍待实物确认。 见[原 53 页复核](protection-revision-a0.md)。
+**51 页版**　J1201 为低阻接头候选，仍待实物确认。 见[原 53 页复核](protection-revision-a0.md)。
 
 2026-12-24 · 嘉立创第 12、13、28、37、43、44 页 · [并发预算及门限计算](power-budget-a0.md) · [系统保护](system-protection-a0.md) · [端口保护](port-protection-a0.md)
 
