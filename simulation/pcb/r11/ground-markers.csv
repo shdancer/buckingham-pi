@@ -1,0 +1,4 @@
+网络,种类,提示对象,x_mm,y_mm,标记位置,图元ID
+GND,SMD Pad,(GND): R4406_2,98.915,39.13,板内,28b9667f93303bbc6d631aa62ec431b9
+GND,Via,(GND): e721,98.63,62.63,板内,b97a5bcdf3617c72
+GND,SMD Pad,(GND): D4002_2,93.95,13.0,板内,7f53845f47b0029e2b5dfef18de02506
