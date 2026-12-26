@@ -1,0 +1,26 @@
+* A0 SSD reset, independent power and host requests. M.2 load external.
+.include models/custom/control.lib
+.include models/custom/protection53.lib
+* STIMULI
+V33 s3 0 3.3
+R5408 ssd sns 75k
+R5409 sns 0 12k
+* CT tied to 3V3_S3 by R5410 100k, use specified delay range.
+X5403 sns s3 s3 nvpg 0 BP_SUP53 vit={vit} hyst={hyst} td={delay}
+R5411 s3 nvpg 4.7k
+Cready nvpg 0 10p
+* U5404 powered from IO. Treat invalid VCCA as undriven, never infer
+* a valid PERST level below U2701 minimum supplies.
+X5405b nvpg ready s3 0 BP_LVC17 rise=1.8 fall=1.05
+X4503b reset rst v18 0 BP_LVC17
+V18 v18 0 1.8
+R2705 req 0 10k
+Band safe 0 v=(min(v(req),min(v(rst),v(ready)))>.5*v(io) ? v(io) : 0)
+Btranslate drive 0 v=(v(safe)>.5*v(io) ? v(ssd) : 0)
+Blive live 0 v=(min(v(io),v(ssd))>=1.65 ? 1 : 0)
+Sout drive perst live 0 out51
+.model out51 sw(ron=40 roff=1e12 vt=.5 vh=.01)
+R2706 perst 0 4.7k
+Cload perst 0 20p
+.save v(io) v(ssd) v(ready) v(nvpg) v(safe) v(perst) v(req) v(reset)
+.options method=gear reltol=.00001

@@ -8,7 +8,15 @@ Buckingham Pi 是一个基于瑞芯微 RK3576 的 Linux 单板计算机（SBC）
 
 [首版整板规格](spec/README.md) 已定稿。首版采用独立 DC 供电，提供 3 个 USB Type-A 和 1 个 USB Type-C，保留独立的 USB 烧录路径。[首选器件与引脚分配](docs/rk3576-resources.md) 可在设计阶段调整，板框和叠层仍需结合实际布线验证。
 
-用嘉立创 EDA 专业版打开 [Buckingham-Pi.eprj3](design/Buckingham-Pi/Buckingham-Pi.eprj3)，移动工程时保留整个目录。A0 已完成 53 页原理图初稿，覆盖电源、启动、LPDDR4X、UFS、USB 3A+1C、NVMe、双千兆、HDMI、Wi-Fi、蓝牙、扩展和调试。本轮整板 ERC 为 0 错误、0 警告。保留 HUSB311，增加 USB 公共保护、Type-C 供电状态反馈、掉电隔离、近端去耦与双网复位保持。独立 DC 输入暂选 XT30PW-M。暂按 12 V / 10 A 电源评估，尚未验证瞬态、热稳态或关断时序。未布局布线或实板验证。见[HDMI 热插拔与隔离](docs/hdmi-control-a0.md)、[双千兆与复位](docs/ethernet-a0.md)、[保护和时序修订](docs/protection-revision-a0.md)、[并发功率预算](docs/power-budget-a0.md)、[系统 5 V 保护](docs/system-protection-a0.md)、[USB 与 HDMI 保护](docs/port-protection-a0.md)、[供电复核](docs/power-review-a0.md)、[时序复核](docs/sequence-review-a0.md)、[图页索引与检查记录](docs/schematic-a0.md)、[接口说明](docs/interfaces-a0.md)、[排针表](docs/expansion-a0.csv)和[器件与商城对照表](docs/parts-a0.csv)。
+## A0 原理图与 PCB 迁移
+
+用嘉立创 EDA 专业版打开 [Buckingham-Pi.eprj3](design/Buckingham-Pi/Buckingham-Pi.eprj3)，移动时保留整个目录。当前 PCB 迁移基线 **51-window** 共 51 页，保留图号 01–45、49–54。拟装 993 颗。第 54 页补充 USB_RAW 过欠压检测、Type-C 开关状态反馈与 NVMe 复位控制，保留 HUSB311、独立 DC 和 OTG0 下载路径。
+
+两次重开检查均为 ERC 0 错误、0 警告。[独立仿真](simulation/window51.md)复核了首次开源过压、掉电恢复和 SSD 复位。**可供 PCB 迁移，尚未放行投板或直连电脑。** 首启门限交叠、短脉冲和采样后才接入的外源须用限流夹具验证。
+
+[接线与验收](docs/recovery-a0.md) · [图页索引](docs/schematic-a0.md) · [BOM](docs/parts-a0.csv) · [回读网表](simulation/netlists/A0/51-window/source.json) · [接口](docs/interfaces-a0.md) · [排针](docs/expansion-a0.csv)
+
+[六层 PCB R7](docs/pcb-a0-r7.md)沿用原 53 页网表。主原理图工程的 PCB 为空，迁移时从最新试排副本出发，按[逐位号差异](docs/r7-to-51-window.csv)复核受影响的电源、控制线、器件身份和封装。禁止混用两版生产文件。板框、热、瞬态、600 mA VCONN 预算及 12 V / 10 A 供电均待实测。
 
 Buckingham Pi 设计助手（本地目录 `design/buckingham-pi-tools/`）是配套的嘉立创 EDA 专业版扩展。当前版本仅提供「关于设计助手」菜单，用于验证扩展的构建、导入和加载。
 
