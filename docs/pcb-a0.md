@@ -1,5 +1,7 @@
 # Buckingham Pi A0 六层 PCB 第一阶段
 
+[R9 保护与复位迁移](pcb-a0-r9.md)对应 [R9 可编辑工程](../design/pcb-a0-local/r9/A0-Route/A0-Route.eprj3)。采用 51-window 网表，保留 R8 DDR，仍有 478 个网络待完成。
+
 [R8 三路降压输出与使能复核](pcb-a0-r8.md) 对应 [R8 可编辑工程](../design/pcb-a0-local/r8/A0-Route/A0-Route.eprj3)。本机可打开 [R7 与 R8 输出对照](../design/pcb-a0-local/r8/review/power.html#usb)，逐层查看实心铜、动态铺铜、取样线和焊盘。
 
 [R7 同层地与三路输出复核](pcb-a0-r7.md) 对应 [R7 可编辑工程](../design/pcb-a0-local/r7/A0-Route/A0-Route.eprj3)，包括 DDR 单孔地铜、USB、SSD、IO 反馈取样、剩余连接及孔数预算。

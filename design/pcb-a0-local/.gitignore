@@ -1,15 +1,15 @@
-# Track the editable Buckingham Pi R6, R7 and R8 projects. Keep reference comparisons,
+# Track the editable Buckingham Pi R6, R7, R8 and R9 projects. Keep reference comparisons,
 # temporary revisions, review exports and editor caches local.
 *
 !/.gitignore
-!/r[678]/
-!/r[678]/A0-Route/
-!/r[678]/A0-Route/A0-Route.eprj3
-!/r[678]/A0-Route/pcb/
-!/r[678]/A0-Route/pcb/*.epcb2
-!/r[678]/A0-Route/panel/
-!/r[678]/A0-Route/panel/*.epan2
-!/r[678]/A0-Route/sch/
-!/r[678]/A0-Route/sch/*/
-!/r[678]/A0-Route/sch/*/*.esch2
-!/r[678]/A0-Route/sch/*/*.ecfg
+!/r[6789]/
+!/r[6789]/A0-Route/
+!/r[6789]/A0-Route/A0-Route.eprj3
+!/r[6789]/A0-Route/pcb/
+!/r[6789]/A0-Route/pcb/*.epcb2
+!/r[6789]/A0-Route/panel/
+!/r[6789]/A0-Route/panel/*.epan2
+!/r[6789]/A0-Route/sch/
+!/r[6789]/A0-Route/sch/*/
+!/r[6789]/A0-Route/sch/*/*.esch2
+!/r[6789]/A0-Route/sch/*/*.ecfg
