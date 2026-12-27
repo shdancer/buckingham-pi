@@ -1,5 +1,7 @@
 # Buckingham Pi A0 六层 PCB 第一阶段
 
+[R21 六层板在制记录](pcb-a0-r21.md)对应 [R21 可编辑工程](../design/pcb-a0-local/r21/A0-Route/A0-Route.eprj3)。接通 J3801 的 I²C8，保留截图区域各孔和 191 个泪滴，复核两地层与 NPU 供电。重开仍有 110 个未连网络、270 个标记，原生 GND 两项 FAIL 见记录。未放行投板。
+
 [R20 六层板在制记录](pcb-a0-r20.md)对应 [R20 可编辑工程](../design/pcb-a0-local/r20/A0-Route/A0-Route.eprj3)。接通 Type-C TX1，调整 Hub 上行和回流。重开后 112 网、274 个未连标记，保留两项原生地网计数异常。未放行投板。
 
 [R19 六层板在制记录](pcb-a0-r19.md)对应 [R19 可编辑工程](../design/pcb-a0-local/r19/A0-Route/A0-Route.eprj3)。含 191 个原生泪滴，仍有 114 网、278 个连接标记，未放行投板。
