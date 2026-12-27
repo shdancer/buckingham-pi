@@ -1,5 +1,7 @@
 # Buckingham Pi A0 六层 PCB 第一阶段
 
+[R15 双网与主控供电复检](pcb-a0-r15.md)对应 [R15 可编辑工程](../design/pcb-a0-local/r15/A0-Route/A0-Route.eprj3)。仍有 140 网、392 个连接标记，未放行投板。
+
 [R14 网口、UFS、Type-C 和电源复检](pcb-a0-r14.md)对应 [R14 可编辑工程](../design/pcb-a0-local/r14/A0-Route/A0-Route.eprj3)。仍有 171 网、478 个连接标记，地网原始计数诊断异常已逐点记录，未放行投板。
 
 [R13 无线、USB A1、microSD 和供电复检](pcb-a0-r13.md)对应 [R13 可编辑工程](../design/pcb-a0-local/r13/A0-Route/A0-Route.eprj3)。仍有 231 网、749 个连接标记，未放行投板。
