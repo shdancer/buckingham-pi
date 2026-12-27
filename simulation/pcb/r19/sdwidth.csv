@@ -1,0 +1,13 @@
+board,pair,eda_layer,net,axis_copper_mm
+r18,east,15,GND,0.0071755
+r18,west,15,GND,0.0898659
+r18,east,18,GND,0.0071755
+r18,west,18,GND,0.0898659
+r18,east,16,VDD_CPU_BIG_S0,0.0072082
+r18,west,16,VDD_CPU_BIG_S0,0.0127894
+r19,east,15,GND,0.0
+r19,west,15,GND,0.2517635
+r19,east,18,GND,0.0
+r19,west,18,GND,0.2517635
+r19,east,16,VDD_CPU_BIG_S0,0.0
+r19,west,16,VDD_CPU_BIG_S0,0.1700409

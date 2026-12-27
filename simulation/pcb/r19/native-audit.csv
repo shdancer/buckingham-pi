@@ -1,0 +1,4 @@
+nets,markers,ground,other,pass
+114,277,18,0,drc-rebuild
+114,278,19,0,drc
+89,180,0,0,board-only-drc
