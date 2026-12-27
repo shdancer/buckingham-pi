@@ -1,0 +1,2 @@
+switch,line_id,tx,layer,gap_xy_mm,parallel_mm
+IO_LX,605d8c9253c4e330,GMAC1_TXCLK,16,4.635,0.765
