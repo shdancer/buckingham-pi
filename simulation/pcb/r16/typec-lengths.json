@@ -1,0 +1,536 @@
+{
+  "sha256": "1cf8f1d53bf4813956642676dbe1276eed8bc45f2fb54d55c7bcbf2382661292",
+  "usb2": {
+    "P": {
+      "ball": "AK9",
+      "series": "R2105",
+      "rk_package_mm": 5.435919,
+      "controller_xy_mm": 67.64094949123206,
+      "connector_xy_mm": {
+        "A": 3.0260306627407996,
+        "B": 7.186129434700641,
+        "common": 5.872914139223983
+      },
+      "B_pad_offset_mm": 0.5875321164499306,
+      "path_vias": 4,
+      "all_vias_including_other_branch": 5,
+      "model_via_length_mm": 3.0,
+      "series_pad_pitch_mm": 0.9500001320000138,
+      "A_board_xy_mm": 76.53989429319684,
+      "B_board_xy_mm": 80.69999306515669,
+      "A_with_package_mm": 81.97581329319684,
+      "B_with_package_mm": 86.13591206515669,
+      "B_with_package_and_pad_offset_mm": 86.72344418160662,
+      "layers": {
+        "1": {
+          "centerline_mm": 28.38027829426564,
+          "nearest_center_spacing_mm": 0.19800000000000037,
+          "length_beyond_0p30_spacing_mm": 1.0858375968747571
+        },
+        "17": {
+          "centerline_mm": 34.20625994171291,
+          "nearest_center_spacing_mm": 0.23999999931442828,
+          "length_beyond_0p30_spacing_mm": 2.505569442257621
+        },
+        "2": {
+          "centerline_mm": 5.05441125525352,
+          "nearest_center_spacing_mm": 0.2399999993144203,
+          "length_beyond_0p30_spacing_mm": 1.0119839509797017
+        }
+      }
+    },
+    "M": {
+      "ball": "AL9",
+      "series": "R2106",
+      "rk_package_mm": 5.91916,
+      "controller_xy_mm": 67.15770836164234,
+      "connector_xy_mm": {
+        "A": 2.893482322781416,
+        "B": 7.222844659163076,
+        "common": 6.005461992325552
+      },
+      "B_pad_offset_mm": 0.4182690424596735,
+      "path_vias": 4,
+      "all_vias_including_other_branch": 5,
+      "model_via_length_mm": 3.0,
+      "series_pad_pitch_mm": 0.9500001320000138,
+      "A_board_xy_mm": 76.0566526767493,
+      "B_board_xy_mm": 80.38601501313096,
+      "A_with_package_mm": 81.9758126767493,
+      "B_with_package_mm": 86.30517501313096,
+      "B_with_package_and_pad_offset_mm": 86.72344405559063,
+      "layers": {
+        "1": {
+          "centerline_mm": 27.540328872302958,
+          "nearest_center_spacing_mm": 0.19800000000000037,
+          "length_beyond_0p30_spacing_mm": 0.30544155820000185
+        },
+        "17": {
+          "centerline_mm": 34.16532321477564,
+          "nearest_center_spacing_mm": 0.23999999931442828,
+          "length_beyond_0p30_spacing_mm": 1.8768136559876762
+        },
+        "2": {
+          "centerline_mm": 5.452056274563747,
+          "nearest_center_spacing_mm": 0.2399999993144203,
+          "length_beyond_0p30_spacing_mm": 1.0119839509797017
+        }
+      }
+    }
+  },
+  "ss_unconnected": {
+    "C_TX1": {
+      "P": {
+        "ball": "AL11",
+        "rk_package_mm": 6.048234,
+        "connector_mm": 6.429681373039911,
+        "connector_vias": 1
+      },
+      "N": {
+        "ball": "AK11",
+        "rk_package_mm": 5.522157,
+        "connector_mm": 6.429680733252881,
+        "connector_vias": 1
+      },
+      "target_controller_P_minus_N_mm": -0.5260776397870313
+    },
+    "C_RX1": {
+      "P": {
+        "ball": "AK10",
+        "rk_package_mm": 5.480683,
+        "connector_mm": 6.205000358937506,
+        "connector_vias": 1
+      },
+      "N": {
+        "ball": "AL10",
+        "rk_package_mm": 6.193256,
+        "connector_mm": 6.205000271772141,
+        "connector_vias": 1
+      },
+      "target_controller_P_minus_N_mm": 0.7125729128346343
+    }
+  },
+  "P_minus_M_mm": {
+    "rk_package_mm": -0.4832409999999996,
+    "controller_xy_mm": 0.48324112958972876,
+    "B_pad_offset_mm": 0.16926307399025714,
+    "model_via_length_mm": 0.0,
+    "series_pad_pitch_mm": 0.0,
+    "A_board_xy_mm": 0.48324161644754327,
+    "B_board_xy_mm": 0.3139780520257318,
+    "A_with_package_mm": 6.164475365721955e-07,
+    "B_with_package_mm": -0.16926294797427488,
+    "B_with_package_and_pad_offset_mm": 1.26015990531414e-07
+  },
+  "data": {
+    "C_TX2": {
+      "P": {
+        "ball": "AL13",
+        "rk_package_mm": 6.078737,
+        "connector_mm": 8.711965004508905,
+        "connector_vias": 1,
+        "R15_connected": false,
+        "R15_SOC_xy_mm": 0,
+        "R15_SOC_vias": 0,
+        "R16_SOC_xy_mm": 76.1323338628256,
+        "R16_SOC_vias": 2,
+        "SOC_layers": {
+          "1": {
+            "centerline_mm": 40.14664484850139,
+            "nearest_center_spacing_mm": 0.19091883092036502,
+            "length_beyond_0p30_spacing_mm": 2.28048195806247
+          },
+          "17": {
+            "centerline_mm": 31.819810229537428,
+            "nearest_center_spacing_mm": 0.22999999999998974,
+            "length_beyond_0p30_spacing_mm": 0.7178726277818933
+          },
+          "2": {
+            "centerline_mm": 4.1658787847868055,
+            "nearest_center_spacing_mm": 0.22999999999998974,
+            "length_beyond_0p30_spacing_mm": 2.130233443247569
+          }
+        },
+        "vertical_mm": 3.0,
+        "board_xy_mm": 84.84429886733452,
+        "with_package_and_vias_mm": 93.92303586733452,
+        "returns": [
+          {
+            "id": "8ac57ae9c0c08e3f",
+            "near_mm": 0.5499999999999972,
+            "near_gnd": "04fc45fe9d8389ce",
+            "xy": [
+              97.65200000000007,
+              80.3100000000001
+            ]
+          },
+          {
+            "id": "567c620a07a220d9",
+            "near_mm": 0.539999999999992,
+            "near_gnd": "cc5cf14461e38d33",
+            "xy": [
+              65.94000000000007,
+              79.48000000000006
+            ]
+          },
+          {
+            "id": "cc3f383f28dc8242",
+            "near_mm": 0.5599999999999881,
+            "near_gnd": "6d541e9f0a076909",
+            "xy": [
+              92.85000000000008,
+              88.04000000000006
+            ]
+          }
+        ]
+      },
+      "N": {
+        "ball": "AK13",
+        "rk_package_mm": 5.642655,
+        "connector_mm": 8.711965004500321,
+        "connector_vias": 1,
+        "R15_connected": false,
+        "R15_SOC_xy_mm": 0,
+        "R15_SOC_vias": 0,
+        "R16_SOC_xy_mm": 76.56841585909845,
+        "R16_SOC_vias": 2,
+        "SOC_layers": {
+          "1": {
+            "centerline_mm": 41.29799596412005,
+            "nearest_center_spacing_mm": 0.19091883092036502,
+            "length_beyond_0p30_spacing_mm": 4.023885256746597
+          },
+          "17": {
+            "centerline_mm": 31.81981022953745,
+            "nearest_center_spacing_mm": 0.22999999999998974,
+            "length_beyond_0p30_spacing_mm": 0.7178726277818632
+          },
+          "2": {
+            "centerline_mm": 3.4506096654409775,
+            "nearest_center_spacing_mm": 0.22999999999998974,
+            "length_beyond_0p30_spacing_mm": 1.5085304684927618
+          }
+        },
+        "vertical_mm": 3.0,
+        "board_xy_mm": 85.28038086359877,
+        "with_package_and_vias_mm": 93.92303586359877,
+        "returns": [
+          {
+            "id": "7ccd9cca79487d65",
+            "near_mm": 0.5499999999999972,
+            "near_gnd": "123a49355f14bb8c",
+            "xy": [
+              97.65200000000007,
+              79.75000000000011
+            ]
+          },
+          {
+            "id": "8fc50c2a7da1dcae",
+            "near_mm": 0.5400000000000063,
+            "near_gnd": "8af65f63c1af9189",
+            "xy": [
+              65.94000000000007,
+              78.92000000000004
+            ]
+          },
+          {
+            "id": "f525f5dea8bdadd1",
+            "near_mm": 0.5600000000000023,
+            "near_gnd": "f3f62c93cab01890",
+            "xy": [
+              92.85000000000008,
+              87.48000000000012
+            ]
+          }
+        ]
+      },
+      "positive_minus_negative": {
+        "rk_package_mm": 0.43608199999999986,
+        "connector_mm": 8.58335624798201e-12,
+        "R15_SOC_xy_mm": 0,
+        "R16_SOC_xy_mm": -0.43608199627284705,
+        "vertical_mm": 0.0,
+        "board_xy_mm": -0.4360819962642495,
+        "with_package_and_vias_mm": 3.735749487532303e-09
+      }
+    },
+    "C_RX2": {
+      "P": {
+        "ball": "AK12",
+        "rk_package_mm": 5.596799,
+        "connector_mm": 7.69415343034962,
+        "connector_vias": 1,
+        "R15_connected": false,
+        "R15_SOC_xy_mm": 0,
+        "R15_SOC_vias": 0,
+        "R16_SOC_xy_mm": 79.39789809308094,
+        "R16_SOC_vias": 2,
+        "SOC_layers": {
+          "1": {
+            "centerline_mm": 26.050476403187506,
+            "nearest_center_spacing_mm": 0.1902117241391751,
+            "length_beyond_0p30_spacing_mm": 2.1668116426629256
+          },
+          "17": {
+            "centerline_mm": 52.84742168989344,
+            "nearest_center_spacing_mm": 0.21199999999998906,
+            "length_beyond_0p30_spacing_mm": 1.792613527047601
+          },
+          "2": {
+            "centerline_mm": 0.5,
+            "nearest_center_spacing_mm": 0.6200000000000045,
+            "length_beyond_0p30_spacing_mm": 0.5
+          }
+        },
+        "vertical_mm": 3.0,
+        "board_xy_mm": 87.09205152343056,
+        "with_package_and_vias_mm": 95.68885052343056,
+        "returns": [
+          {
+            "id": "298b465069c85395",
+            "near_mm": 0.760148011902937,
+            "near_gnd": "ccd65e85f2f35379",
+            "xy": [
+              93.13000000000012,
+              80.34000000000016
+            ]
+          },
+          {
+            "id": "e66ffb5b4d63c60a",
+            "near_mm": 0.5500000000000043,
+            "near_gnd": "25f350d2c1155cee",
+            "xy": [
+              53.27999999999994,
+              77.52999999999999
+            ]
+          },
+          {
+            "id": "94597db3690951b6",
+            "near_mm": 0.5600000000000023,
+            "near_gnd": "59e98295f7c5f31b",
+            "xy": [
+              94.11000000000006,
+              86.65000000000009
+            ]
+          }
+        ]
+      },
+      "N": {
+        "ball": "AL12",
+        "rk_package_mm": 6.378581,
+        "connector_mm": 7.694152954766488,
+        "connector_vias": 1,
+        "R15_connected": false,
+        "R15_SOC_xy_mm": 0,
+        "R15_SOC_vias": 0,
+        "R16_SOC_xy_mm": 78.61611656891203,
+        "R16_SOC_vias": 2,
+        "SOC_layers": {
+          "1": {
+            "centerline_mm": 26.51941613422664,
+            "nearest_center_spacing_mm": 0.1902117241391751,
+            "length_beyond_0p30_spacing_mm": 2.2196433427235114
+          },
+          "17": {
+            "centerline_mm": 51.5967004346854,
+            "nearest_center_spacing_mm": 0.21199999999998906,
+            "length_beyond_0p30_spacing_mm": 0.9809586484101345
+          },
+          "2": {
+            "centerline_mm": 0.5,
+            "nearest_center_spacing_mm": 0.6200000000000045,
+            "length_beyond_0p30_spacing_mm": 0.5
+          }
+        },
+        "vertical_mm": 3.0,
+        "board_xy_mm": 86.31026952367853,
+        "with_package_and_vias_mm": 95.68885052367852,
+        "returns": [
+          {
+            "id": "b8756e1f0bdce9ee",
+            "near_mm": 0.5250000000000057,
+            "near_gnd": "23fcf7cb02d7c8b0",
+            "xy": [
+              93.13000000000012,
+              79.75000000000013
+            ]
+          },
+          {
+            "id": "c70fb1e6ecb1f8e4",
+            "near_mm": 0.5499999999999972,
+            "near_gnd": "25f350d2c1155cee",
+            "xy": [
+              54.379999999999974,
+              77.52999999999999
+            ]
+          },
+          {
+            "id": "42869cd83157b290",
+            "near_mm": 0.6946221994724892,
+            "near_gnd": "f3f62c93cab01890",
+            "xy": [
+              93.49000000000007,
+              86.65000000000009
+            ]
+          }
+        ]
+      },
+      "positive_minus_negative": {
+        "rk_package_mm": -0.7817819999999998,
+        "connector_mm": 4.7558313198692304e-07,
+        "R15_SOC_xy_mm": 0,
+        "R16_SOC_xy_mm": 0.7817815241689061,
+        "vertical_mm": 0.0,
+        "board_xy_mm": 0.7817819997520274,
+        "with_package_and_vias_mm": -2.4796520392555976e-10
+      }
+    },
+    "HUB_UP_D": {
+      "P": {
+        "ball": "2T4",
+        "rk_package_mm": 3.861523,
+        "connector_mm": 3.040512985522206,
+        "connector_vias": 0,
+        "R15_connected": true,
+        "R15_SOC_xy_mm": 52.70844215797211,
+        "R15_SOC_vias": 4,
+        "R16_SOC_xy_mm": 52.58133451023378,
+        "R16_SOC_vias": 4,
+        "SOC_layers": {
+          "1": {
+            "centerline_mm": 37.22112000052078,
+            "nearest_center_spacing_mm": 0.22980970388562438,
+            "length_beyond_0p30_spacing_mm": 6.1106952251156725
+          },
+          "2": {
+            "centerline_mm": 15.360214509713,
+            "nearest_center_spacing_mm": 0.22980970388563,
+            "length_beyond_0p30_spacing_mm": 8.907820019839043
+          }
+        },
+        "vertical_mm": 6.0,
+        "board_xy_mm": 55.621847495755986,
+        "with_package_and_vias_mm": 65.48337049575599,
+        "returns": [
+          {
+            "id": "ccf80b99ae8607c0",
+            "near_mm": 0.6126841395858174,
+            "near_gnd": "b532abfdf61b4c7c",
+            "xy": [
+              50.06600000000007,
+              54.21502999999997
+            ]
+          },
+          {
+            "id": "d773052fce9240b2",
+            "near_mm": 0.7240885650250289,
+            "near_gnd": "04d7eb50cb7d18bf",
+            "xy": [
+              50.268000000000015,
+              58.2405
+            ]
+          },
+          {
+            "id": "a01c51ed505f5450",
+            "near_mm": 0.5400000000000063,
+            "near_gnd": "a624de4c10e5cd65",
+            "xy": [
+              66.40000000000012,
+              76.65000000000008
+            ]
+          },
+          {
+            "id": "9ef3130d1b3be2af",
+            "near_mm": 0.539999999999992,
+            "near_gnd": "4817e143252c2e08",
+            "xy": [
+              72.65000000000006,
+              74.52000000000007
+            ]
+          }
+        ]
+      },
+      "M": {
+        "ball": "2T5",
+        "rk_package_mm": 3.763808,
+        "connector_mm": 1.930685424949231,
+        "connector_vias": 0,
+        "R15_connected": true,
+        "R15_SOC_xy_mm": 56.91598541834205,
+        "R15_SOC_vias": 2,
+        "R16_SOC_xy_mm": 56.78887776999848,
+        "R16_SOC_vias": 2,
+        "SOC_layers": {
+          "1": {
+            "centerline_mm": 49.54476522030304,
+            "nearest_center_spacing_mm": 0.22980970388562438,
+            "length_beyond_0p30_spacing_mm": 18.508921555668195
+          },
+          "2": {
+            "centerline_mm": 7.24411254969543,
+            "nearest_center_spacing_mm": 0.22980970388563,
+            "length_beyond_0p30_spacing_mm": 0.7385307761945968
+          }
+        },
+        "vertical_mm": 3.0,
+        "board_xy_mm": 58.71956319494771,
+        "with_package_and_vias_mm": 65.48337119494771,
+        "returns": [
+          {
+            "id": "8f4cd96683ac16ce",
+            "near_mm": 0.5400000000000063,
+            "near_gnd": "295c6a12a2fdbcb9",
+            "xy": [
+              66.40000000000012,
+              77.22000000000003
+            ]
+          },
+          {
+            "id": "6852bc4d58da7c47",
+            "near_mm": 0.537587202228628,
+            "near_gnd": "101938cd8dcd54c5",
+            "xy": [
+              72.65000000000009,
+              75.0600000000001
+            ]
+          }
+        ]
+      },
+      "positive_minus_negative": {
+        "rk_package_mm": 0.097715,
+        "connector_mm": 1.1098275605729753,
+        "R15_SOC_xy_mm": -4.207543260369945,
+        "R16_SOC_xy_mm": -4.207543259764698,
+        "vertical_mm": 3.0,
+        "board_xy_mm": -3.097715699191724,
+        "with_package_and_vias_mm": -6.991917160803496e-07
+      }
+    }
+  },
+  "proximity": {
+    "C_TX2": {
+      "1 C_RX2N_SOC": 0.09285436482629915,
+      "1 VDD_0V75_S3": 0.11419999999999676,
+      "1 HD_CLKN_TX": 0.23193999999999448,
+      "1 C_RX2P_SOC": 0.2846105550595444,
+      "2 C_RX2P_SOC": 0.35340000000000765,
+      "17 C_DP_SOC": 0.370506781298029,
+      "1 VCC_3V3_S0": 0.40420000000000295
+    },
+    "C_RX2": {
+      "1 C_TX2N_SOC": 0.09285436482629915,
+      "1 HUB_UP_DM_SOC": 0.10866911911452318,
+      "17 CEC_GATE": 0.17478639890757647,
+      "1 C_TX2P_SOC": 0.28531766184073437,
+      "1 HUB_UP_DP_SOC": 0.3490854247179374,
+      "2 C_TX2N_SOC": 0.35340000000000765
+    },
+    "HUB_UP_D": {
+      "1 C_RX2P_SOC": 0.10866911911452318,
+      "1 C_DM_SOC": 0.1177568883103322,
+      "2 VCCA_1V8_S0": 0.16204985514955497,
+      "1 C_DP_SOC": 0.3228178548544258,
+      "1 C_RX2N_SOC": 0.3386691195771087
+    }
+  }
+}
