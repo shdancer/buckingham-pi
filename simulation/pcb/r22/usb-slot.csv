@@ -1,0 +1,5 @@
+net,layer,reference,missing_area_mm2,corner_margin_mm,margin_excl_launch_mm
+C_TX1P_SOC,1,15,0.0,,0.0034166
+C_TX1P_SOC,2,18,0.0,0.0167529,0.0034164
+C_TX1N_SOC,1,15,0.0,0.0167529,0.0034207
+C_TX1N_SOC,2,18,0.0,,0.0034165
