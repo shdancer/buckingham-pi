@@ -1,0 +1,3 @@
+neighbor,outer_box_mm,land_to_land_mm,nominal_body_mm,max_body_mm,min_land_or_max_body_mm,silk_ink_mm,remaining_relative_error_to_0p15_mm
+SW201,0.12499988,0.62499994,0.58354516,0.44499997,0.44499997,0.54355338,0.29499997
+U3501,0.12499998,0.39054455,0.37499998,0.27499998,0.27499998,0.33499994,0.12499998

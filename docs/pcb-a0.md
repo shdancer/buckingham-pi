@@ -1,5 +1,7 @@
 # Buckingham Pi A0 六层 PCB 第一阶段
 
+[R13 无线、USB A1、microSD 和供电复检](pcb-a0-r13.md)对应 [R13 可编辑工程](../design/pcb-a0-local/r13/A0-Route/A0-Route.eprj3)。仍有 231 网、749 个连接标记，未放行投板。
+
 [R12 时钟、GMAC1 接收与外设供电](pcb-a0-r12.md)对应 [R12 可编辑工程](../design/pcb-a0-local/r12/A0-Route/A0-Route.eprj3)。板内 801 个位号，剩 284 个未连网络。UFS 时钟下四处正交交叠仍须复核。
 
 [R11 高速接口与供电](pcb-a0-r11.md)对应 [R11 可编辑工程](../design/pcb-a0-local/r11/A0-Route/A0-Route.eprj3)。板内 697 个位号，剩 348 个未连网络。PCIe 参考时钟与数据对间距待处理。
